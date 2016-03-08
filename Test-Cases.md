@@ -2,6 +2,7 @@
 1. New version in `manifest.json`
 2. Set `debugging = false` in `background.js` => browser and SenseMap window will be resized to 50%, side by side
 3. Set `closeConfirmation = true` in `index.js` => refresh and close SenseMap window will be asked to confirm
+4. Empty `datasetName` in `index.js`
 
 ### Search, Highlight, Note
 1. Google search a random keyword on the address bar
@@ -28,7 +29,6 @@
 10. Click on nodes to navigate
  
 ### SenseMap Interaction
-0. New map
 1. Remove leaf node, branch node, root node
 2. Put them back
 3. Add links from: leaf node, branch node, root node
