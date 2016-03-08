@@ -1,3 +1,8 @@
+### Check list before releasing
+1. New version in `manifest.json`
+2. Set `debugging = false` in `background.js` => browser and SenseMap window will be resized to 50%, side by side
+3. Set `closeConfirmation = true` in `index.js` => refresh and close SenseMap window will be asked to confirm
+
 ### Search, Highlight, Note
 1. Google search a random keyword on the address bar
 2. Highlight something on google result page
