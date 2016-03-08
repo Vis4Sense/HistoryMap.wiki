@@ -3,6 +3,7 @@
 2. Set `debugging = false` in `background.js` => browser and SenseMap window will be resized to 50%, side by side
 3. Set `closeConfirmation = true` in `index.js` => refresh and close SenseMap window will be asked to confirm
 4. Empty `datasetName` in `index.js`
+5. Menu is hidden and Replay is removed in `index.html`
 
 ### Search, Highlight, Note
 1. Google search a random keyword on the address bar
