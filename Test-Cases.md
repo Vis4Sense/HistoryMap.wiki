@@ -14,7 +14,8 @@
 6. Navigate using all captured actions
 7. Close some tabs and navigate again
 9. Click on a link
-10. Save, Load, Replay
+10. Go back to the previous page and click on another link to test branching
+11. Save, Load, Replay
 
 ### Map, Filter
 0. New map
