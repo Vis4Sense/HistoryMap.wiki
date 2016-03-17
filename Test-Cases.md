@@ -42,8 +42,9 @@
 2. Add some links
 3. Remove some nodes
 4. Remove some links
-5. Move nodes around
-6. Revisit some nodes
-7. Open new pages
-8. Verify sync between two views: green tick in collection, hovering/brushing of the same node
+5. Recurate the removed nodes
+6. Move nodes around
+7. Revisit some nodes
+8. Open new pages
+9. Verify sync between two views: green tick in collection, hovering/brushing of the same node
 12. Save, Load, Replay
