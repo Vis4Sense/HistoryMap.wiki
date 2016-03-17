@@ -28,16 +28,22 @@
 9. Change 'room', 'adults'
 10. Click on nodes to navigate
  
-### SenseMap Interaction
+### Collection View
 1. Remove leaf node, branch node, root node
-2. Put them back
-3. Add links from: leaf node, branch node, root node
-4. Hide, relink, add new link from that source
-5. Remove link
-6. Favorite/unfavorite nodes
-7. Minimize/restore nodes
-8. Set key image in some pages and check tooltip
-9. Move nodes around
-10. Click on some nodes, do some highlights
-11. Open new pages
+2. Revisit some nodes
+3. Highlight on them
+4. Open new pages
+5. Favorite/unfavorite nodes
+6. Minimize/restore nodes
+7. Set key image in some pages and check tooltip
+
+### Curation View
+1. Add some nodes from collection
+2. Add some links
+3. Remove some nodes
+4. Remove some links
+5. Move nodes around
+6. Revisit some nodes
+7. Open new pages
+8. Verify sync between two views: green tick in collection, hovering/brushing of the same node
 12. Save, Load, Replay
