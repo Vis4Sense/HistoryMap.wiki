@@ -8,9 +8,24 @@ A new **node** is created in the SenseMap when a new URL is added. This can be d
 
 It doesn't matter whether the new URL is opened in the existing tab or a new tab/windows.
 
+## Challenges
+
+* Currently SenseMap waits for a page to be fully loaded before creating its node. This can be an issue when a page takes a long time to complete loading.
+
+It can be difficult to get the right (concise) URL when page re-direction happens. 
+* Google search result links are very long, containing the actual URL. It is possible to parse this to get the real URL. However, do we have do this manually for each website?
+* Some page redirection results in completely different URL, so it will not be possible get the real URL from parsing. In such case, it is not clear how to detect there is a redirection happening and then wait for how long to get the new URL.
+
 # Edge
 
 For case 1, there will be no new edge, just a new node representing the new URL.
 
 For case 2 & 3, the new node should be linked to the node for the previous URL, i.e., the page where the link is in (case 2) or where the interaction happened (case 3).
 
+## Challenge
+
+Correctly detecting case 3 can be difficult
+
+* Currently, the way to detect right-clicking and then 'open in new tab' is not reliable. 
+* I am not sure if button clicking or any other user interaction caused URL update is detected at all
+* Page update caused by ajax call doesn't change the URL (?). Not clear how to detect this.
