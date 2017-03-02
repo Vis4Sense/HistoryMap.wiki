@@ -1,3 +1,3 @@
 # Node
 
-A new `node` is created in the 
+A new **_node_** is created in the 
