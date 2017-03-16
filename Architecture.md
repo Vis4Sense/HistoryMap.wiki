@@ -2,11 +2,13 @@ This is the current architecture of the rebuild branch:
 
 ![old architecture](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/system-flow-v0.0.1.jpg)
 
-[source file](https://www.lucidchart.com/invitations/accept/f8a51e8e-db4c-4eb2-844c-8007ba565929)
+[(source file)](https://www.lucidchart.com/invitations/accept/f8a51e8e-db4c-4eb2-844c-8007ba565929)
 
 The new architecture tries to follow the model-view-controller pattern
 
 ![new architecture](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/new-architecture.jpg)
+
+[(source file)](https://docs.google.com/drawings/d/1pc0u82kHqJPIAu27gSNsxwOK2GbV2J94-2jKESm6pwc/edit?usp=sharing)
 
 * Each view has its own controller; 
 * Each view has its own provenance (model);
