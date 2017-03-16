@@ -6,3 +6,9 @@ This is the current architecture of the rebuild branch:
 
 The new architecture tries to follow the model-view-controller pattern
 
+![new architecture](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/new-architecture.jpg)
+
+* Each view has its own controller; 
+* Each view has its own provenance (model);
+* This way it should be easy to add new views (such as comparison support for online shopping);
+* There may be similarities between the views, for example the 'history map' and the 'knowledge map'. This will allow reuse part of the code for view, controller, and provenance.
