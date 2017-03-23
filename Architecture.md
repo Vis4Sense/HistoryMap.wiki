@@ -18,3 +18,4 @@ The new architecture tries to follow the model-view-controller pattern
 * Each view has its own provenance (model);
 * This way it should be easy to add new views (such as comparison support for online shopping);
 * There may be similarities between the views, for example the 'history map' and the 'knowledge map'. This will allow reuse part of the code for view, controller, and provenance.
+* Each top level directory in the js source code contains one set of module-view-controller, such as those for the 'browser view'.
