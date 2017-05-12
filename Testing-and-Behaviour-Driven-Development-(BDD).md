@@ -5,3 +5,6 @@ After quite a bit research, it looks like we will use [Jasmine](https://jasmine.
 This is a good free video course on [JavaScript testing using Jasmine](https://www.udacity.com/course/javascript-testing--ud549). It provides a good introduction to unit testing and how to get started with Jasmine. 
 
 There is a bit of setup to have Jasmine running with the SenseMap extension, because it needs be invoked after the extension is started and the extension (JS) files can't be accessed directly from file system. This is the [information about how to using it with Chrome extension](https://gist.github.com/stevenqzhang/333fd0b2bca201aabaa40c7b63a74296). This is all set up now. To run the Jasmine test, open the extension page (chrome://extensions) and then the 'options' pages. Click on the link 'Jasmine test page' will run the unit tests.
+
+### BDD: Behaviour-Driven Development
+The Jasmine testing library is intended for ['Behaviour-Driven Development'](https://www.agilealliance.org/glossary/bdd/), which is not that different from the 'Test-driven development' discussed in the [Jasmine tutorial video](https://www.udacity.com/course/javascript-testing--ud549) mentioned earlier. Essentially, this means turn use case/user story into test specification (for example written in Jasmine) before writing the actual JS code. 
