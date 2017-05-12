@@ -18,4 +18,7 @@ Using the [[create node and edge|Use Case: Creating Nodes and Edges use case]] a
 
 ## Sinon-Chrome
 
-Sinon-Chrome uses a different testing library called [Sinon](http://sinonjs.org/). It has some overlap with Jasmine, such as the assertions, but mostly we are using it for its 'test double' features. 
+Sinon-Chrome uses a different testing library called [Sinon](http://sinonjs.org/). It has some overlap with Jasmine, such as the assertions, but mostly we are using it for its 'test double' features. (After some research, I think the Jasmine and Sinon-Chrome can work together, just as you can use multiple external libraries in JS code.)
+
+Once you start creating tests in Jasmine, you will find the tests often rely on external function calls (things are not controlled by the extension). 
+
