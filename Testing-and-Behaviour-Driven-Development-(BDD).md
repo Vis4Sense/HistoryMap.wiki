@@ -7,4 +7,12 @@ This is a good free video course on [JavaScript testing using Jasmine](https://w
 There is a bit of setup to have Jasmine running with the SenseMap extension, because it needs be invoked after the extension is started and the extension (JS) files can't be accessed directly from file system. This is the [information about how to using it with Chrome extension](https://gist.github.com/stevenqzhang/333fd0b2bca201aabaa40c7b63a74296). This is all set up now. To run the Jasmine test, open the extension page (chrome://extensions) and then the 'options' pages. Click on the link 'Jasmine test page' will run the unit tests.
 
 ### BDD: Behaviour-Driven Development
-The Jasmine testing library is intended for ['Behaviour-Driven Development'](https://www.agilealliance.org/glossary/bdd/), which is not that different from the 'Test-driven development' discussed in the [Jasmine tutorial video](https://www.udacity.com/course/javascript-testing--ud549) mentioned earlier. Essentially, this means turn use case/user story into test specification (for example written in Jasmine) before writing the actual JS code. 
+The Jasmine testing library is intended for ['Behaviour-Driven Development'](https://www.agilealliance.org/glossary/bdd/), which is not that different from the 'Test-driven development' discussed in the [Jasmine tutorial video](https://www.udacity.com/course/javascript-testing--ud549) mentioned earlier. Essentially, this means turn **use case/user story** into **test specification** (for example written in Jasmine) before writing the actual JS code. This may seem like a bit of waste time initially, but there are a few benefits:
+
+* This forces you to think about and document the use cases and user stories first, which is important for our own understanding of how SenseMap will behave and have a common understanding among the team members;
+* The use case/user story and test specs can be easily turned into documentation, i.e., capturing the context and explaining how code works.
+* This will ensure the quality of the code (because of doing test earlier).
+
+
+
+
