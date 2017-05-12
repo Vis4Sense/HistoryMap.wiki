@@ -8,4 +8,8 @@ If this is your first time involved in the SenseMap development, the information
 
 1. We are using Behaviour-Driven Development (BDD), which is closely related to unit testing. There are more details [[here|Testing and Behaviour Driven Development (BDD)]].
 
-1. Now, you are almost ready. Before diving into the coding, have a look of the SenseMap [[architecture|Architecture]] and existing bugs and planned features in the [issues](https://github.com/Vis4Sense/SenseMapExtension/issues)
+1. Now, you are almost ready. Before diving into the coding, have a look of the SenseMap [[architecture|Architecture]] and existing bugs and planned features in the [issues](https://github.com/Vis4Sense/SenseMapExtension/issues).
+
+1. Now you are ready! Make sure to follow the development process mentioned in the [[**Summary** here|Testing and Behaviour Driven Development (BDD)]].
+
+Have fun!
