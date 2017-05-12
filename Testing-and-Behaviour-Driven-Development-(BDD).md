@@ -14,5 +14,5 @@ The Jasmine testing library is intended for ['Behaviour-Driven Development'](htt
 * This will ensure the quality of the code (because of doing test earlier).
 This is not that much extra work anyway. 
 
-Using the [[create node and edge|Use Case: Creating Nodes and Edges]] use case as an example, it describes 3 scenarios when a new node is created in the _history map_. This can be created as three test specs in a Jasmine test suite. We can later add reference to actual test files in the wiki and reference the wiki page in the testing code.
+Using the [[create node and edge|Use Case: Creating Nodes and Edges]] use case as an example, it describes 3 scenarios when a new node is created in the _history map_. This can be created as three test specs in a Jasmine test suite. The a few 'challenges' can the test specs in another Jasmine suite. We can later add reference to actual test files in the wiki and reference the wiki page in the testing code.
 
