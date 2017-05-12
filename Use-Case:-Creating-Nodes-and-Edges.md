@@ -12,9 +12,9 @@ It doesn't matter whether the new URL is opened in the existing tab or a new tab
 
 * Currently SenseMap waits for a page to be fully loaded before creating its node. This can be an issue when a page takes a long time to complete loading.
 
-~~It can be difficult to get the right (concise) URL when page re-direction happens. 
+~~It can be difficult to get the right (concise) URL when page re-direction happens.~~
 * Google search result links are very long, containing the actual URL. It is possible to parse this to get the real URL. However, do we have do this manually for each website?
-* Some page redirection results in completely different URL, so it will not be possible get the real URL from parsing. In such case, it is not clear how to detect there is a redirection happening and then wait for how long to get the new URL.~~
+* Some page redirection results in completely different URL, so it will not be possible get the real URL from parsing. In such case, it is not clear how to detect there is a redirection happening and then wait for how long to get the new URL.
 
 # Edge
 
