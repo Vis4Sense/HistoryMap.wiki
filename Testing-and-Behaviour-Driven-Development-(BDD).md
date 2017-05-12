@@ -20,5 +20,7 @@ Using the [[create node and edge|Use Case: Creating Nodes and Edges use case]] a
 
 Sinon-Chrome uses a different testing library called [Sinon](http://sinonjs.org/). It has some overlap with Jasmine, such as the assertions, but mostly we are using it for its 'test double' features. (After some research, I think the Jasmine and Sinon-Chrome can work together, just as you can use multiple external libraries in JS code.)
 
-Once you start creating tests in Jasmine, you will find the tests often rely on external function calls (things are not controlled by the extension). 
+Once you start creating tests in Jasmine, you will find the tests often rely on external function calls (things are not controlled by the extension), such as [Chrome API functions](https://developer.chrome.com/extensions/api_index) and database calls. Sinon allows you to create a copy of these functions for the unit testing and return the exact values you want, so for example the testing can automatically create a 'clicking a link' event for the chrome.tabs.onUpdated function. 
+
+For SenseMap testing, we will use many chrome api functions, which mean we need to create 'test doubles' for each of them and this can be time consuming. This is where [Sinon-Chrome](https://github.com/acvetkov/sinon-chrome) comes in. It already created test-doubles for all the chrome api functions (see the list at the bottom half of its github page), which will save quite a bit of time.
 
