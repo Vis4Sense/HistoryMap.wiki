@@ -1,2 +1,7 @@
-After quite a bit research, it looks like we will use [Jasmine](https://jasmine.github.io/) and [Sinon-Chrome](https://github.com/acvetkov/sinon-chrome) for the testing. The Jasmine is for unit test, and the Sinon-Chrome is for 'stub'/'test double' of the Chrome API.
+# Testing Libraries
+After quite a bit research, it looks like we will use [Jasmine](https://jasmine.github.io/) and [Sinon-Chrome](https://github.com/acvetkov/sinon-chrome) for the testing. The Jasmine is for unit testing, and the Sinon-Chrome is for 'stub'/'test double' of the Chrome API functions (so you can control the response SenseMap receives during unit testing).
 
+## Jasmine
+This is a good free video course on [JavaScript testing using Jasmine](https://www.udacity.com/course/javascript-testing--ud549). It provides a good introduction to unit testing and how to get started with Jasmine. 
+
+There is a bit of setup to have Jasmine running with the SenseMap extension, because it needs be invoked after the extension is started and the extension (JS) files can't be accessed directly from file system. This is the [information about how to using it with Chrome extension](https://gist.github.com/stevenqzhang/333fd0b2bca201aabaa40c7b63a74296).
