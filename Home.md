@@ -12,10 +12,10 @@ If this is your first time involved in the SenseMap development, the information
 
 1. Now you are ready! Make sure to follow the development process mentioned in the [[Summary section on the BDD and testing page|Testing and Behaviour Driven Development (BDD)]]:
 
-  1. Create the use case or user story (as a wiki page, until we find a better way);
-1. Create the test suites and specs (using Jasmine) based on the user case or user story;
-1. Write the JS code according to use case/user story;
-1. Use Sinon-Chrome to create the test doubles of chrome api and any other external functions needed;
-1. Make sure the JS code passes all the unit tests.
+   1. Create the use case or user story (as a wiki page, until we find a better way);
+   1.  Create the test suites and specs (using Jasmine) based on the user case or user story;
+   1. Write the JS code according to use case/user story;
+   1. Use Sinon-Chrome to create the test doubles of chrome api and any other external functions needed;
+   1. Make sure the JS code passes all the unit tests.
 
-Have fun!
+**Have fun!**
