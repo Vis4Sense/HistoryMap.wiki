@@ -2,7 +2,7 @@ Welcome to the SenseMapExtension wiki!
 
 If this is your first time involved in the SenseMap development, the information below will get you started:
 
-1. If you haven't done any Chrome extension development before, have a look of the [tutorial](https://developer.chrome.com/extensions);
+1. If you haven't done any Chrome extension development before, have a look of [Google's tutorial on Chrome extension development](https://developer.chrome.com/extensions);
 
 1. We use Git a lot (this is GitHub anyway :-). If you are not familiar with it, there are many good tutorials, such as https://www.atlassian.com/git/tutorials and https://try.github.io/. The most important part is the ['collaborating'](https://www.atlassian.com/git/tutorials/syncing), as you will be working in a team. More details about the SenseMap branch structure and how to add your the changes [[here|Git branches and team work]].
 
