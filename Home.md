@@ -22,13 +22,13 @@ This the 'user story' and 'task' actually match those from the BDD.
 1. Now you are ready! Make sure to follow the development process mentioned in the [[Summary section on the BDD and testing page|Testing and Behaviour Driven Development (BDD)]]:
 
    1. Create the use case or user story (as a wiki page such as [[this one|Use Case: Creating Nodes and Edges]], until we find a better way);
-   1. Create you own branch (as described [here](https://help.github.com/articles/github-flow/)).
+   1. Create you own branch (as described [here](https://help.github.com/articles/github-flow/));
    1. Create the test suites and specs (using Jasmine) based on the user case or user story;
    1. Write the JS code according to use case/user story;
    1. Use Sinon-Chrome to create the test doubles of chrome api and any other external functions needed;
-   1. Make sure the JS code passes all the unit tests.
-   1. Tidy up the code: add comments and remove unnecessary bits.
-   1. Ask someone to review your code
+   1. Make sure the JS code passes all the unit tests;
+   1. Tidy up the code: add comments and remove unnecessary bits;
+   1. Ask someone to review your code (this will be mostly Kai or Phong);
    1. Merge the changes to the 'rebuild' branch.
 
 **Have fun!**
