@@ -6,6 +6,13 @@ The **'rebuild'** is the branch everyone is working on. It currently has a minim
 
 Ideally, everyone should have **his/her own branch off 'rebuild'**, such as the 'Shahzaib' (called 'rebuild-shaz' in the repository) and 'Ameesha' in the figure below, and then **merge** back to the 'rebuild' when the changes are completed. 
 
-If you are less familiar with Git, you can just work on the 'rebuild' directly and **push** the changes when they are done.
-
 ![git individual branch](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/branch-structure.jpeg)
+
+The detailed workflow (as recommended by github). The [github help page](https://help.github.com/articles/github-flow/) has links to how to do each of these steps.
+
+1. Create a branch from the repository.
+1. Create, edit, rename, move, or delete files.
+1. Send a pull request from your branch with your proposed changes to kick off a discussion.
+1. Make changes on your branch as needed. Your pull request will update automatically.
+1. Merge the pull request once the branch is ready to be merged.
+1. Tidy up your branches using the delete button in the pull request or on the branches page.
