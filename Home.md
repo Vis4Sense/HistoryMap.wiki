@@ -8,6 +8,12 @@ If this is your first time involved in the SenseMap development, the information
 
 1. We are using Behaviour-Driven Development (BDD), which is closely related to unit testing. There are more details [[here|Testing and Behaviour Driven Development (BDD)]].
 
+1. We are also using something called [Agile development](https://www.tutorialspoint.com/agile/agile_primer.htm), which is more or less the industry standard now. The link before (one page) explains the important concepts in Agile development. We map them to github items like his:
+- Sprint (Agile) <--> Milestone (Github)
+- (more detailed) User story (Agile) <--> Wiki page (Github)
+- Task  (Agile) <--> Issue (Github)
+This the 'user story' and 'task' actually match those from the BDD.
+
 1. Now, you are almost ready. Before diving into the coding, have a look of the SenseMap [[architecture|Architecture]] and existing bugs and planned features in the [issues](https://github.com/Vis4Sense/SenseMapExtension/issues). We are using the github [project board](https://github.com/Vis4Sense/SenseMapExtension/projects/1) to keep track of who is working on what and the progress.
 
 1. Now you are ready! Make sure to follow the development process mentioned in the [[Summary section on the BDD and testing page|Testing and Behaviour Driven Development (BDD)]]:
