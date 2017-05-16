@@ -6,9 +6,9 @@ If this is your first time involved in the SenseMap development, the information
 
 1. We use Git a lot (this is GitHub anyway :-). If you are not familiar with it, there are many good tutorials, such as https://www.atlassian.com/git/tutorials and https://try.github.io/. The most important part is the ['collaborating'](https://www.atlassian.com/git/tutorials/syncing), as you will be working in a team. Github also has [a lot of information on this](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/). More details about the SenseMap branch structure and how to add your the changes [[here|Git branches and team work]].
 
-1. We are using Behaviour-Driven Development (BDD), which is closely related to unit testing. There are more details [[here|Testing and Behaviour Driven Development (BDD)]].
+1. We are using Behaviour-Driven Development (BDD), which is a good software engineering practice to keep code effective and of good quality. It closely relates to user requirements and testing. There are more details [[here|Testing and Behaviour Driven Development (BDD)]].
 
-1. We are also using something called [Agile development](https://www.tutorialspoint.com/agile/agile_primer.htm), which is more or less the industry standard now. The link before (one page) explains the important concepts in Agile development. We map them to GitHub items like this (the 'user story' and 'task' actually match those from the BDD):
+1. We also use [Agile development](https://www.tutorialspoint.com/agile/agile_primer.htm), which is another good software engineering practice. The link before (one page) explains the important concepts in Agile development. We map them to GitHub items like this (the 'user story' and 'task' actually match those from the BDD):
 - Sprint (Agile) <--> Milestone (Github)
 - (more detailed) User story (Agile) <--> Wiki page (Github)
 - Task  (Agile) <--> Issue (Github)
