@@ -17,26 +17,16 @@
 **onCreatedCall():**
 
 1. Check for the Tab Value when a tab gets created. 
-2. If tab has no value then 
-   return 
-else
-3. If Tab returns openerTabId and url is not "chrome://newtab/" then   
-   set parent id = openerTabId   
-2. If parent id is set then 
-   record the parent id for the tab in RecordID Array and consider this tab as edge
-else 
-   this is a new node and parent id will be the same as the tab id. 
+2. If tab has no value then return 
+3. If Tab returns openerTabId and url is not "chrome://newtab/" then set parent id = openerTabId   
+2. If parent id is set then record the parent id for the tab in RecordID Array and consider this tab as edge
+3. If parent id is not set then this is a new node and parent id will be the same as the tab id and record in RecordID Array. 
  
 **captureTabInformation():**
-`
 1. Check for the Tab Value when a tab gets updated. 
-2. If tab has no value then 
-   return 
-else
-3. If Tab belongs to empty or ignored urls and tab status is not complete then 
-   return 
-else 
-   IF Tab status is undefined or is null then 
+2. If tab has no value then return 
+3. If Tab belongs to empty or ignored urls and tab status is not complete then return 
+4. IF Tab status is undefined or is null then 
         return 
    else
-`      
+  
