@@ -19,7 +19,7 @@
 1. Check for the Tab Value when a tab gets created. 
 2. If tab has no value then return 
 3. If Tab returns openerTabId and url is not "chrome://newtab/" then set parent id = openerTabId   
-2. If parent id is set then record the parent id for the tab in RecordID Array and consider this tab as edge
+2. If parent id is set then record the parent id for the tab in RecordID Array and consider this tab as edge and return
 3. If parent id is not set then this is a new node and parent id will be the same as the tab id and record in RecordID Array. 
 4. Create a node as well in History Map which later can be updated. 
 5. Store All Incoming values from Tab in their respective Array. 
@@ -28,4 +28,5 @@
 8. Set recordNodeCounter = count 
 9. Set recordNodeLock = 1 // 1 = Lock state, 0 = Unlock
 10.Send it to history Map
-11 . Increase the count value by 1 
+11. Increase the count value by 1 
+12. Return
