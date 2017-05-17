@@ -30,3 +30,9 @@
 10.Send it to history Map
 11. Increase the count value by 1 
 12. Return
+
+**captureTabInformation():**
+1. Check for the Tab Value when a tab gets updated. 
+2. If tab has no value then return 
+3. If Tab belongs to empty or ignored urls and tab status is not complete then return 
+4. If Tab status is undefined or is null then return 
