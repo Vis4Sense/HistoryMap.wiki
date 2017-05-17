@@ -6,6 +6,7 @@
 4. Initialize recordNodeCounter Array for recording History Map
 5. Initialize recordNodeTime Array for recording the time when node was created 
 6. Initialize recordNodeLock Array for recording the node Lock
+7. Initialize recordNodeHasChild Array for recording ancestors existence
 
 /* Conditions for function Calls */
 
@@ -26,7 +27,7 @@
 6. Set recordNodeID = +time // Generated Id with respect to time
 7. Set recordNodeTime = time // the time when tab was created 
 8. Set recordNodeCounter = count 
-9. Set recordNodeLock = 1 // 1 = Lock state, 0 = Unlock
+9. Set recordNodeLock = 1  and lock the node // 1 = Lock state, 0 = Unlock
 10.Send it to history Map
 11. Increase the count value by 1 
 12. Return
@@ -36,3 +37,30 @@
 2. If tab has no value then return 
 3. If Tab belongs to empty or ignored urls and tab status is not complete then return 
 4. If Tab status is undefined or is null then return 
+
+5. Check If Node is not locked then 
+5a. Create a node in History Map 
+5b. Store All Incoming values from Tab in their respective Array. 
+5c. Set recordNodeID = +time 
+5d. Set recordNodeTime = time  
+5e. Set recordNodeCounter = count 
+5g. Set recordNodeLock = 1  and lock the node 
+5h. Set recordNodeHasChild Array = 1 for the Parent of this Node (Basically you reference the previous node and store against its parent that is has a child)
+5i. Send it to history Map
+5j. Increase the count value by 1 
+
+6. Check if Node is locked then 
+6a. If current tab has a child as per recordNodeHasChild then its a new node 
+6b. Create a node in History Map 
+6c. Store All Incoming values from Tab in their respective Array. 
+6d. Set recordNodeID = +time 
+6e. Set recordNodeTime = time  
+6f. Set recordNodeCounter = count 
+6g. Set recordNodeLock = 1  and lock the node 
+6h. Set recordNodeHasChild Array = 1 for the Parent of this Node (Basically you reference the previous node and store against its parent that is has a child)
+6i. Send it to history Map
+5j. Increase the count value by 1 
+
+7. If current tab has no child as per recordNodeHasChild then update the existing node and release the node lock
+
+-------------------------------------------------------------------------------------------------------------------
