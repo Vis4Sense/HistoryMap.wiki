@@ -2,10 +2,10 @@ Suggested changes
 
 ```
 function updateAction(tab) {
-    update the information of the action cooresponding to 'tab' in the actionArray;
+    update the information of the 'action' element corresponding to 'tab' in the 'actionArray';
 }
 
-funnction addAction(tab) {
+function addAction(tab) {
     actionArray.push(new Action(tab));
 }
 
