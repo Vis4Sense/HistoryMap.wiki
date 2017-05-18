@@ -19,11 +19,11 @@ function onTabUpdate(tab) {
     if (a link clicked by user) addAction(tab);
 }
 ```
-***
+
 Current code
 
-```/* Initializations and their Usage */
-
+```
+/* Initializations and their Usage */
 1. Set Count = 0
 2. Initialize RecordID Array for recording Parent Tab Values 
 3. Initialize recordNodeID Array for recording Node Id
