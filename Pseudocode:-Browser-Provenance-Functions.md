@@ -1,4 +1,27 @@
-/* Initializations and their Usage */
+Suggested changes
+
+```function updateAction(tab) {
+    update the information of the action cooresponding to 'tab' in the actionArray;
+}
+
+funnction addAction(tab) {
+    actionArray.push(new Action(tab));
+}
+
+function onTabCreation(newTab) {
+    addAction(newTab);
+}
+
+function onTabUpdate(tab) {
+    if (finish loading) updateAction(tab);
+    if (redirection) updateAction(tab);
+    if (a link clicked by user) addAction(tab);
+}
+```
+***
+Current code
+
+```/* Initializations and their Usage */
 
 1. Set Count = 0
 2. Initialize RecordID Array for recording Parent Tab Values 
@@ -62,5 +85,4 @@
 5j. Increase the count value by 1 
 
 7. If current tab has no child as per recordNodeHasChild then update the existing node and release the node lock
-
--------------------------------------------------------------------------------------------------------------------
+```
