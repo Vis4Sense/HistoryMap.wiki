@@ -26,7 +26,7 @@ If this is your first time involved in the SenseMap development, the information
    1. Use Sinon-Chrome to create the test doubles of chrome api and any other external functions needed;
    1. Make sure the JS code passes all the unit tests;
    1. Tidy up the code: add comments and remove unnecessary bits;
-   1. Ask someone to review your code (this will be mostly Kai or Phong);
+   1. Ask someone to review your code (this will be mostly Kai or Phong), using github pull request;
    1. Merge the changes to the 'rebuild' branch.
 
 **Have fun!**
