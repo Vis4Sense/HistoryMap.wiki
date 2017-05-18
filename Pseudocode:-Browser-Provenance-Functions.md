@@ -1,6 +1,7 @@
 Suggested changes
 
-```function updateAction(tab) {
+```
+function updateAction(tab) {
     update the information of the action cooresponding to 'tab' in the actionArray;
 }
 
