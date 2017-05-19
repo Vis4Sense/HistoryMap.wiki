@@ -1,5 +1,5 @@
 Suggested changes
-
+```
 function updateAction(tab) {
     update the information of the 'action' element corresponding to 'tab' in the 'actionArray';
 }
@@ -17,7 +17,7 @@ function onTabUpdate(tab) {
     if (redirection) updateAction(tab);
     if (a link clicked by user) addAction(tab);
 }
-
+```
 
 Current code
 
