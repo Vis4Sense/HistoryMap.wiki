@@ -25,6 +25,8 @@ For SenseMap testing, we will use many chrome api functions, which mean we need 
 
 This is a good [tutorial on how to use Sinon](https://www.sitepoint.com/sinon-tutorial-javascript-testing-mocks-spies-stubs/) to get you started. The Sinon-chrome [readme](https://github.com/acvetkov/sinon-chrome/wiki/Readme) and [example](https://github.com/acvetkov/sinon-chrome/wiki/Usage-example) are also quite useful. Feel free to add other Sinon-related information you found useful here. 
 
+Also you can view this YouTube Video by the Grave Hooper Fullstack Academy that introduces core Sinon.js functionality (https://www.youtube.com/watch?v=SvudHPTEsIk).
+
 # Summary
 To summarise, this is the development process:
 1. Create the use case or user story (as a wiki page, until we find a better way);
