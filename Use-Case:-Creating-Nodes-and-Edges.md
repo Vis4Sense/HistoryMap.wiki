@@ -14,6 +14,7 @@ It doesn't matter whether the new URL is opened in the existing tab or a new tab
 
 1. URL Redirection
 1. Refresh existing tab
+1. Enter URL in a empty tab
 
 ## Challenges
 
