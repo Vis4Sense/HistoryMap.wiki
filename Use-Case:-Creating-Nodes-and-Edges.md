@@ -1,5 +1,7 @@
 # Node
 
+## New node
+
 A new **node** is created in the SenseMap when a new URL is added. This can be done by
 
 1. manually entering the URL (in the address bar)
@@ -7,6 +9,8 @@ A new **node** is created in the SenseMap when a new URL is added. This can be d
 1. any other user interaction that causes change in URL, such as pressing a button or right clicking and then choosing 'open in new tab'
 
 It doesn't matter whether the new URL is opened in the existing tab or a new tab/windows.
+
+## Update existing node
 
 ## Challenges
 
