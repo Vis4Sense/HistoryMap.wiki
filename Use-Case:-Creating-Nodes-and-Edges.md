@@ -10,7 +10,10 @@ A new **node** is created in the SenseMap when a new URL is added. This can be d
 
 It doesn't matter whether the new URL is opened in the existing tab or a new tab/windows.
 
-## Update existing node
+## No new node
+
+1. URL Redirection
+1. Refresh existing tab
 
 ## Challenges
 
