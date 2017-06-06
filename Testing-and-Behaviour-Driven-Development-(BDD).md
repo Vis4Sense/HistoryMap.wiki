@@ -23,7 +23,9 @@ Once you start creating tests in Jasmine, you will find the tests often rely on 
 
 For SenseMap testing, we will use many chrome api functions, which mean we need to create 'test doubles' for each of them and this can be time consuming. This is where [Sinon-Chrome](https://github.com/acvetkov/sinon-chrome) comes in. It already created test-doubles for all the chrome api functions (see the list at the bottom half of its github page), which will save quite a bit of time.
 
-This is a good [tutorial on how to use Sinon](https://www.sitepoint.com/sinon-tutorial-javascript-testing-mocks-spies-stubs/) to get you started. The Sinon-chrome [readme](https://github.com/acvetkov/sinon-chrome/wiki/Readme) and [example](https://github.com/acvetkov/sinon-chrome/wiki/Usage-example) are also quite useful. Feel free to add other Sinon-related information you found useful here. 
+This is a good [tutorial on how to use Sinon](https://www.sitepoint.com/sinon-tutorial-javascript-testing-mocks-spies-stubs/) to get you started. The Sinon-chrome [readme](https://github.com/acvetkov/sinon-chrome/wiki/Readme) and [example](https://github.com/acvetkov/sinon-chrome/wiki/Usage-example) are also quite useful. 
+This [tutorial](http://rest-samples.ahus1.de/test/rec_jasmine_sinon.html) provides a brief understanding on how to use jasmine and sinon together. This [another tutorial](https://tinnedfruit.com/articles/testing-backbone-apps-with-jasmine-sinon.html) provides a more detailed account for the same.
+Feel free to add other Sinon-related information you found useful here. 
 
 Also you can view this YouTube Video by the Grave Hooper Fullstack Academy that introduces core Sinon.js functionality (https://www.youtube.com/watch?v=SvudHPTEsIk).
 
