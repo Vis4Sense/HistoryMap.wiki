@@ -1,3 +1,11 @@
+Suggested changes v2
+```
+function onTabCreation(newTab) {
+    add a new action to the action array; 
+    if there is a valid openerTabId, link to this node;
+}
+```
+
 Suggested changes
 ```
 function updateAction(tab) {
