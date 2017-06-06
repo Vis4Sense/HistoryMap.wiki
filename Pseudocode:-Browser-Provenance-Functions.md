@@ -1,9 +1,19 @@
 Suggested changes v2
 ```
 function onTabCreation(newTab) {
-    add a new action to the action array; 
-    if there is a valid openerTabId, link to this node;
+  add a new action to the action array use the information in newTab; 
+  if there is a valid openerTabId, link to this node;
 }
+
+function onTabUpdate(changeInfo, tab) {
+  if (previousTabStatus == complete && changeInfo.status == loading) { 
+    // there is a change in url
+    if (redirection) update current action/node;
+    if (user typed a new url || clicked a link) create a new action/node;
+  }      
+  if (changeInfo,status = complete) update node title/label if changed;
+}
+
 ```
 
 Suggested changes
