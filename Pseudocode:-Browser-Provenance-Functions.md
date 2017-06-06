@@ -11,7 +11,11 @@ function onTabUpdate(changeInfo, tab) {
     if (redirection) update current action/node;
     if (user typed a new url || clicked a link) create a new action/node;
   }      
-  if (changeInfo,status = complete) update node title/label if changed;
+  if (changeInfo.title) update node title/label;
+
+  // we may need to process other types of changeInfo
+
+  previousTabStatus = changeInfo.status;
 }
 
 ```
