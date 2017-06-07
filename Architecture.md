@@ -2,7 +2,7 @@
 
 The new architecture tries to follow the model-view-controller pattern
 
-![new architecture](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/new-architecture.jpg)
+![new architecture](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/new-architecture-2.jpg)
 
 [(source file)](https://docs.google.com/drawings/d/1pc0u82kHqJPIAu27gSNsxwOK2GbV2J94-2jKESm6pwc/edit?usp=sharing)
 
