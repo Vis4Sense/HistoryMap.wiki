@@ -1,0 +1,1 @@
+The current online SenseMap extension (https://tinyurl.com/sensemap1) now has Google Analytics installed using the instruction at https://developer.chrome.com/extensions/tut_analytics. It is tracking the background page.
