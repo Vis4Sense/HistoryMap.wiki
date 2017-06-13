@@ -29,6 +29,10 @@ Feel free to add other Sinon-related information you found useful here.
 
 Also you can view this YouTube Video by the Grave Hooper Fullstack Academy that introduces core Sinon.js functionality (https://www.youtube.com/watch?v=SvudHPTEsIk).
 
+Finally, this is the Phong explaining the tests he created with Jasmine only (no Sinon-Chrome) and Jasmine + Sinon-Chrome: https://youtu.be/wE3lW1AMc-s. 
+
+We will start with Jasmine + Sinon-Chrome for all the unit testing, for its 1) speed and 2) full control. After this is done, we will move to Jasmine only (run the test in the actual Chrome browser) for more realistic testing. 
+
 # Summary
 To summarise, this is the development process:
 1. Create the use case or user story (as a wiki page, until we find a better way);
