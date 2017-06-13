@@ -15,7 +15,7 @@ If this is your first time involved in the SenseMap development, the information
 
 1. We are using the github [project board](https://github.com/Vis4Sense/SenseMapExtension/projects/1) to keep track of who is working on what and the progress. This is very similar to other project management tools such as [Trello](https://trello.com/).
 
-1. Now, you are almost ready. Before diving into the coding, have a look of the SenseMap [[architecture|Architecture]] and existing bugs and planned features in the [issues](https://github.com/Vis4Sense/SenseMapExtension/issues). 
+1. Now, you are almost ready. Before diving into the coding, have a look of the SenseMap [[architecture|Architecture]] and existing bugs and planned features in the [issues](https://github.com/Vis4Sense/SenseMapExtension/issues). This is Phong, who coded the original SenseMap, explaining how the code in the simplified 'rebuild' branch works: https://youtu.be/0F2onoJ_3wQ
 
 1. Now you are ready! Make sure to follow the development process mentioned in the [[Summary section on the BDD and testing page|Testing and Behaviour Driven Development (BDD)]]:
 
