@@ -1,6 +1,6 @@
 # User story
 
-[[Use Case: Creating Nodes and Edges]]
+[[Use Case: Nodes and Edges]]
 
 # Testing
 
