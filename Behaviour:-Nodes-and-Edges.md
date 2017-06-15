@@ -10,22 +10,18 @@ Below are currently how the nodes and edges are created. However, they can (and 
 A new **node** is created in the SenseMap when the URL is changed. This can happen when user
 1. manually enters a URL (in the address bar);
 1. clicks a link on a page (doesn't matter whether the link is opened in the existing tab or a new tab/windows);
-1. performs any other interaction that causes change in URL, such as pressing a 'button'.
+1. performs any other interaction that causes change in URL, such as those leading to a Ajax call.
+   - This currently can't be detected.
 
 ## No new node
 There are also a few exceptions: 
 1. **Ignored URLs:** Currently all Chrome URLs are ignored. Examples are 'new tab' (`chrome://newTab`) and extension page (`chrome://extensions`). When such a page/url is opened, no new node is created in the history map.
 1. **URL Redirection:** In this case, user didn't perform any action, but rather the website changes the URL automatically. It often does not make much sense to show the intermediate URL (is there any case for showing it?).
+   - This currently can't be detected.
 
 ## Unclear cases
 There are also cases that are not decided yet:
 1. **Duplicating URLs:** what should happen when two tabs have the exact same url? Examples are the 'duplicate' option from the tab right-click menu and user types in the same url (such as google.com) in different tabs. Should there be one or two nodes?
-
-## Challenges
-Currently the rebuild branch can't detect 
-- Re-direction;
-- Ajax calls (no change to tab url).
-
 
 # Edge
 
