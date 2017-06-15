@@ -2,9 +2,13 @@
 
 In SenseMap, particularly the 'history map', the **_nodes_** represent the url/webpages user opened and the **_edges_** represent the relationships between the nodes. 
 
-Below are currently how the nodes and edges are created. However, they can (and will) change so long as it will make it easier for the users to understand what happened and/or conduct analysis (_**this is always the most important**_).
+Below are currently how the nodes and edges are created. However, they can (and will) change so long as it will make it easier for the users to understand what happened and/or conduct analysis (**this is always the most important**).
 
 # Node
+
+## Ignored URLs
+
+Currently all Chrome URLs are ignored. Examples are 'new tab' (chrome://newTab) and extension page (chrome://extensions). There are quite a few of these.
 
 ## New node
 
