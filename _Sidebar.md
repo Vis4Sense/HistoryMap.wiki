@@ -1,6 +1,6 @@
 # User story
 
-[[Use Case: Nodes and Edges]]
+[[Behaviour: Nodes and Edges]]
 
 # Testing
 
