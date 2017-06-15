@@ -1,4 +1,4 @@
-# User story
+# Behaviour
 
 [[Behaviour: Node and Edge Creation]]
 
