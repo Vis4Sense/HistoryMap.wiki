@@ -8,7 +8,7 @@ Below are currently how the nodes and edges are created. However, they can (and 
 
 ## Ignored URLs
 
-Currently all Chrome URLs are ignored. Examples are 'new tab' (chrome://newTab) and extension page (chrome://extensions). There are quite a few of these.
+Currently all Chrome URLs are ignored. Examples are 'new tab' (`chrome://newTab`) and extension page (`chrome://extensions`). There are quite a few of these.
 
 ## New node
 
