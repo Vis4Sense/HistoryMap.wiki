@@ -6,33 +6,31 @@ Below are currently how the nodes and edges are created. However, they can (and 
 
 # Node
 
-## Ignored URLs
-
-Currently all Chrome URLs are ignored. Examples are 'new tab' (`chrome://newTab`) and extension page (`chrome://extensions`). There are quite a few of these.
-
 ## New node
 
-A new **node** is created in the SenseMap when a new URL is added. This can be done by
+A new **node** is created in the SenseMap when the URL is changed. This can happen when user
 
-1. manually entering the URL (in the address bar)
-1. clicking a link on a page
-1. any other user interaction that causes change in URL, such as pressing a button or right clicking and then choosing 'open in new tab'
-
-It doesn't matter whether the new URL is opened in the existing tab or a new tab/windows.
+1. manually enters a URL (in the address bar);
+1. clicks a link on a page (doesn't matter whether the link is opened in the existing tab or a new tab/windows);
+1. performs any other interaction that causes change in URL, such as pressing a 'button'.
 
 ## No new node
 
-1. URL Redirection
-1. Refresh existing tab
-1. Enter URL in a empty tab
+There are also a few exceptions: 
+
+1. **Ignored URLs:** Currently all Chrome URLs are ignored. Examples are 'new tab' (`chrome://newTab`) and extension page (`chrome://extensions`). When such a page/url is opened, no new node is created in the history map.
+1. **URL Redirection:** In this case, user didn't perform any action, but rather the website changes the URL automatically. It often does not make much sense to show the intermediate URL (is there any case for showing it?).
+
+## Unclear cases
+
+There are also cases that are not decided yet:
+
+1. **Duplicating URLs:** what should happen when two tabs have the exact same url? Examples are the 'duplicate' option from the tab right-click menu and user types in the same url (such as google.com) in different tabs. Should there be one or two nodes?
+
 
 ## Challenges
 
-* Currently SenseMap waits for a page to be fully loaded before creating its node. This can be an issue when a page takes a long time to complete loading.
-
-~~It can be difficult to get the right (concise) URL when page re-direction happens.~~
-* Google search result links are very long, containing the actual URL. It is possible to parse this to get the real URL. However, do we have do this manually for each website?
-* Some page redirection results in completely different URL, so it will not be possible get the real URL from parsing. In such case, it is not clear how to detect there is a redirection happening and then wait for how long to get the new URL.
+- It can be difficult to get the right (concise) URL when page re-direction happens.
 
 # Edge
 
