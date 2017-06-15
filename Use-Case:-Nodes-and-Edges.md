@@ -1,6 +1,6 @@
 # Overview
 
-In SenseMap, particularly the 'history map', the _nodes_ represent the url/webpages user opened and the _edges_ represent the relationships between the nodes. 
+In SenseMap, particularly the 'history map', the **_nodes_** represent the url/webpages user opened and the **edges** represent the relationships between the nodes. 
 
 Below are currently how the nodes and edges are created. However, they can (and will) change so long as it will make it easier for the users to understand what happened (this is always the most important).
 
