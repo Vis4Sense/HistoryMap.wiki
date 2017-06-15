@@ -1,6 +1,6 @@
 # User story
 
-[[Behaviour: Nodes and Edges]]
+[[Behaviour: Node and Edge Creation]]
 
 # Testing
 
