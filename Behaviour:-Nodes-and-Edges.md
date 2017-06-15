@@ -36,4 +36,6 @@ If there is no new node, there is no new edge.
 
 ## Unclear
 
-For case 1 under 'New Node', the manually entered URL can be either related to current page or not. For the former, it should be linked; for the latter, it should not. The current implementation links the two. Maybe we should ask user to always start a new empty tab for a manual url that is not relevant?
+For case 1 under 'New Node', the manually entered URL can be either related to current page or not. For the former, it should be linked; for the latter, it should not. The current implementation links the two. 
+
+**Maybe we should ask user to always start a new empty tab for a manual url that is not relevant?**
