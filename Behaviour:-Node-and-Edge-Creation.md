@@ -10,7 +10,7 @@ Below are currently how the nodes and edges are created. However, they can (and 
 A new **node** is created in the SenseMap when the URL is changed. This can happen when user
 1. manually enters a URL (in the address bar);
 1. clicks a link on a page (doesn't matter whether the link is opened in the existing tab or a new tab/windows);
-1. performs any other interaction that causes change in URL, such as those leading to a Ajax call.
+1. performs any other interaction that causes change in the page but not the URL, such as Ajax call.
    - This currently can't be detected.
 
 ## No new node
