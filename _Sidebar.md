@@ -18,7 +18,7 @@
 
 # Meetings
 
-[[Meeting Minutes template]]
+[[Meeting Minutes template [dd.mm.yyyy]]]
 
 # Others
 
