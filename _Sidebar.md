@@ -16,6 +16,10 @@
 
 [[Pseudocode: browser provenance.js]]
 
+# Meetings
+
+[[Meeting Minutes template]]
+
 # Others
 
 [[Git branches and team work]]
