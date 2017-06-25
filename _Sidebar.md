@@ -18,7 +18,7 @@
 
 # Meetings
 
-[[Meeting Minutes template [dd.mm.yyyy]]]
+[Meeting Minutes template](https://github.com/Vis4Sense/SenseMapExtension/wiki/Meeting-Minutes-template-%5Bdd.mm.yyyy%5D)
 
 # Others
 
