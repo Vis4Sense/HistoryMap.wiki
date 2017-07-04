@@ -1,13 +1,15 @@
+(The features in brackets are optional)
+
 Browser window
 - Text highlighting
 - Image highlighting (what about multiple images?)
-- Making note
+- Annotation
 - Going back to a highlighting or note
 
 History Map
 - page screenshot
 - auto panning/zooming to keep the current node in focus
-- (auto node resizing to fit more nodes (resize older nodes first))
+- auto node resizing to fit more nodes (resize older nodes first)
 - (node label disambiguation)
 
 Backend
@@ -17,5 +19,7 @@ Backend
 - (share session)
 - (search session)
 
-Not included
-- Knowledge map
+Optional
+- Knowledge map (free-form sensemaking)
+- Notes: all the highlights and annotations
+- Table for comparison (for online shopping)
