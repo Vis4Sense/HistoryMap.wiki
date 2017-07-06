@@ -19,6 +19,10 @@ Backend
 - (share session)
 - (search session)
 
+Data analysis
+- Data collected from SenseMap
+- Google Analytics
+
 Optional
 - Knowledge map (free-form sensemaking)
 - Notes: all the highlights and annotations
