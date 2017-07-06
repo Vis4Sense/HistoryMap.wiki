@@ -12,7 +12,7 @@ History Map
 - auto node resizing to fit more nodes (resize older nodes first)
 - (node label disambiguation)
 
-Backend
+Backend (mongoDB and Rest API)
 - User login
 - Save session
 - Retrieve session
