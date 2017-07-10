@@ -7,7 +7,7 @@ Browser window
 - Going back to a highlighting or note
 
 History Map
-- page screenshot
+- page screenshot (for each node)
 - auto panning/zooming to keep the current node in focus
 - auto node resizing to fit more nodes (resize older nodes first)
 - (node label disambiguation)
