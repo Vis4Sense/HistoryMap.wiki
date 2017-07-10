@@ -30,5 +30,5 @@ Data analysis
 
 Optional
 - Knowledge map (free-form sensemaking)
-- Notes: all the highlights and annotations
+- Notes: all the highlights and annotations (a different view of history map?)
 - Table for comparison (for online shopping)
