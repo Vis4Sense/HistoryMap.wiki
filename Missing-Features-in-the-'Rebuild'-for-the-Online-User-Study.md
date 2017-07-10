@@ -13,8 +13,8 @@ History Map
 - node border: dashed for unopened
 - (closed node: transparent?)
 - auto panning/zooming to keep the active tab in focus
-- auto node resizing to fit more nodes (resize older nodes first)
-- (node label disambiguation)
+- (auto node resizing to fit more nodes: resize older nodes first)
+- node label disambiguation
 
 Backend (mongoDB and Rest API)
 - User login
