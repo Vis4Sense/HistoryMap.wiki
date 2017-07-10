@@ -22,7 +22,7 @@ Backend (mongoDB and Rest API)
 - Retrieve session
 - (share session)
 - (search session)
-- create different experiment conditions programmatically
+- create different experiment conditions programmatically (via vis config file?)
 
 Data analysis
 - Data collected from SenseMap
