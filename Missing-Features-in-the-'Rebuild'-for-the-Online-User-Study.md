@@ -8,6 +8,10 @@ Browser window
 
 History Map
 - page screenshot (for each node)
+- node background colour (active and favourite node)
+- (last a few opened tabs - using node background colour)
+- node border: dashed for unopened
+- (closed node: transparent?)
 - auto panning/zooming to keep the current node in focus
 - auto node resizing to fit more nodes (resize older nodes first)
 - (node label disambiguation)
