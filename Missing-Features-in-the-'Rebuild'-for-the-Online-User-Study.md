@@ -12,7 +12,7 @@ History Map
 - (last a few opened tabs - using node background colour)
 - node border: dashed for unopened
 - (closed node: transparent?)
-- auto panning/zooming to keep the current node in focus
+- auto panning/zooming to keep the active tab in focus
 - auto node resizing to fit more nodes (resize older nodes first)
 - (node label disambiguation)
 
