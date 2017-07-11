@@ -14,7 +14,7 @@ History Map
 - page screenshot (shows when mouse over a node) *
 - node background colour: active tab - blue; favourite/starred node - yellow *
 - node border: dashed for unopened tabs; solid for opened tabs *
-- auto panning/zooming to keep the active tab in focus
+- auto panning/zooming to keep the active tab in focus *
 - node label disambiguation (compare the node label with its parent's and hide the duplicate part)
 - (last a few opened tabs - using node background colour?)
 - (closed tab: transparent node?) possible issue: all nodes will be transparent after loading a saved session.
