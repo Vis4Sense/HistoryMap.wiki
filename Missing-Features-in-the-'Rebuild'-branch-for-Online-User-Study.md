@@ -1,13 +1,14 @@
 (The features in brackets are optional)
-* Item marked with a '*' means the code is available in the 'master' branch.
+
+Item marked with a * means the code is available in the 'master' branch.
 
 # Front End
 
 Browser window
-- Text highlighting
-- Image highlighting (what about multiple images?)
-- Annotation
-- Going back to a highlighting or note
+- Text highlighting *
+- Image highlighting * (what about multiple images?)
+- Annotation *
+- Going back to a highlighting or note*
 
 History Map
 - page screenshot (for each node)
