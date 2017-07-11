@@ -1,6 +1,6 @@
 (The features in brackets are optional)
 
-Item marked with a * means the code is available in the 'master' branch; item without a * means some new code is needed.
+Item marked with a * means at least some code is available in another branch: the 'master' branch or the 'rebuild-old'; item without a * means some new code is needed.
 
 # Front End
 
@@ -22,17 +22,17 @@ History Map
 
 # Backend 
 
-mongoDB and Rest API
-- User login
-- Save session
-- Retrieve session
+MongoDB and Rest API
+- User login using chrome account *
+- Save current SenseMap session to the MongoDB using its Rest API *
+- Retrieve a previously saved SenseMap session from the MongoDB using its Rest API *
 - (share session)
 - (search session)
-- create different experiment conditions programmatically (via vis config file?)
 
-Data analysis
-- Data collected from SenseMap
-- Google Analytics
+Experiment and Data analysis
+- Statistical analysis of SenseMap data *
+- Statistical analysis of SenseMap Google Analytics data *
+- Create different experiment conditions programmatically (via vis config file?)
 
 Optional
 - Knowledge map (free-form sensemaking)
