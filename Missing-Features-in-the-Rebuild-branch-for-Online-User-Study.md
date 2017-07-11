@@ -4,13 +4,13 @@ Item marked with a * means at least some code is available in another branch: th
 
 # Front End
 
-Browser window
+## Browser window
 - Text highlighting *
 - Image highlighting * (what about multiple images?)
 - Annotation *
 - Going back to a tab or highlighting/annotation by clicking on the node in History Map *
 
-History Map
+## History Map
 - page screenshot (shows when mouse over a node) *
 - node background colour: active tab - blue; favourite/starred node - yellow *
 - node border: dashed for unopened tabs; solid for opened tabs *
