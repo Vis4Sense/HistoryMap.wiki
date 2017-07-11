@@ -1,6 +1,6 @@
 (The features in brackets are optional)
 
-Item marked with a * means at least some code is available in another branch: the 'master' branch or the 'rebuild-old'; item without a * means some new code is needed.
+Item marked with a * means at least some code is available in another branch: the 'master' branch or the 'rebuild-old'.
 
 # Front End
 
