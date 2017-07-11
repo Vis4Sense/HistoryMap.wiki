@@ -8,7 +8,7 @@ Browser window
 - Text highlighting *
 - Image highlighting * (what about multiple images?)
 - Annotation *
-- Going back to a highlighting or note *
+- Going back to a tab or highlighting/annotation by clicking on the node in History Map *
 
 History Map
 - page screenshot (shows when mouse over a node) *
