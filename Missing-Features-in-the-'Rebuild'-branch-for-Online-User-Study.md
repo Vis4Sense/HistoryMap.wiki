@@ -20,6 +20,12 @@ History Map
 - (closed tab: transparent node?) possible issue: all nodes will be transparent after loading a saved session.
 - (auto node resizing to fit more nodes: resize older nodes first)
 
+Notes: all the highlights and annotations (a different view of history map?)
+
+Comparison table for online shopping *
+
+(Knowledge map: free-form sensemaking)
+
 # Backend 
 
 MongoDB and Rest API
@@ -33,8 +39,3 @@ Experiment and Data analysis
 - Statistical analysis of SenseMap data *
 - Statistical analysis of SenseMap Google Analytics data *
 - Create different experiment conditions programmatically (via vis config file?)
-
-Optional
-- Knowledge map (free-form sensemaking)
-- Notes: all the highlights and annotations (a different view of history map?)
-- Table for comparison (for online shopping)
