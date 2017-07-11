@@ -1,4 +1,7 @@
 (The features in brackets are optional)
+* Item marked with a '*' means the code is available in the 'master' branch.
+
+# Front End
 
 Browser window
 - Text highlighting
@@ -16,7 +19,9 @@ History Map
 - (auto node resizing to fit more nodes: resize older nodes first)
 - node label disambiguation
 
-Backend (mongoDB and Rest API)
+# Backend 
+
+mongoDB and Rest API
 - User login
 - Save session
 - Retrieve session
