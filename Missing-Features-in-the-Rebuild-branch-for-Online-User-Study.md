@@ -4,13 +4,13 @@ Item marked with a * means at least some code is available in another branch: th
 
 # Front End
 
-## Browser window
+Browser window
 - Text highlighting *
 - Image highlighting * (what about multiple images?)
 - Annotation *
 - Going back to a tab or highlighting/annotation by clicking on the node in History Map *
 
-## History Map
+History Map
 - page screenshot (shows when mouse over a node) *
 - node background colour: active tab - blue; favourite/starred node - yellow *
 - node border: dashed for unopened tabs; solid for opened tabs *
@@ -20,22 +20,22 @@ Item marked with a * means at least some code is available in another branch: th
 - (closed tab: transparent node?) possible issue: all nodes will be transparent after loading a saved session.
 - (auto node resizing to fit more nodes: resize older nodes first)
 
-## Notes: all the highlights and annotations (a different view of history map?)
+Notes: all the highlights and annotations (a different view of history map?)
 
-## Comparison table for online shopping *
+Comparison table for online shopping *
 
-## (Knowledge map: free-form sensemaking)
+(Knowledge map: free-form sensemaking)
 
 # Backend 
 
-## MongoDB and Rest API
+MongoDB and Rest API
 - User login using chrome account *
 - Save current SenseMap session to the MongoDB using its Rest API *
 - Retrieve a previously saved SenseMap session from the MongoDB using its Rest API *
 - (share session)
 - (search session)
 
-## Experiment and Data analysis
+Experiment and Data analysis
 - Statistical analysis of SenseMap data *
 - Statistical analysis of SenseMap Google Analytics data
 - Create different experiment conditions programmatically (via vis config file?)
