@@ -14,8 +14,8 @@
 
 1. Explanation of how the browser-provenance.js works: The browser-provenance.js has changed quite a bit since Phong’s last talk, and I will explain how it works currently.
 
-    - The 'changeInfo' status
-    - The logic to detect URL change, redirection, etc.
+   - The 'changeInfo' status
+   - The logic to detect URL change, redirection, etc.
 
 2. Update on the sinon testing: Phong and I have also been improving the sinon testing, and Phong will show the latest example of testing (spoiler: much cleaner than before)
 
