@@ -33,4 +33,4 @@
 
    - Create the 'behaviour' of each features in [[Missing Features in the Rebuild branch for Online User Study]]
    - Decide the frontend and backend team
-   - Decide the milestone (scrum target) for July, August, and September
+   - Decide the milestone (scrum target) for each week
