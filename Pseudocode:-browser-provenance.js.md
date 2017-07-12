@@ -1,4 +1,4 @@
-```
+```JavaScript
 function onTabCreation(newTab) {
     addNode(newTab);
 }
