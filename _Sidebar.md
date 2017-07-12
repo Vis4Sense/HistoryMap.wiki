@@ -22,6 +22,8 @@
 
 [Meeting Minutes template](https://github.com/Vis4Sense/SenseMapExtension/wiki/Meeting-Minutes-template-%5Bdd.mm.yyyy%5D)
 
+[[Meeting 13 July 2017]]
+
 # Others
 
 [[Git branches and team work]]
