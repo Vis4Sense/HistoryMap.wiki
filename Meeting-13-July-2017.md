@@ -22,8 +22,15 @@
    - Test/run the actual extension code (the old test example does not)
    - Move the test code from 'beforeAll' (only meant for setup) to within 'it'
 
+3. Discussions about individual progress.
+
 3. Planning. We almost passed the learning stage, and will move a bit faster from now on. There are still quite a few features missing for the online study. Have a look [[Missing Features in the Rebuild branch for Online User Study]] and see which part you will be interested in. We will need to set the goals for Jul, Aug, and Sep, so we can start the experiment after Sep.
+   - Go through the features on [[Missing Features in the Rebuild branch for Online User Study]]
 
 # Discussion Points
 
 # Action Points
+
+   - Create the 'behaviour' of each features in [[Missing Features in the Rebuild branch for Online User Study]]
+   - Decide the team
+   - Decide the milestone (scrum target) for July, August, and September
