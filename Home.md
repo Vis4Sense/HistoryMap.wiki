@@ -19,7 +19,7 @@ If this is your first time involved in the SenseMap development, the information
 
 1. Now you are ready! Make sure to follow the development process mentioned in the [[Summary section on the BDD and testing page|Testing and Behaviour Driven Development (BDD)]]:
 
-   1. Create the use case or user story (as a wiki page such as [[this one|Use Case: Creating Nodes and Edges]], until we find a better way);
+   1. Create the use case or user story (as a wiki page such as [[this one|Behaviour: Node and Edge Creation]], until we find a better way);
    1. Create you own branch (as described [here](https://help.github.com/articles/github-flow/));
    1. Create the test suites and specs (using Jasmine) based on the user case or user story;
    1. Write the JS code according to use case/user story;
