@@ -17,7 +17,7 @@
    - The 'changeInfo' status and 'tab' object.
    - The logic to detect URL change, redirection, etc.
 
-Screen recording (no sound from headphone): https://youtu.be/U5z8QMXG2yo 
+(Screen recording (no sound from headphone): https://youtu.be/U5z8QMXG2yo)
 
 2. Update on the sinon testing: Phong and I have also been improving the sinon testing, and Phong will show the latest example of testing (spoiler: much cleaner than before)
    - Focus on sinon testing: does not require async testing, which is causing problems
@@ -25,7 +25,7 @@ Screen recording (no sound from headphone): https://youtu.be/U5z8QMXG2yo
    - Move the test code from 'beforeAll' (only meant for setup) to within 'it'
    - Test should be independent of the code, i.e., changes in the code should not affect the test. 
 
-Screen recording (again no sound from headphone) https://youtu.be/gFRJytlMI6E
+(Screen recording (again no sound from headphone) https://youtu.be/gFRJytlMI6E)
 
 3. Discussions about individual progress.
 
