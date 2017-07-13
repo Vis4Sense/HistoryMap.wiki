@@ -10,6 +10,8 @@
 
 [Video: Testing with Jasmine and Sinon-Chrome](https://youtu.be/wE3lW1AMc-s)
 
+[Video: updated Sinon testing](https://youtu.be/gFRJytlMI6E)
+
 # Code
 
 [[Architecture]]
