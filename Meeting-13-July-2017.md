@@ -36,7 +36,7 @@ Frontend: Humzah?
 
 Backend: Reday?, Shahzaib?
 
-- This is completely temporary, and we will revisit this after we finish the 'behaviour' for the missing features. 
+- This is **completely temporary**, and we will revisit this after we finish the 'behaviour' for the missing features. 
 
 - This is also the possibility to be involved on both front and back end. 
 
