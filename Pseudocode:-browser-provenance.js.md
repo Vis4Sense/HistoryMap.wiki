@@ -1,3 +1,5 @@
+[Video: how browserProvenance.js works](https://youtu.be/U5z8QMXG2yo)
+
 ```JavaScript
 function onTabCreation(newTab) {
     addNode(newTab);
