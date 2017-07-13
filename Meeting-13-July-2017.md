@@ -33,6 +33,7 @@
 # Discussion Points
 
 Frontend: Humzah
+
 Backend: Reday, Shahzaib
 
 # Action Points
