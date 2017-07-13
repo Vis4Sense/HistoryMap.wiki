@@ -17,7 +17,7 @@
    - The 'changeInfo' status and 'tab' object.
    - The logic to detect URL change, redirection, etc.
 
-(Screen recording (no sound from headphone): https://youtu.be/U5z8QMXG2yo)
+(Screen recording (only Kai's voice): https://youtu.be/U5z8QMXG2yo)
 
 2. Update on the sinon testing: Phong and I have also been improving the sinon testing, and Phong will show the latest example of testing (spoiler: much cleaner than before)
    - Focus on sinon testing: does not require async testing, which is causing problems
@@ -25,7 +25,7 @@
    - Move the test code from 'beforeAll' (only meant for setup) to within 'it'
    - Test should be independent of the code, i.e., changes in the code should not affect the test. 
 
-(Screen recording (again no sound from headphone) https://youtu.be/gFRJytlMI6E)
+(Screen recording (only Kai's voice) https://youtu.be/gFRJytlMI6E)
 
 3. Discussions about individual progress.
 
@@ -34,7 +34,7 @@
 3. Planning. We almost passed the learning stage, and will move a bit faster from now on. There are still quite a few features missing for the online study. Have a look [[Missing Features in the Rebuild branch for Online User Study]] and see which part you will be interested in. We will need to set the goals for Jul, Aug, and Sep, so we can start the experiment after Sep.
    - Go through the features on [[Missing Features in the Rebuild branch for Online User Study]]
 
-(Screen recording https://youtu.be/kBb6mcSdBD8)
+(Screen recording (only Kai's voice) https://youtu.be/kBb6mcSdBD8)
 
 # Discussion Points
 
