@@ -36,6 +36,10 @@ Frontend: Humzah?
 
 Backend: Reday?, Shahzaib?
 
+- This is completely temporary, and we will revisit this after we finish the 'behaviour' for the missing features. 
+
+- This is also the possibility to be involved on both front and back end. 
+
 # Action Points
    - File renaming, such as from 'browser-provenance.js' to 'browserProvenance.js'
    - Update existing test using the new sinon example and merge the test specs into the rebuild branch.
