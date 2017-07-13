@@ -21,6 +21,7 @@
    - Focus on sinon testing: does not require async testing, which is causing problems
    - Test/run the actual extension code (the old test example does not)
    - Move the test code from 'beforeAll' (only meant for setup) to within 'it'
+   - Test should be independent of the code, i.e., changes in the code should not affect the test. 
 
 3. Discussions about individual progress.
 
