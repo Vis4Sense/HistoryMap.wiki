@@ -1,7 +1,6 @@
 # Participants
 
 - Kai
-- Ameesha
 - Humzah
 - Reday
 - Shahzaib
@@ -9,6 +8,7 @@
 ## Absent
 
 - Phong
+- Ameesha
 
 # Agenda (to discuss)
 
