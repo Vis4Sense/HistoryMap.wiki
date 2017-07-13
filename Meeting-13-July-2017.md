@@ -34,6 +34,8 @@
 3. Planning. We almost passed the learning stage, and will move a bit faster from now on. There are still quite a few features missing for the online study. Have a look [[Missing Features in the Rebuild branch for Online User Study]] and see which part you will be interested in. We will need to set the goals for Jul, Aug, and Sep, so we can start the experiment after Sep.
    - Go through the features on [[Missing Features in the Rebuild branch for Online User Study]]
 
+(Screen recording https://youtu.be/kBb6mcSdBD8)
+
 # Discussion Points
 
 Frontend: Humzah?
