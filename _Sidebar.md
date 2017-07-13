@@ -18,9 +18,7 @@
 
 [Video: overview of SenseMap code](https://youtu.be/0F2onoJ_3wQ)
 
-[Video: how browserProvenance.js works](https://youtu.be/U5z8QMXG2yo)
-
-[[Pseudocode: browser provenance.js]]
+[[How browserProvenance.js works]]
 
 # Meetings
 
