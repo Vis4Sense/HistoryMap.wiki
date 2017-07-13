@@ -45,6 +45,7 @@ Backend: Reday?, Shahzaib?
 - This is also the possibility to be involved on both front and back end. 
 
 # Action Points
+   - Only sinon testing now; we will come back to Jasmine (real browser) testing later.
    - ~~File renaming, such as from 'browser-provenance.js' to 'browserProvenance.js'~~
    - **(Everyone) Update existing test using the new sinon example and merge the test specs into the rebuild branch (before the 'behaviour', by the end of this week?)**.
    - Create the 'behaviour' of each features in [[Missing Features in the Rebuild branch for Online User Study]]
