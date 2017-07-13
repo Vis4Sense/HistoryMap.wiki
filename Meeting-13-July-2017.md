@@ -32,6 +32,9 @@
 
 # Discussion Points
 
+Frontend: Humzah
+Backend: Reday, Shahzaib
+
 # Action Points
    - File renaming, such as from 'browser-provenance.js' to 'browserProvenance.js'
    - Create the 'behaviour' of each features in [[Missing Features in the Rebuild branch for Online User Study]]
