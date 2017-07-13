@@ -39,3 +39,5 @@ Experiment and Data analysis
 - Statistical analysis of SenseMap data *
 - Statistical analysis of SenseMap Google Analytics data
 - Create different experiment conditions programmatically (via vis config file?)
+- AB testing of different SenseMap design/feature
+- Derive user behaviour/thinking/strategy (with machine learning?)
