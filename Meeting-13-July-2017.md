@@ -25,6 +25,8 @@ Screen recording (no sound from headphone): https://youtu.be/U5z8QMXG2yo
    - Move the test code from 'beforeAll' (only meant for setup) to within 'it'
    - Test should be independent of the code, i.e., changes in the code should not affect the test. 
 
+Screen recording (again no sound from headphone) https://youtu.be/gFRJytlMI6E
+
 3. Discussions about individual progress.
 
    - Improve the test coverage: including more test cases/URLs
