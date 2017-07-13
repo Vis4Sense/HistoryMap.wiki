@@ -38,6 +38,7 @@ Backend: Reday?, Shahzaib?
 
 # Action Points
    - File renaming, such as from 'browser-provenance.js' to 'browserProvenance.js'
+   - Update existing test using the new sinon example and merge the test specs into the rebuild branch.
    - Create the 'behaviour' of each features in [[Missing Features in the Rebuild branch for Online User Study]]
    - Decide the frontend and backend team
    - Decide the milestone (scrum target) for each week
