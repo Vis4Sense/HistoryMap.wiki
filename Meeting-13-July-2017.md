@@ -32,9 +32,9 @@
 
 # Discussion Points
 
-Frontend: Humzah
+Frontend: Humzah?
 
-Backend: Reday, Shahzaib
+Backend: Reday?, Shahzaib?
 
 # Action Points
    - File renaming, such as from 'browser-provenance.js' to 'browserProvenance.js'
