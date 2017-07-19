@@ -13,29 +13,31 @@ Browser window
 - Going back to a tab or highlighting/annotation by clicking on the node in History Map *
 
 History Map
-- page screenshot (shows when mouse over a node) *
 - node background colour: active tab - blue; favourite/starred node - yellow *
 - node border: dashed for unopened tabs; solid for opened tabs *
 - auto panning/zooming to keep the active tab in focus *
 - node label disambiguation (compare the node label with its parent's and hide the duplicate part)
+- page screenshot (shows when mouse over a node) *
 - (last a few opened tabs - using node background colour?)
 - (closed tab: transparent node?) possible issue: all nodes will be transparent after loading a saved session.
 - (auto node resizing to fit more nodes: resize older nodes first)
 
 Notes: all the highlights and annotations (a different view of history map?)
 
-Comparison table for online shopping *
-
-(Knowledge map: free-form sensemaking)
+Knowledge map
+- A specialised knowledge map for online shopping: a comparison table? *
 
 # Backend 
 
+User login using chrome account *
+
 MongoDB and Rest API
-- User login using chrome account *
 - Save current SenseMap session to the MongoDB using its Rest API *
 - Retrieve a previously saved SenseMap session from the MongoDB using its Rest API *
-- (share session)
-- (search session)
+
+(search session)
+
+(share session)
 
 # Experiment design and analysis
 - List all hypothesis
