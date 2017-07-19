@@ -2,7 +2,7 @@
 
 [[Behaviour: Node and Edge Creation]]
 
-[[Missing Features in the Rebuild branch for Online User Study]]
+[[Missing Features for Online Study]]
 
 # Testing
 
