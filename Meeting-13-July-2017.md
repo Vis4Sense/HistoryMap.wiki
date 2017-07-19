@@ -31,8 +31,8 @@
 
    - Improve the test coverage: including more test cases/URLs
 
-3. Planning. We almost passed the learning stage, and will move a bit faster from now on. There are still quite a few features missing for the online study. Have a look [[Missing Features in the Rebuild branch for Online User Study]] and see which part you will be interested in. We will need to set the goals for Jul, Aug, and Sep, so we can start the experiment after Sep.
-   - Go through the features on [[Missing Features in the Rebuild branch for Online User Study]]
+3. Planning. We almost passed the learning stage, and will move a bit faster from now on. There are still quite a few features missing for the online study. Have a look [[Missing Features for Online Study]] and see which part you will be interested in. We will need to set the goals for Jul, Aug, and Sep, so we can start the experiment after Sep.
+   - Go through the features on [[Missing Features for Online Study]]
 
 (Screen recording (only Kai's voice) https://youtu.be/kBb6mcSdBD8)
 
@@ -50,7 +50,7 @@ Backend: Reday?, Shahzaib?
    - Only sinon testing now; we will come back to Jasmine (real browser) testing later.
    - ~~File renaming, such as from 'browser-provenance.js' to 'browserProvenance.js'~~
    - **(Everyone) Update existing test using the new sinon example and merge the test specs into the rebuild branch (before the 'behaviour', by the end of this week?)**.
-   - Create the 'behaviour' of each features in [[Missing Features in the Rebuild branch for Online User Study]]
+   - Create the 'behaviour' of each features in [[Missing Features for Online Study]]
         - **Reday and Shahzaib to complete the 'behaviour' for the backend ~~by next week~~**
         - **Humzah and Kai to complete the 'behaviour' for the frontend ~~by next week~~**
    - Decide the frontend and backend team
