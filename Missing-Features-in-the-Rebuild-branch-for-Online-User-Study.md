@@ -37,9 +37,13 @@ MongoDB and Rest API
 - (share session)
 - (search session)
 
-Experiment and Data analysis
+# Experiment design and analysis
+- List all hypothesis
+- Create different experiment conditions programmatically (via vis config file?)
+- Implement the required data collection (e.g. what data is needed for the hypothesis testing and machine learning)
+
+## After the experiment
 - Statistical analysis of SenseMap data *
 - Statistical analysis of SenseMap Google Analytics data
-- Create different experiment conditions programmatically (via vis config file?)
-- AB testing of different SenseMap design/feature
 - Derive user behaviour/thinking/strategy (with machine learning?)
+
