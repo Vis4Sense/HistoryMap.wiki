@@ -12,6 +12,7 @@ A new **node** is created in the SenseMap when the URL is changed. This can happ
 1. clicks a link on a page (doesn't matter whether the link is opened in the existing tab or a new tab/windows);
 1. performs any other interaction that causes change in the page but not the URL, such as Ajax call.
    - This currently can't be detected.
+1. For tabs opened before SenseMap is run, currently no node is created in the history map when SenseMap is started. A node is added if such a tab is reloaded.
 
 ## No new node
 There are also a few exceptions: 
