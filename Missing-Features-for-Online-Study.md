@@ -17,12 +17,11 @@ History Map
 - node border: dashed for unopened tabs; solid for opened tabs *
 - auto panning/zooming to keep the active tab in focus *
 - node label disambiguation (compare the node label with its parent's and hide the duplicate part)
+- Notes: showing only the highlights and annotations (a different view of history map?)
 - page screenshot (shows when mouse over a node) *
 - (last a few opened tabs - using node background colour?)
 - (closed tab: transparent node?) possible issue: all nodes will be transparent after loading a saved session.
 - (auto node resizing to fit more nodes: resize older nodes first)
-
-Notes: all the highlights and annotations (a different view of history map?)
 
 Knowledge map
 - A specialised knowledge map for online shopping: a comparison table? *
