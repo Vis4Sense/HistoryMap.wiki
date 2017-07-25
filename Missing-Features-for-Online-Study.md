@@ -15,6 +15,7 @@ Browser window
 History Map
 - node background colour: active tab - blue; favourite/starred node - yellow *
 - node border: dashed for unopened tabs; solid for opened tabs *
+- do we show that when different nodes have the same URL?
 - auto panning/zooming to keep the active tab in focus *
 - node label disambiguation (compare the node label with its parent's and hide the duplicate part)
 - Notes: showing only the highlights and annotations (a different view of history map?)
