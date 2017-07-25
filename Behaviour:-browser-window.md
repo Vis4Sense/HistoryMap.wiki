@@ -19,8 +19,10 @@
 # Annotation
 
 - After text or image is highlighted, clicking it will show the option to enter a note.
+   - Is it necessary to highlight text or image first?
 - Selecting that will pop up a text window to enter the annotation.
 - Text or image has annotation will have an note icon added to it. 
 - The annotation will also show in the history map node, together with the text highlight.
+- Click on the note icon will show the option to edit or delete it. 
 
 # Going back to a tab or highlighting/annotation by clicking on the node in History Map *
