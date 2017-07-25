@@ -1,7 +1,7 @@
 # Text highlighting
 
 - After user select some text on a webpage, he/she can select 'highlight' from the right-click menu. 
-   - The background of the selected text changes to 'yellow' on the webpage.
+   - The background of the selected text changes to 'yellow' on the webpage. What about other option such as 'underline'?
    - The selected text will then be saved to the node for this webpage in the history map and displayed under the title. 
    - Is it possible or a good idea to have a popup menu without having to right-click first?
 
@@ -16,8 +16,11 @@
 
 - what about multiple images?
 
+# Annotation
 
-# Annotation *
-
+- After text or image is highlighted, clicking it will show the option to enter a note.
+- Selecting that will pop up a text window to enter the annotation.
+- Text or image has annotation will have an note icon added to it. 
+- The annotation will also show in the history map node, together with the text highlight.
 
 # Going back to a tab or highlighting/annotation by clicking on the node in History Map *
