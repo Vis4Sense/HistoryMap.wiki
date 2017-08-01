@@ -26,9 +26,11 @@
 
 # Meetings
 
-[Meeting Minutes template](https://github.com/Vis4Sense/SenseMapExtension/wiki/Meeting-Minutes-template-%5Bdd.mm.yyyy%5D)
+[[Meeting  - 4 Aug 2017 - Backend]]
 
 [[Meeting 13 July 2017]]
+
+[[Meeting Minutes template [dd.mm.yyyy]]
 
 # Others
 
