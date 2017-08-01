@@ -2,6 +2,10 @@
 
 [[Behaviour: Node and Edge Creation]]
 
+[[Behaviour: Browser Window]]
+
+[[Behaviour: Backend]]
+
 [[Missing Features for Online Study]]
 
 # Testing
