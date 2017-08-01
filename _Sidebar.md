@@ -30,7 +30,7 @@
 
 [[Meeting 13 July 2017]]
 
-[[Meeting Minutes template [dd.mm.yyyy]]
+[[Meeting Minutes template [dd.mm.yyyy]]]
 
 # Others
 
