@@ -11,3 +11,18 @@
 
 4. Search session
 - Locate the Keyword inside the database and display the results in a form of list 
+
+
+# Phong's version
+
+*Note: this kind of document should be understandable by and relevant to end users.*
+
+### User authentication
+When a user opens SenseMap extension:
+- If the user isn't signed in with a Google account yet, a message should be displayed to ask the user to sign in. The message should contain a link/button for Google sign in.
+- If the user is already signed in, the user's homepage should be displayed.
+
+### SenseMap session
+- When a user performs any action that makes the history map changes, such information should be saved automatically. Some examples: open a page (new node added), highlight text in a page (text added to node).
+- User should be able to view all of his sessions. From his homepage?
+- When a user selects a session, the entire session should be reloaded as exactly the last time it opened.
