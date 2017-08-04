@@ -12,5 +12,9 @@ Absent: Ameesha, Humzah
 # Discussion Points
 
 # Action Points
-- Reday and Shahzaib to complete the backend behaviour wiki first.
-- Reday and Shahzaib then to decide the distribution of the work.
+1. Reday and Shahzaib to complete the backend behaviour wiki first.
+1. Reday and Shahzaib then to decide the distribution of the work.
+1. Create the test for identity api
+1. Google identity api
+1. Create tests for REST API
+1. MongoDB REST API with Node.js
