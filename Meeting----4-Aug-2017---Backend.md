@@ -12,3 +12,5 @@ Absent: Ameesha, Humzah
 # Discussion Points
 
 # Action Points
+- Reday and Shahzaib to complete the backend behaviour wiki first.
+- Reday and Shahzaib then to decide the distribution of the work.
