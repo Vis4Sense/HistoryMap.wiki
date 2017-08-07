@@ -2,7 +2,7 @@
 
 [[Behaviour: Node and Edge Creation]]
 
-[[Behaviour: Browser Window]]
+[[Behaviour: Browser]]
 
 [[Behaviour: Backend]]
 
