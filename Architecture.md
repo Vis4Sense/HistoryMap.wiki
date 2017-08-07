@@ -1,4 +1,4 @@
-# New Architecture
+# New Architecture ('rebuild' branch)
 
 The new architecture tries to follow the model-view-controller pattern
 
@@ -12,10 +12,16 @@ The new architecture tries to follow the model-view-controller pattern
 * There may be similarities between the views, for example the 'history map' and the 'knowledge map'. This will allow reuse part of the code for view, controller, and provenance.
 * Each top level directory in the js source code contains one set of module-view-controller, such as those for the 'browser view'.
 
-# Old Architecture
+# Old Architecture ('master' branch)
 
 This is the current architecture of the rebuild branch: 
 
 ![old architecture](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild/doc/system-flow-v0.0.1.jpg)
+
+[(source file)](https://www.lucidchart.com/invitations/accept/f8a51e8e-db4c-4eb2-844c-8007ba565929)
+
+## Files related to browser features:
+
+![files for browser features](https://github.com/Vis4Sense/SenseMapExtension/blob/master/master-branch-browser-window.png)
 
 [(source file)](https://www.lucidchart.com/invitations/accept/f8a51e8e-db4c-4eb2-844c-8007ba565929)
