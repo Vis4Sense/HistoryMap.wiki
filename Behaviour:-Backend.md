@@ -1,5 +1,14 @@
+Login:
+When Sensemap is started, the User can Log-in by pressing a button in the menu. The User must have a Google Account (for now), to sign in.
+Using Googles Identity Platform, the User can either Register or Sign in, this will be done in a small separate pop out window. The user can still use Sensemap without logging in. Logging In allows the user to access further features, such as a Save and Load Session ability.
+
+
+***
+
+
+
 1. User login using chrome account 
-- Record Email Address for furhter use 
+- Record Email Address for further use 
 - Generate Unique ID based on the email address 
 
 2. MongoDB and Rest API: Save current SenseMap session to the MongoDB using its Rest API 
