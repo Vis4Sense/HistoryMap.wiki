@@ -12,6 +12,10 @@ Present: Humzah, Phong, Kai
 
 Video recording: https://youtu.be/8ovl-F2kYwE
 
+The files involved and their relationships ('master' branch):
+
+![JS files for browser](https://github.com/Vis4Sense/SenseMapExtension/blob/master/master-branch-browser-window.png)
+
 # Action Points
 
 1. Review the [[Behaviour: Browser]] (Humzah)
