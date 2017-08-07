@@ -7,26 +7,7 @@
 * When there is no Internet Connection, the User won't be able to access Sensemap login (is it possible that user can remain logged in until 'log out'?). Sensemap also requires an Internet Connection to function properly (what the behaviour will be then? Will SenseMap just pops an error message and quit?). 
   * This is not the case with a slow Connection, a slow Connection will just delay the process by taking more time to load.
 
-***
-
-
-
-1. User login using chrome account 
-- Record Email Address for further use 
-- Generate Unique ID based on the email address 
-
-2. MongoDB and Rest API: Save current SenseMap session to the MongoDB using its Rest API 
-- Store complete array (nodes/edge relation) with their information with respect to the session id generated 
-
-3. MongoDB and Rest API: - Retrieve a previously saved SenseMap session from the MongoDB using its Rest API *
-- Fetch the complete information as per the Session ID
-- Display fetch information over the history map 
-
-4. Search session
-- Locate the Keyword inside the database and display the results in a form of list 
-
-
-# Phong's version
+## Phong's version
 
 *Note: this kind of document should be understandable by and relevant to end users.*
 
@@ -39,3 +20,16 @@ When a user opens SenseMap extension:
 - When a user performs any action that makes the history map changes, such information should be saved automatically. Some examples: open a page (new node added), highlight text in a page (text added to node).
 - User should be able to view all of his sessions. From his homepage?
 - When a user selects a session, the entire session should be reloaded as exactly the last time it opened.
+
+# Other Backend Behaviours (Separate wiki page?)
+
+1. MongoDB and Rest API: Save current SenseMap session to the MongoDB using its Rest API 
+   - Store complete array (nodes/edge relation) with their information with respect to the session id generated 
+
+1. MongoDB and Rest API: - Retrieve a previously saved SenseMap session from the MongoDB using its Rest API *
+   - Fetch the complete information as per the Session ID
+   - Display fetch information over the history map 
+
+1. Search session
+   - Locate the Keyword inside the database and display the results in a form of list 
+ 
