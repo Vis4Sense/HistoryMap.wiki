@@ -25,6 +25,7 @@
 [[How browserProvenance.js works]]
 
 # Meetings
+[[Meeting 7 Aug 2017 Frontend]]
 
 [[Meeting  - 4 Aug 2017 - Backend]]
 
