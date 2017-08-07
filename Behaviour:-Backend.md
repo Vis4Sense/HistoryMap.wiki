@@ -1,6 +1,7 @@
 # Login:
 * When Sensemap is started, the User can Log-in by pressing a button in the menu. The User must have a Google Account (for now), to sign in.
-* Using Googles Identity Platform, the User can either Register or Sign in, this will be done in a small separate pop out window. The user can still use Sensemap without logging in. Logging In allows the user to access further features, such as a Save and Load Session ability.
+* Using Googles Identity Platform, the User can either Register or Sign in, this will be done in a small separate pop out window. 
+* The user can still use Sensemap without logging in. Logging In allows the user to access further features, such as a Save and Load Session ability.
 
 
 ***
