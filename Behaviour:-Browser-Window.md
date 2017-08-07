@@ -25,8 +25,10 @@
 - The annotation will also show in the history map node, together with the text highlight.
 - Click on the note icon will show the option to edit or delete it. 
 
-# Going back to a tab or highlighting/annotation by clicking on the node in History Map
+# Others
+
+- When a page is loaded, all the text/image highlighting and annotation should appear.
 
 - Clicking a node in history map will make its tab active or reopened the page if already closed.
 
-- Clicking the highlighting or annotation in a history map node will make that tab active or reopened the page if already closed, and make the highlighting or annotation visible.
+- Clicking the text/image highlighting or annotation in a history map node will make that tab active or reopened the page if already closed, and make the highlighting or annotation visible.
