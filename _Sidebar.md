@@ -27,7 +27,7 @@
 # Meetings
 [[Meeting 7 Aug 2017 Frontend]]
 
-[[Meeting  - 4 Aug 2017 - Backend]]
+[[Meeting 4 Aug 2017 Backend]]
 
 [[Meeting 13 July 2017]]
 
