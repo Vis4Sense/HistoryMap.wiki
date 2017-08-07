@@ -2,8 +2,6 @@
 
 Present:
 
-Absent:
-
 # Agenda (to discuss)
 
 # Discussion Points
