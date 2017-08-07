@@ -2,7 +2,7 @@
 * When Sensemap is started, the User can Log-in by pressing a button in the menu. The User must have a Google Account (for now), to sign in.
 * Using Googles Identity Platform, the User can either Register or Sign in, this will be done in a small separate pop out window. 
 * The user can still use Sensemap without logging in. Logging In allows the user to access further features, such as a Save and Load Session ability.
-
+* When there is no Internet Connection, the User won't be able to access the log in portion of Sensemap. (Sensemap also requires an Internet Connection to function properly. This is not the case with a slow Connection, a slow Connection will just delay the process by taking more time to load.
 
 ***
 
