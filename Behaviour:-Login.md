@@ -1,5 +1,5 @@
 
-## Login (merged Version
+## Login (merged Version)
 
 *Note: this kind of document should be understandable by and relevant to end users.*
 
