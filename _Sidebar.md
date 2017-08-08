@@ -1,12 +1,18 @@
 # Behaviour
 
+[[Missing Features for Online Study]]
+
+## Frontend
+
 [[Behaviour: Node and Edge Creation]]
 
 [[Behaviour: Browser]]
 
-[[Behaviour: Backend]]
+## Backend
 
-[[Missing Features for Online Study]]
+[[Behaviour: Login]]
+
+[[Behaviour: Save and Load]]
 
 # Testing
 
