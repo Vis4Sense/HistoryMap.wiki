@@ -1,22 +1,24 @@
-# Behaviour
+# Behavior
 
 [[Missing Features for Online Study]]
 
 ## Frontend
 
-[[Behaviour: Node and Edge Creation]]
+[[Behavior: Node and Edge Creation]]
 
-[[Behaviour: Browser]]
+[[Behavior: Browser]]
 
 ## Backend
 
-[[Behaviour: Login]]
+[[Behavior: Login]]
 
-[[Behaviour: Save and Load]]
+[[Behavior: Save and Load]]
+
+[[Behavior: REST API Behavior]]
 
 # Testing
 
-[[Testing and Behaviour Driven Development (BDD)]]
+[[Testing and Behavior Driven Development (BDD)]]
 
 [Video: Testing with Jasmine and Sinon-Chrome](https://youtu.be/wE3lW1AMc-s)
 
