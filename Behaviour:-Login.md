@@ -16,7 +16,7 @@ When a user opens SenseMap extension:
   * When there is no Internet Connection, the User won't be able to access Sensemap login. 
   * If the user remains logged in and looses connection, Sensemap will remain running, however the user will be unable to save or load his Data. Sensemap also requires an Internet Connection to function properly. Whenever the Connection gets interrupted the user will be informed with a small icon. ( <- What do you think of this ? )
   * This is not the case with a slow Connection, a slow Connection will just delay the process by taking more time to load.
-*When saving session, store it with reference to session id generated at the time of login.
+  * When saving session, store it with reference to session id generated at the time of login.
 
 ### SenseMap session
 - When a user performs any action that makes the history map changes, such information should be saved automatically. Some examples: open a page (new node added), highlight text in a page (text added to node).
