@@ -1,6 +1,6 @@
 When Sensemap starts, user has the option to login: 
 
-* If user is already logged in from last time and didn't sign out, user does not need to do anything and will be remained logged in. 
+* If user is already logged in from last time and didn't sign out, user does not need to do anything and will remain logged in. 
 
 * If user is not logged in, he/she can choose to log in or not: 
   * If user chooses to **not** login, he/she can still use SenseMap. 
