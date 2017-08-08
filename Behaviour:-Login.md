@@ -5,9 +5,9 @@
 
 ### User authentication
 When a user opens SenseMap extension:
-  * He gets to use Sensemap without any issues. On the Right hand screen there will be a button to access the login.
+  * Users can use Sensemap without any issues. On the Right hand screen there will be a button to access the login.
   * The User can either Register or Sign in, this will be done in a small separate pop out window. 
-    *  The User must have a Google Account (for now), to sign in.
+    * The User must have a Google Account (for now), to sign in.
     * If user has a google account, he can simply sign in.
     * If user doesn't have a google account, it can click on a button to register an Google Account to use for log in.
   * Once Logged in Users can access further features such as Save and Load
