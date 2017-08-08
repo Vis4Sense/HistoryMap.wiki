@@ -1,5 +1,8 @@
 # Login:
-* When Sensemap is started, the User can Log-in by pressing a button in the menu. The User must have a Google Account (for now), to sign in.
+* When Sensemap starts, user has the option to login: 
+  * If user is already logged in from last time and didn't sign out, user does not need to do anything and will be remained logged in. 
+  * If user is not logged in, user can choose to log in or not: 
+    *  The User must have a Google Account (for now), to sign in.
   * If user has a google account, ...
   * If user doesn't have a google account, ... (continues with the next point?)
 * Using Googles Identity Platform (this is a bit too technical and not quite user 'behaviour'), the User can either Register or Sign in, this will be done in a small separate pop out window. (if user does not have a google account, the registration will be handled by the google?)
