@@ -20,3 +20,9 @@ When a user opens SenseMap extension:
 - When a user performs any action that makes the history map changes, such information should be saved automatically. Some examples: open a page (new node added), highlight text in a page (text added to node).
 - User should be able to view all of his sessions. From his homepage?
 - When a user selects a session, the entire session should be reloaded as exactly the last time it opened.
+
+
+### Few more Addition:
+- When a user signs in using Google, create the session id and record it 
+- Check if the user information exist, if not then save the basic informaiton provided via the Google API
+- When saving session, store it with reference to session id generated.
