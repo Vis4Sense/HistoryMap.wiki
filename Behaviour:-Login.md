@@ -10,8 +10,8 @@ When a user opens SenseMap extension:
     * The User must have a Google Account (for now), to sign in.
     * If user has a google account, he can simply sign in.
     * If user doesn't have a google account, it can click on a button to register an Google Account to use for log in.
-  * Once Logged in Users can access further features such as Save and Load
-  * When a user signs in using Google, check if the user information exist with respect to the email address, if not create the user information and record it and genreate a session id
+    * Once Logged in Users can access further features such as Save and Load
+    * When a user signs in using Google, check if the user information exist with respect to the email address, if not create the user information and record it and genreate a session id
   * The user can still use Sensemap without logging in. Logging In allows the user to access further features, such as a Save and Load Session ability. The user will be informed using small annotations.
   * When there is no Internet Connection, the User won't be able to access Sensemap login. 
   * If the user remains logged in and looses connection, Sensemap will remain running, however the user will be unable to save or load his Data. Sensemap also requires an Internet Connection to function properly. Whenever the Connection gets interrupted the user will be informed with a small icon. ( <- What do you think of this ? )
