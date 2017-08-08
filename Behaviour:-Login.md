@@ -1,14 +1,19 @@
-# Login:
-* When Sensemap starts, user has the option to login: 
-  * If user is already logged in from last time and didn't sign out, user does not need to do anything and will be remained logged in. 
-  * If user is not logged in, user can choose to log in or not: 
-    *  The User must have a Google Account (for now), to sign in.
-  * If user has a google account, ...
-  * If user doesn't have a google account, ... (continues with the next point?)
-* Using Googles Identity Platform (this is a bit too technical and not quite user 'behaviour'), the User can either Register or Sign in, this will be done in a small separate pop out window. (if user does not have a google account, the registration will be handled by the google?)
-* The user can still use Sensemap without logging in. Logging In allows the user to access further features, such as a Save and Load Session ability (it will be better to make it explicit that a pop up message will make this clear to user).
-* When there is no Internet Connection, the User won't be able to access Sensemap login (is it possible that user can remain logged in until 'log out'?). Sensemap also requires an Internet Connection to function properly (what the behaviour will be then? Will SenseMap just pops an error message and quit?). 
-  * This is not the case with a slow Connection, a slow Connection will just delay the process by taking more time to load.
+When Sensemap starts, user has the option to login: 
+
+* If user is already logged in from last time and didn't sign out, user does not need to do anything and will be remained logged in. 
+
+* If user is not logged in, he/she can choose to log in or not: 
+  * If user chooses to **not** login, he/she can still use SenseMap. 
+    * There will be a message saying that no progress can be saved. 
+    * There is a 'login' button if use wants to login later. 
+
+* If user choose to log in for the first time (currently only Google Account is supported):
+  * If user has a google account, a (google) authorisation page will be displayed to allow SenseMap access to user google account. 
+  * If user doesn't have a google account, a (google) registration page will be displayed to create an account and then grant SenseMap access.
+  * Once a user logs in, the 'log in' button become 'log out' button.
+  * Once a user is logged in, he/she will remain so until he/she logs out. 
+
+* When there is no internet connection, a user won't be able to use SenseMap or login. A message will be displayed indicating there is no internet and SenseMap won't work.
 
 ## Phong's version
 
