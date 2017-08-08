@@ -1,4 +1,4 @@
-- When a user performs any action that makes the history map changes, such information should be saved automatically. Some examples: open a page (new node added), highlight text in a page (text added to node).
+- When a user performs any action that makes the history map changes, such information should be saved automatically with reference to session id. Some examples: open a page (new node added), highlight text in a page (text added to node).
 - User should be able to view all of his sessions. From his homepage?
 - When a user selects a session, the entire session should be reloaded as exactly the last time it opened.
 
