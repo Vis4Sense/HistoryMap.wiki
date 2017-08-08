@@ -18,7 +18,7 @@
 
 # Testing
 
-[[Testing and Behavior Driven Development (BDD)]]
+[[Testing and Behaviour Driven Development (BDD)]]
 
 [Video: Testing with Jasmine and Sinon-Chrome](https://youtu.be/wE3lW1AMc-s)
 
