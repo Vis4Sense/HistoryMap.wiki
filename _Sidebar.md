@@ -14,8 +14,6 @@
 
 [[Behaviour: Save and Load]]
 
-[[Behaviour: REST API Behavior]]
-
 # Testing
 
 [[Testing and Behaviour Driven Development (BDD)]]
