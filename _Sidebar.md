@@ -28,6 +28,10 @@
 
 [Video: overview of SenseMap code](https://youtu.be/0F2onoJ_3wQ)
 
+[Video: browser features in the old 'master' branch](https://youtu.be/8ovl-F2kYwE)
+
+[Video: create REST API for MongoDB using Node.js](https://youtu.be/C2EUfWOBBQk)
+
 [[How browserProvenance.js works]]
 
 # Meetings
