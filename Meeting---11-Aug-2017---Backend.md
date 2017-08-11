@@ -13,6 +13,7 @@ Shaz showed his REST API following the tutorial [Build Node.js RESTful API in 10
 Reday showed his progress on user login in using [hello.js](https://adodson.com/hello.js/)
 
 The document schema for storing SenseMap session in MongoDB: [[REST API and MongoDB Schema]]
+- Difference between relational and non-relational/document schema: https://www.tutorialspoint.com/mongodb/mongodb_data_modeling.htm
 
 # Action Points
 
