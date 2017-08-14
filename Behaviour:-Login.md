@@ -1,5 +1,7 @@
 (The 'behaviour' should only describe **user** actions (no technical details) and as a result understandable by anyone not just developers.)
 
+(This is like a text version of a user interaction 'flow chart'.)
+
 When SenseMap starts:
 
 If there is no internet connection, a user won't be able to use SenseMap or login. A message will be displayed indicating there is no internet and SenseMap won't work.
