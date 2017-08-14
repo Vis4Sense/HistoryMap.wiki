@@ -2,6 +2,10 @@
 
 When SenseMap starts:
 
+If there is no internet connection, a user won't be able to use SenseMap or login. A message will be displayed indicating there is no internet and SenseMap won't work.
+
+If there is internet connection, 
+
 - If user is already logged in from last session and didn't sign out, user does not need to do anything and will remain logged in.
 
 - If user is not logged in, he/she can choose to log in or not:
@@ -15,4 +19,3 @@ When SenseMap starts:
 
 - Once a user is logged in, he/she will remain so, even after the Chrome/computer is closed, until the user logs out.
   - Once a user logs in, the 'log in' button become 'log out' button.
-  - When there is no internet connection, a user won't be able to use SenseMap or login. A message will be displayed indicating there is no internet and SenseMap won't work.
