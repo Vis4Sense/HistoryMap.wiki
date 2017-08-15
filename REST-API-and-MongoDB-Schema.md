@@ -21,41 +21,41 @@ ActionRecord:
 
 Proposed Schema:
 
-`{
-   _id: UserID
-   fullname: UserName, 
-   email: EmailAddress,
-   createdOn: AccountCreateDate,
-   sessions: [	
-      {
-         sid: SessionId,
-         dateCreated: DATE_TIME,
-         tabid: TabID,
-         url: TabUrl,
-		 type: TabType,
-		 startTime: StartTime,
-		 endTime: EndTime,
-		 favicon: FaviconURL,
-		 image: FeaturedImage,
-		 seen: SeenRecord
-		 
-      },
-      {
-         sid: SessionId,
-         dateCreated: DATE_TIME,
-         tabid: TabID,
-         url: TabUrl,
-		 type: TabType,
-		 startTime: StartTime,
-		 endTime: EndTime,
-		 favicon: FaviconURL,
-		 image: FeaturedImage,
-		 seen: SeenRecord
-		 
-      },
-   ]
-}
-`
+	{
+	   _id: UserID
+	   fullname: UserName, 
+	   email: EmailAddress,
+	   createdOn: AccountCreateDate,
+	   sessions: [	
+		  {
+			 sid: SessionId,
+			 dateCreated: DATE_TIME,
+			 tabid: TabID,
+			 url: TabUrl,
+			 type: TabType,
+			 startTime: StartTime,
+			 endTime: EndTime,
+			 favicon: FaviconURL,
+			 image: FeaturedImage,
+			 seen: SeenRecord
+			 
+		  },
+		  {
+			 sid: SessionId,
+			 dateCreated: DATE_TIME,
+			 tabid: TabID,
+			 url: TabUrl,
+			 type: TabType,
+			 startTime: StartTime,
+			 endTime: EndTime,
+			 favicon: FaviconURL,
+			 image: FeaturedImage,
+			 seen: SeenRecord
+			 
+		  },
+	   ]
+	}
+
 Reference Learning:
 https://www.tutorialspoint.com/mongodb/mongodb_data_modeling.htm
 https://docs.mongodb.com/manual/applications/data-models/
