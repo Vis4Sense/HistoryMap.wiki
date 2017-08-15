@@ -20,7 +20,8 @@ ActionRecord:
 8. Seen
 
 Proposed Schema:
-{
+
+`{
    _id: UserID
    fullname: UserName, 
    email: EmailAddress,
@@ -54,7 +55,7 @@ Proposed Schema:
       },
    ]
 }
-
+`
 Reference Learning:
 https://www.tutorialspoint.com/mongodb/mongodb_data_modeling.htm
 https://docs.mongodb.com/manual/applications/data-models/
