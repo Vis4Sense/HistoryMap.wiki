@@ -1,27 +1,60 @@
-Three set of APIs (a minimal set, only has Create, other Update, Delete added later)
-### User
-- Create new user (when first login)
+Fields to Record:
 
-### Session
-- Create new session
+UserRecord:
+1. UserID
+2. Email Address
+3. CreatedOn
 
-### Action
-- Add new action
+SessionRecord:
+1. SessionID
+2. CreatedOn
 
-## Database structure
-```
+ActionRecord:
+1. Tab ID
+2. URL
+3. Type
+4. Time
+5. EndTime
+6. Favicon
+7. Image
+8. Seen
+
+Proposed Schema:
 {
-  userId, userEmail, // meta user information
-  sessions: [ // an array of all sessions of the user
-    { // first session
-      sessionId, // meta session information
-      actions: [ // an array of all actions of the session
-        { actionId, type, time, etc },
-        { actionId, type, time, etc }
-      ]
-    },
-    { // second session
-    }
-  ]
+   _id: UserID
+   fullname: UserName, 
+   email: EmailAddress,
+   createdOn: AccountCreateDate,
+   sessions: [	
+      {
+         sid: SessionId,
+         dateCreated: DATE_TIME,
+         tabid: TabID,
+         url: TabUrl,
+		 type: TabType,
+		 startTime: StartTime,
+		 endTime: EndTime,
+		 favicon: FaviconURL,
+		 image: FeaturedImage,
+		 seen: SeenRecord
+		 
+      },
+      {
+         sid: SessionId,
+         dateCreated: DATE_TIME,
+         tabid: TabID,
+         url: TabUrl,
+		 type: TabType,
+		 startTime: StartTime,
+		 endTime: EndTime,
+		 favicon: FaviconURL,
+		 image: FeaturedImage,
+		 seen: SeenRecord
+		 
+      },
+   ]
 }
-```
+
+Reference Learning:
+https://www.tutorialspoint.com/mongodb/mongodb_data_modeling.htm
+https://docs.mongodb.com/manual/applications/data-models/
