@@ -29,7 +29,7 @@ REST API authentication: only the authorised user/client can access the REST API
 - Integrate with SenseMap: trigger login once user presses the SenseMap icon in Chrome.
 - Test
   - Try to 'simulate', i.e. send the login object returned from Google using Sinon, first.
-  - Async testing in Sinon
+  - Async testing in Sinon (maybe later)
 - Send the user information object to the database through the REST api.
 
 ## REST api
