@@ -29,3 +29,5 @@ Shaz: progress update on REST API
 - For the login component to communicate with MongoDB through the REST API
   - Send user information to MongoDB
   - Check if user exist by email address (use 'email address' as user id); use the '_id' internally in MongoDB only.
+- A way to authenticate the user when communicating with the MongoDB
+  - For example, generating once-off secret key for each user session.
