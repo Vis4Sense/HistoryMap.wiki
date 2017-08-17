@@ -40,7 +40,7 @@ REST API authentication: only the authorised user/client can access the REST API
   - Check if user exist by email address (use 'email address' as user id); use the '_id' internally in MongoDB only.
 - A way to authenticate the user when communicating with the MongoDB
   - For example, generating once-off secret key for each user session.
-  - **Or use the mongo id '_id' as the secret key**.
-  - What about the first time before a user is added to the database?
+  - Or use the mongo id '_id' as the secret key.
+  - **What about the first time before a user is added to the database?**
 - A document or video of the REST API work so far.
 - Move the Heruko nodejs code to SenseMap repository (currently in Shaz's repository)
