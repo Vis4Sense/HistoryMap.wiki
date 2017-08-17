@@ -31,3 +31,4 @@ Shaz: progress update on REST API
   - Check if user exist by email address (use 'email address' as user id); use the '_id' internally in MongoDB only.
 - A way to authenticate the user when communicating with the MongoDB
   - For example, generating once-off secret key for each user session.
+  - Or use the mongo id as the secret key.
