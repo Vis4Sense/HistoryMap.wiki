@@ -11,3 +11,9 @@ Shaz: progress update on REST API
 # Discussion Points
 
 # Action Points
+
+## Login
+
+- Integrate with SenseMap: trigger login once user presses the SenseMap icon in Chrome.
+- Test
+  - Async testing in Sinon
