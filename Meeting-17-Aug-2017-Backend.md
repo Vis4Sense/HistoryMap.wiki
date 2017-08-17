@@ -22,3 +22,10 @@ Shaz: progress update on REST API
   - Try to 'simulate', i.e. send the login object returned from Google using Sinon, first.
   - Async testing in Sinon
 - Send the user information object to the database through the REST api.
+
+## REST api
+
+- Use the schema of user information object from the Google OAuth to store in MongoDB.
+- For the login component to communicate with MongoDB through the REST API
+  - Send user information to MongoDB
+  - Check if user exist by email address (use 'email address' as user id); use the '_id' internally in MongoDB only.
