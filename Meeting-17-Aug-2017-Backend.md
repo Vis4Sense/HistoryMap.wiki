@@ -32,3 +32,4 @@ Shaz: progress update on REST API
 - A way to authenticate the user when communicating with the MongoDB
   - For example, generating once-off secret key for each user session.
   - Or use the mongo id '_id' as the secret key.
+- A document or video of the REST API work so far.
