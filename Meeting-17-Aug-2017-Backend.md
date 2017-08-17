@@ -4,7 +4,7 @@ Present: Reday, Shaz, Kai
 
 # Agenda (to discuss)
 
-Reday: progress update on login
+Reday: progress update on login. More discussions in issue #85 https://github.com/Vis4Sense/SenseMapExtension/issues/85
 
 Shaz: progress update on REST API
 
