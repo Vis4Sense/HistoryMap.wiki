@@ -16,4 +16,6 @@ Shaz: progress update on REST API
 
 - Integrate with SenseMap: trigger login once user presses the SenseMap icon in Chrome.
 - Test
+  - Try to 'simulate', i.e. send the login object returned from Google using Sinon, first.
   - Async testing in Sinon
+- Send the user information object to the database through the REST api.
