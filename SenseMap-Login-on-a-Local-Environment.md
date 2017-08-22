@@ -4,7 +4,7 @@
 
 ***
 
-For a Video Demonstration and Tutorial please follow this Link: [Video](https://youtu.be/mEb9TBOYUWQ) (uploading currently)
+For a Video Demonstration and Tutorial please follow this Link: [Video](https://youtu.be/CU4TIDmKJgk) (uploading currently)
 
 ### Getting Client ID and Redirect URI
 
