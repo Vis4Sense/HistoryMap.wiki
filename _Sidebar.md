@@ -56,3 +56,4 @@
 
 [[Google Analytics for SenseMap]]
 
+[[SenseMap Login on a Local Environment]]
