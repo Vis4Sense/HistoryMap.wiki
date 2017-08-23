@@ -34,6 +34,8 @@
 
 [[How browserProvenance.js works]]
 
+[[SenseMap Login on a Local Environment]]
+
 # Meetings
 
 [[Meeting 17 Aug 2017 Backend]]
