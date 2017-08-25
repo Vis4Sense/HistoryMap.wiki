@@ -18,7 +18,7 @@ Present: Humzah, Kai
 
 
 # Action Points
-- Have a quick look if there is any JS library for text highlighting and annotation.
+- Have a quick look (30 minutes) if there is any JS library for text highlighting and annotation.
 - Complete the highlight node removal.
 - Commit all the browser changes so far.
 - Add note hidden feature (so don't actually delete note).
