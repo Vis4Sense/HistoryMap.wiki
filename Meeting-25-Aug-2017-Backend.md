@@ -16,3 +16,9 @@ Reday to update on the progress on login
    - Once logged in, in the pop out page to show the logout button and display user profile information, and later also a list of saved sensemap sessions.
 
 # Action Points
+
+- Add a popup page: including 
+   - user details and profile picture, 
+   - login button (when not logged in)/logout button (after login)
+   - a list of saved SenseMap sessions
+- 
