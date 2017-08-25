@@ -21,4 +21,7 @@ Reday to update on the progress on login
    - user details and profile picture, 
    - login button (when not logged in)/logout button (after login)
    - a list of saved SenseMap sessions
-- 
+- Confirm with Shaz about the syntax of the REAS API, so the login development doesn't have to wait on it.
+- Add the code to communicate with database through REST;
+- Create login test with Sinon's fake login server;
+- Create login test with Sinon's fake database server;
