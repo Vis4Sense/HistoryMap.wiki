@@ -23,3 +23,4 @@ Present: Humzah, Kai
 - Commit all the browser changes so far
 - Add note hidden feature (so don't actually delete note)
 - Highlighting testing (virtual dom)
+- Fix edge testing
