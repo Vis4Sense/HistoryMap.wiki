@@ -18,9 +18,9 @@ Present: Humzah, Kai
 
 
 # Action Points
-
-- Complete the highlight node removal
-- Commit all the browser changes so far
-- Add note hidden feature (so don't actually delete note)
-- Highlighting testing (virtual dom)
-- Fix edge testing
+- Have a quick look if there is any JS library for text highlighting and annotation.
+- Complete the highlight node removal.
+- Commit all the browser changes so far.
+- Add note hidden feature (so don't actually delete note).
+- Highlighting testing (virtual dom).
+- Fix edge testing.
