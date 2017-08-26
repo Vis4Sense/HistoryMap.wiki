@@ -1,11 +1,14 @@
 # Text highlighting
 
 - After user select some text on a webpage, he/she can select 'highlight' from the right-click menu. 
-   - The background of the selected text changes to 'yellow' on the webpage. What about other option such as 'underline'?
-   - The selected text will then be saved to the node for this webpage in the history map and displayed under the title. 
-   - Is it possible or a good idea to have a popup menu without having to right-click first?
+   - The background of the selected text changes to 'yellow' on the webpage.
+   - The selected text will then be saved to the node for this webpage in the history map and displayed under the title.
 
 - Clicking on the highlighting shows the option to delete it, which will also remove the text from the history map node.
+- ### Additional things to explore
+
+   - Alternative highlight options such as 'underline'
+   - Alternative user interaction to make the popup menu appear (currently right clicking makes the menu appear)
 
 # Image highlighting 
 
