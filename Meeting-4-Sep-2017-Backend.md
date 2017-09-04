@@ -20,3 +20,4 @@ Present: Shaz, Reday, Kai
 - Shaz: 
    - The document of the API
    - Put the API code on Heruko
+   - Any other API functions needed by frontend (Reday)
