@@ -12,5 +12,6 @@ Present: Shaz, Reday, Kai
 - Shaz: user and node schema - can be extended later
 - Shaz: user mongodb id as the secret key
 - Shaz: use node.js package 'core' for the 'cross origin' error.
+- Shaz: examples of accessing the API
 
 # Action Points
