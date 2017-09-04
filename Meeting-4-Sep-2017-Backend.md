@@ -16,3 +16,7 @@ Present: Shaz, Reday, Kai
 - Reday: we shouldn't store everything from google+ user profile.
 
 # Action Points
+
+- Shaz: 
+   - The document of the API
+   - Put the API code on Heruko
