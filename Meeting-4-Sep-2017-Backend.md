@@ -9,6 +9,7 @@ Present: Shaz, Reday, Kai
 
 # Discussion Points
 
-- Shaz: user and node schema
+- Shaz: user and node schema - can be extended later
+- Shaz: user mongodb id as the secret key
 
 # Action Points
