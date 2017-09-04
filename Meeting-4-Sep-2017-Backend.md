@@ -9,6 +9,6 @@ Present: Shaz, Reday, Kai
 
 # Discussion Points
 
-
+- Shaz: user and node schema
 
 # Action Points
