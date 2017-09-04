@@ -28,4 +28,5 @@ Present: Shaz, Reday, Kai
 - Reday
    - Get a full list of fields in the google+ user profile (from its documentation?)
    - Connect login page with the database using the REST api
+   - Test the login/database operations with Sinon
    
