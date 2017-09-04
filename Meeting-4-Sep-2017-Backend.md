@@ -13,5 +13,6 @@ Present: Shaz, Reday, Kai
 - Shaz: user mongodb id as the secret key
 - Shaz: use node.js package 'core' for the 'cross origin' error.
 - Shaz: examples of accessing the API
+- Reday: we shouldn't store everything from google+ user profile.
 
 # Action Points
