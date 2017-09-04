@@ -17,12 +17,14 @@ Present: Shaz, Reday, Kai
 - Reday
    - the login popup page
    - we shouldn't store everything from google+ user profile.
+   - Test with sinon: found the fields with the json format issue.
 
 # Action Points
 
 - Shaz: 
-   - The document of the API
+   - Create the document of the API
    - Put the API code on Heruko
    - Any other API functions needed by frontend (Reday)
 - Reday
    - Get a full list of fields in the google+ user profile (from its documentation?)
+   
