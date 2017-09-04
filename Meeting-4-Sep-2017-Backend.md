@@ -9,11 +9,14 @@ Present: Shaz, Reday, Kai
 
 # Discussion Points
 
-- Shaz: user and node schema - can be extended later
-- Shaz: user mongodb id as the secret key
-- Shaz: use node.js package 'core' for the 'cross origin' error.
-- Shaz: examples of accessing the API
-- Reday: we shouldn't store everything from google+ user profile.
+- Shaz: 
+   - user and node schema - can be extended later
+   - user mongodb id as the secret key
+   - use node.js package 'core' for the 'cross origin' error.
+   - examples of accessing the API
+- Reday
+   - the login popup page
+   - we shouldn't store everything from google+ user profile.
 
 # Action Points
 
@@ -21,3 +24,5 @@ Present: Shaz, Reday, Kai
    - The document of the API
    - Put the API code on Heruko
    - Any other API functions needed by frontend (Reday)
+- Reday
+   - Get a full list of fields in the google+ user profile (from its documentation?)
