@@ -1,0 +1,35 @@
+#How to deployment at Heroku:
+
+1. Register/Create at: https://heroku.com/
+2. Once account confirmed and registered, login and you should be at the dashboard: https://dashboard.heroku.com/apps
+3. Create a New App, give it a name, once name is given you should be inside the app e.g https://dashboard.heroku.com/apps/sensemapapi
+4. Now you should see a tab with the label: "Deploy". Click that 
+5. It has several deployment methods, you can connect your GIT ACCOUNT, DROPBOX etc.
+6. In our case we will be using git account, click the git button and give permission
+7. Now in the dropdown your name should appear and just need to type the repo name and press the search button 
+8. Once the search result appears, select the folder and then click the deploy button 
+9. There is option of "Automatic deploys" as well, in short it means if you update code at github then it will auto update at front end. Incase if the deployment gets deplayed you can use Manual option as well: "Manual deploy".
+
+#How to use mlab:
+
+1. Register/Create an account at: https://mlab.com/
+2. Once you confirm your account then you should login and you should be here: https://mlab.com/home?
+3. Now click the "create new" button, choose sandbox as the plan type and click continue button 
+4. Select your region, can choose any USEast/Europe 
+5. Give your database a name, please note this down as it be use later
+6. Continue and Submit order
+7. Now go inside the database and add a database user, again note the password and username both
+8. For example:
+a. If our database name was: "dbtest23"
+b. Username: shahzaib 
+c. Password: password1234 
+d. Then in Mongodb where we place the local host url we will replace it with the one provided: mongodb://<dbuser>:<dbpassword>@ds127034.mlab.com:27034/dbtest23 
+e. mongodb://<dbuser>:<dbpassword>@ds127034.mlab.com:27034/dbtest23 becomes mongodb://shahzaib:password1234@ds127034.mlab.com:27034/dbtest23
+
+Useful Links/Resources:
+https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4
+http://www.bogotobogo.com/MEAN-Stack/Building-REST-API-with-Node-Mongodb.php
+http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/
+https://devcenter.heroku.com/articles/mean-apps-restful-api
+https://www.heroku.com/nodejs/
+https://thinkster.io/tutorials/mean-stack/
