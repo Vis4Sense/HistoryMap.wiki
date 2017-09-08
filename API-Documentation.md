@@ -20,6 +20,14 @@ This documentation is written to understand:
 * 403 Forbidden - access denied.404 Not Found - resource was not found.
 * 405 Method Not Allowed - requested method is not supported for resource.
 
+## REST API
+
+### Retrieve all users: 
+
+GET server url + /users/ + secret key
+
+Example: "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+
 ## Code Samples:
 
 1. How to retrieve all the users list:
