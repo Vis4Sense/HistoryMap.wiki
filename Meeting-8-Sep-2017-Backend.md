@@ -23,3 +23,5 @@ Shaz - create REST access points for retrieve/update/delete by user email addres
 Kai - to create the (mlab and) Heroku account
 
 Kai - to create a new github repository for the SenseMap backend code
+
+Kai - to move Shaz's latest commit to rebuild-shaz branch
