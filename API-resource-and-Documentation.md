@@ -1,4 +1,4 @@
-#How to deployment at Heroku:
+## How to deployment at Heroku:
 
 1. Register/Create at: https://heroku.com/
 2. Once account confirmed and registered, login and you should be at the dashboard: https://dashboard.heroku.com/apps
@@ -10,7 +10,7 @@
 8. Once the search result appears, select the folder and then click the deploy button 
 9. There is option of "Automatic deploys" as well, in short it means if you update code at github then it will auto update at front end. Incase if the deployment gets deplayed you can use Manual option as well: "Manual deploy".
 
-#How to use mlab:
+## How to use mlab:
 
 1. Register/Create an account at: https://mlab.com/
 2. Once you confirm your account then you should login and you should be here: https://mlab.com/home?
