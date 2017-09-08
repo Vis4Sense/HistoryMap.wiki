@@ -30,7 +30,7 @@ Example: "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
 
 ### Retrieve/delete/update the information of an users by ID: 
 
-GET/DEL/UPDATE serverUrl + /user/id/ + secretKey
+GET/DELETE/POST serverUrl + /user/ + id + secretKey
 
 Example: http://localhost:3000/user/Q234J234LKHA98SD76F/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/;
 
