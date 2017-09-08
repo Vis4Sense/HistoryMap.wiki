@@ -111,6 +111,31 @@ This documentation will help user understand:
 		}
 		xhr.send(null);
 		}
+
+5. Update a specific user record by its id:
+
+		function updateRecord(id) {
+
+		// Update a user
+		var url  = "http://localhost:3000/user/"+id+"/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+		var data = {};
+		data.emailAddress  = "Kai Khan";
+		var json = JSON.stringify(data);
+
+		var xhr = new XMLHttpRequest();
+		xhr.open("PUT", url, true);
+		xhr.setRequestHeader('Content-type','application/json; charset=utf-8');
+		xhr.onload = function () {
+			var users = JSON.parse(xhr.responseText);
+			if (xhr.readyState == 4 && xhr.status == "200") {
+				console.table(users);
+			} else {
+				console.error(users);
+			}
+		}
+		xhr.send(json);
+
+		}
 		
 Note:
 * All sample codes are written in javascript
