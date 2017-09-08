@@ -38,6 +38,8 @@
 
 [[API Documentation]]
 
+[[REST API and MongoDB Schema]]
+
 [Video: create REST API for MongoDB using Node.js](https://youtu.be/C2EUfWOBBQk)
 
 [[SenseMap Login on a Local Environment]]
