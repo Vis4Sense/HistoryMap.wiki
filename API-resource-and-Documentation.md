@@ -21,6 +21,30 @@ This documentation will help user understand:
 * 403 Forbidden - access denied.404 Not Found - resource was not found.
 * 405 Method Not Allowed - requested method is not supported for resource.
 
+## Code Samples:
+
+1. How to retrieve all the users list:
+
+		function getAllUsers() {
+			var url  = "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+			var xhr  = new XMLHttpRequest()
+			xhr.open('GET', url, true)
+			xhr.onload = function () {
+				var users = JSON.parse(xhr.responseText);
+				console.log(users);
+				if (xhr.readyState == 4 && xhr.status == "200") {
+					console.table(users);
+				} else {
+					console.error(users);
+				}
+			}
+			xhr.send(null);
+		}
+		
+Note:
+* All sample codes are written in javascript
+* The var url will need to be replaced with the url where deployment has been made.
+
 
 ## How to do deployment of API at Heroku:
 
