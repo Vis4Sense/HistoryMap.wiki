@@ -27,3 +27,7 @@ Kai - to create the (mlab and) Heroku account
 Kai - to create a new github repository for the SenseMap backend code
 
 Kai - to move Shaz's latest commit to rebuild-shaz branch
+
+Reday - connect login to the database
+
+Reday - testing for the login
