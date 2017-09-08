@@ -6,6 +6,8 @@ Present: Reday, Shaz, Kai
 
 Shaz: API document wiki
 
+Secret key: will make it dynamic later. Not accessible by the client.
+
 # Discussion Points
 
 # Action Points
