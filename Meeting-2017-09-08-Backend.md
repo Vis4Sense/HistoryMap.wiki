@@ -14,6 +14,8 @@ Shaz: API document wiki [[API Documentation]]
 
 Secret key: currently all users share the same secret key (not really a secret :-). Later this will be dynamic: each user will have a different key (for each session). 
 
+Shaz: the latest commit in the 'rebuild' branch should be in the 'rebuild-shaz' branch.
+
 Kai: Maybe not need the 'node_module' subfolder in github repository.
 
 # Action Points
