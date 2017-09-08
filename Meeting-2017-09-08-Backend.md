@@ -18,6 +18,8 @@ Shaz: the latest commit in the 'rebuild' branch should be in the 'rebuild-shaz' 
 
 Kai: Maybe not need the 'node_module' subfolder in github repository.
 
+Reday: move the login UI from the popup page to the history map.
+
 # Action Points
 
 Shaz - create REST access points for retrieve/update/delete by user email address
