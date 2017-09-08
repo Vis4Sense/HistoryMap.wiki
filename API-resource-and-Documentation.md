@@ -27,9 +27,9 @@ d. Then in Mongodb where we place the local host url we will replace it with the
 e. mongodb://<dbuser>:<dbpassword>@ds127034.mlab.com:27034/dbtest23 becomes mongodb://shahzaib:password1234@ds127034.mlab.com:27034/dbtest23
 
 ## Useful Links/Resources:
-https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4
-http://www.bogotobogo.com/MEAN-Stack/Building-REST-API-with-Node-Mongodb.php
-http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/
-https://devcenter.heroku.com/articles/mean-apps-restful-api
-https://www.heroku.com/nodejs/
-https://thinkster.io/tutorials/mean-stack/
+1. https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4
+2. http://www.bogotobogo.com/MEAN-Stack/Building-REST-API-with-Node-Mongodb.php
+3. http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/
+4. https://devcenter.heroku.com/articles/mean-apps-restful-api
+5. https://www.heroku.com/nodejs/
+6. https://thinkster.io/tutorials/mean-stack/
