@@ -190,3 +190,4 @@ e. mongodb://<dbuser>:<dbpassword>@ds127034.mlab.com:27034/dbtest23 becomes mong
 4. https://devcenter.heroku.com/articles/mean-apps-restful-api
 5. https://www.heroku.com/nodejs/
 6. https://thinkster.io/tutorials/mean-stack/
+7. https://www.codementor.io/olatundegaruba/nodejs-restful-apis-in-10-minutes-q0sgsfhbd
