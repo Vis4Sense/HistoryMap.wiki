@@ -8,8 +8,11 @@ Shaz: API document wiki
 
 Secret key: will make it dynamic later. Not accessible by the client.
 
+
+
 # Discussion Points
 
 # Action Points
 
-
+Kai - to create the (mlab and) Heroku account
+Kai - to create a new github repository for the SenseMap backend code
