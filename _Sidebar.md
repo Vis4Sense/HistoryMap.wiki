@@ -42,9 +42,13 @@
 
 # Meetings
 
+[[Meeting Minutes template]]
+
 ## Frontend
 
 [[Meeting 7 Aug 2017 Frontend]]
+
+[[Meeting 13 July 2017]]
 
 ## Backend
 
@@ -53,10 +57,6 @@
 [[Meeting 11 Aug 2017 Backend]]
 
 [[Meeting 4 Aug 2017 Backend]]
-
-[[Meeting 13 July 2017]]
-
-[[Meeting Minutes template]]
 
 # Others
 
