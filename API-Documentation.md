@@ -32,7 +32,7 @@ Example: "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
 
 GET serverUrl + /user/id/ + secretKey
 
-Example: http://localhost:3000/user/"+id+"/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+Example: http://localhost:3000/user/id/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/;
 
 ## Code Samples:
 
