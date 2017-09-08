@@ -10,11 +10,11 @@ Reday progress update
 
 # Discussion Points
 
-Shaz: API document wiki
+Shaz: API document wiki [[API Documentation]]
 
-Secret key: will make it dynamic later. Not accessible by the client.
+Secret key: currently all users share the same secret key (not really a secret :-). Later this will be dynamic: each user will have a different key (for each session). 
 
-Maybe not need the 'node_module' subfolder in github repository.
+Kai: Maybe not need the 'node_module' subfolder in github repository.
 
 # Action Points
 
