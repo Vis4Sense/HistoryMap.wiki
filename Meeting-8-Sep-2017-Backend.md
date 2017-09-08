@@ -20,6 +20,8 @@ Maybe not need the 'node_module' subfolder in github repository.
 
 Shaz - create REST access points for retrieve/update/delete by user email address
 
+Shaz - to check if possible to store fields/attributes that are not defined in the mongodb schema
+
 Kai - to create the (mlab and) Heroku account
 
 Kai - to create a new github repository for the SenseMap backend code
