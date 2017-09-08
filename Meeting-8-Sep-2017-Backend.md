@@ -14,5 +14,8 @@ Secret key: will make it dynamic later. Not accessible by the client.
 
 # Action Points
 
+Shaz - create REST access points for retrieve/update/delete by user email address
+
 Kai - to create the (mlab and) Heroku account
+
 Kai - to create a new github repository for the SenseMap backend code
