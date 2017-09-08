@@ -60,6 +60,40 @@ This documentation will help user understand:
 			xhr.send(null);
 
 		}
+
+3. Submitting the user data:
+
+		function submitData() {
+
+			// Post a user
+			var url = "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+
+			var data = {};
+			data.displayName = "Reday Khan";
+			data.name  = "Reday Khan";
+			data.tagline = "Entrepreneur & Technologist";
+			data.aboutMe  = "About Me...";
+			data.emailAddress  = "shahzaib198@gmail.com";
+			data.gender  = "Male";
+			data.occupation  = "Technologist";
+			data.pictureUrl  = "http://google.com/pictureurl.png";
+			
+			var json = JSON.stringify(data);
+
+			var xhr = new XMLHttpRequest();
+			xhr.open("POST", url, true);
+			xhr.setRequestHeader('Content-type','application/json; charset=utf-8');
+			xhr.onload = function () {
+				var users = JSON.parse(xhr.responseText);
+				if (xhr.readyState == 4 && xhr.status == "201") {
+					console.table(users);
+				} else {
+					console.error(users);
+				}
+			}
+			xhr.send(json);
+
+		}
 		
 Note:
 * All sample codes are written in javascript
