@@ -1,5 +1,4 @@
-# INTRODUCTION
-This documentation will help user understand:
+This documentation is written to understand:
 
 1. How to use the API?
 2. How to connect any third party application with the API?
