@@ -4,13 +4,17 @@ Present: Reday, Shaz, Kai
 
 # Agenda (to discuss)
 
+Shaz progress update
+
+Reday progress update
+
+# Discussion Points
+
 Shaz: API document wiki
 
 Secret key: will make it dynamic later. Not accessible by the client.
 
-
-
-# Discussion Points
+Maybe not need the 'node_module' subfolder in github repository.
 
 # Action Points
 
