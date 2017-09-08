@@ -48,6 +48,8 @@
 
 ## Frontend
 
+[[Meeting 2017 08 25 Frontend]]
+
 [[Meeting 7 Aug 2017 Frontend]]
 
 [[Meeting 13 July 2017]]
