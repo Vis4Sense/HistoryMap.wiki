@@ -50,9 +50,9 @@
 
 [[Meeting 2017 08 25 Frontend]]
 
-[[Meeting 7 Aug 2017 Frontend]]
+[[Meeting 2017 08 07 Frontend]]
 
-[[Meeting 13 July 2017]]
+[[Meeting 2017 07 13]]
 
 ## Backend
 
