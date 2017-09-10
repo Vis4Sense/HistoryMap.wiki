@@ -13,11 +13,13 @@
 # Image highlighting 
 
 - User can right-click an image on a webpage then choose 'highlight' from the right-click menu. The selected image will then be saved to the node for this webpage in the history map and displayed under the title, above the highlighted text.
-   - Some indication to show a picture is highlighted such as a yellow border? 
 
 - If an image is already highlighted, user can right-click the image and choose 'remove highlighting' from the menu to remove the highlighting.
+- ### Additional things to explore
 
-- what about multiple images?
+   - Some indication to show a picture is highlighted such as a yellow border? 
+   - What about multiple images?
+
 
 # Annotation
 
