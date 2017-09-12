@@ -24,13 +24,13 @@ This documentation is written to understand:
 
 ### Retrieve all users: 
 
-GET serverUrl + /users/ + secretKey
+GET serverUrl + "/users" + /secretKey/
 
 Example: "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
 
 ### Retrieve/delete/update the information of an users by ID: 
 
-GET/DELETE/POST serverUrl + /user/ + id + / + secretKey
+GET/DELETE/POST serverUrl + /userid + /secretKey/
 
 Example: http://localhost:3000/user/Q234J234LKHA98SD76F/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/;
 
