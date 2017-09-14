@@ -34,6 +34,13 @@ GET/DELETE/POST serverUrl + /userid + /secretKey/
 
 Example: http://localhost:3000/user/Q234J234LKHA98SD76F/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/;
 
+### Retrieve/delete/update the information of an users by emailaddress: 
+
+GET/DELETE/POST serverUrl + /userbyemail/ + id + / + secretKey
+
+Example: http://localhost:3000/userbyemail/shahzaib198@gmail.com/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/;
+
+
 ## Code Samples:
 
 1. How to retrieve all the users list:
@@ -82,14 +89,9 @@ Example: http://localhost:3000/user/Q234J234LKHA98SD76F/3yARG4zzLndmE39Mw00xigqD
 			var url = "http://localhost:3000/users/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
 
 			var data = {};
-			data.displayName = "Reday Khan";
-			data.name  = "Reday Khan";
-			data.tagline = "Entrepreneur & Technologist";
-			data.aboutMe  = "About Me...";
+			data.name  = "Shahzaib Khan";
 			data.emailAddress  = "shahzaib198@gmail.com";
-			data.gender  = "Male";
-			data.occupation  = "Technologist";
-			data.pictureUrl  = "http://google.com/pictureurl.png";
+			data.addtionalinfo = "{object string here}";
 			
 			var json = JSON.stringify(data);
 
@@ -132,7 +134,7 @@ Example: http://localhost:3000/user/Q234J234LKHA98SD76F/3yARG4zzLndmE39Mw00xigqD
 		// Update a user
 		var url  = "http://localhost:3000/user/"+id+"/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
 		var data = {};
-		data.emailAddress  = "Kai Khan";
+		data.emailAddress  = "shahzaib198@gmail.com";
 		var json = JSON.stringify(data);
 
 		var xhr = new XMLHttpRequest();
@@ -150,6 +152,70 @@ Example: http://localhost:3000/user/Q234J234LKHA98SD76F/3yARG4zzLndmE39Mw00xigqD
 
 		}
 		
+6. Get a specific user by its emailaddress:
+
+		function getUserByEmailAddress(email) {
+
+			// Get a user by email
+			var url  = "http://localhost:3000/userbyemail/"+email+"/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+			var xhr  = new XMLHttpRequest()
+			xhr.open('GET', url, true)
+			xhr.onload = function () {
+				var users = JSON.parse(xhr.responseText);
+				if (xhr.readyState == 4 && xhr.status == "200") {
+					console.table(users);
+				} else {
+					console.error(users);
+				}
+			}
+			xhr.send(null);
+
+		}
+
+7. Deleting a specific user by emailaddress:
+
+		function deleteUserByEmailAddress(email) {
+		// Delete a user
+		var url  = "http://localhost:3000/userbyemail/"+email+"/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+		var xhr = new XMLHttpRequest();
+		xhr.open("DELETE", url, true);
+		xhr.onload = function () {
+			var users = JSON.parse(xhr.responseText);
+			if (xhr.readyState == 4 && xhr.status == "200") {
+				console.table(users);
+			} else {
+				console.error(users);
+			}
+		}
+		xhr.send(null);
+		}
+
+
+8. Update a specific user record by its emailaddress:
+
+		function updateRecordByEmailAddress(email) {
+
+		// Update a user
+		var url  = "http://localhost:3000/userbyemail/"+email+"/3yARG4zzLndmE39Mw00xigqDV3lOrjEJ/";
+		var data = {};
+		data.displayName  = "Kai Khan";
+		var json = JSON.stringify(data);
+
+		var xhr = new XMLHttpRequest();
+		xhr.open("PUT", url, true);
+		xhr.setRequestHeader('Content-type','application/json; charset=utf-8');
+		xhr.onload = function () {
+			var users = JSON.parse(xhr.responseText);
+			if (xhr.readyState == 4 && xhr.status == "200") {
+				console.table(users);
+			} else {
+				console.error(users);
+			}
+		}
+		xhr.send(json);
+		}
+
+
 Note:
 * All sample codes are written in javascript
 * The var url will need to be replaced with the url where deployment has been made.
