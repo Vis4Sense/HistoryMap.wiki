@@ -20,4 +20,6 @@ Project timeline update
 
 - make a default landing page for sensemap-api.heroku.com?
 
+- saving sensemap session 
+
 # Action Points
