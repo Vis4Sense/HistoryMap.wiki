@@ -6,16 +6,16 @@ Present: Kai, Humzah, Reday, Shaz
 
 Progress update
 
-Humzah,
+- Humzah,
 
-Reday,
+- Reday,
 
-Shaz,
+- Shaz,
+
+Project timeline update
 
 # Discussion Points
 
 - make a default landing page for sensemap-api.heroku.com?
-
-- project timeline update
 
 # Action Points
