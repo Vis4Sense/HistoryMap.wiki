@@ -16,6 +16,8 @@ Project timeline update
 
 # Discussion Points
 
+- share heroku access
+
 - make a default landing page for sensemap-api.heroku.com?
 
 # Action Points
