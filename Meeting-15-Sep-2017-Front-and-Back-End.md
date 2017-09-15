@@ -52,3 +52,4 @@ Humzah
 - Finish image annotation (do it later if it is likely to take more than a day).
 - the 'others' section of browser behaviours.
 - testing browser behaviours.
+- create custom css for the buttons and annotation text field.
