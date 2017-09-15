@@ -45,3 +45,4 @@ Reday
    - automatically save every history map change right after it happens.
    - when sensemap starts, user has to choose from an existing session for create a new session.
    - user also has the option to end a session, and then choose a different session or start a new one.
+- Discuss with Shaz about the API for sessions.
