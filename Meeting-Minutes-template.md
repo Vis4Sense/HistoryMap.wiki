@@ -6,4 +6,8 @@ Present:
 
 # Discussion Points
 
+Progress update
+
+Project timeline update
+
 # Action Points
