@@ -6,11 +6,11 @@ Present: Kai, Humzah, Reday, Shaz
 
 Progress update
 
+- Shaz,
+
 - Humzah,
 
 - Reday,
-
-- Shaz,
 
 Project timeline update
 
