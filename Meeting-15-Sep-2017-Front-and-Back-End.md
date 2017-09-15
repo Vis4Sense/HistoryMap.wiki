@@ -37,6 +37,7 @@ Shaz
 Kai
 - write down the behaviours of session and saving.
 - how to send the email/password to google+ in the test code (with Reday).
+- look into virtual DOM for browser behaviours testing (with Humzah).
 
 Reday
 - continue the testing: how to send the email/password to google+ in the test code
@@ -46,3 +47,8 @@ Reday
    - when sensemap starts, user has to choose from an existing session for create a new session.
    - user also has the option to end a session, and then choose a different session or start a new one.
 - Discuss with Shaz about the API for sessions.
+
+Humzah
+- Finish image annotation (do it later if it is likely to take more than a day).
+- the 'others' section of browser behaviours.
+- testing browser behaviours.
