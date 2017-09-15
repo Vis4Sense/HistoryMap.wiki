@@ -31,3 +31,5 @@ Shaz
 - API for session data. Have a look of the save files from the old sensemap (master branch).
    - the old save file is a bit big; need to reduce the size
    - automatically save every history map change right after it happens.
+   - when sensemap starts, user has to choose from an existing session for create a new session.
+   - user also has the option to end a session, and then choose a different session or start a new one.
