@@ -16,4 +16,6 @@ Shaz,
 
 - make a default landing page for sensemap-api.heroku.com?
 
+- project timeline update
+
 # Action Points
