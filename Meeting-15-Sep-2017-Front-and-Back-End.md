@@ -24,20 +24,23 @@ Project timeline update
 
 - how to send the email/password to google+ in the test code
 
+- 'session schema' should be an array of nodes
+
 # Action Points
 
 Shaz
-
 - Testing for the REST API: test specs with Jasmine/Sinon: with Jasmine only first.
 - make a default landing page for sensemap-api.heroku.com to show that it is up and running.
+- update session schema to include a 'session name' and an array for 'nodes'.
+- Agree with Reday about the API for session data.
+
+Kai
+- write down the behaviours of session and saving.
+- how to send the email/password to google+ in the test code (with Reday).
+
+Reday
 - API for session data. Have a look of the save files from the old sensemap (master branch).
    - the old save file is a bit big; need to reduce the size
    - automatically save every history map change right after it happens.
    - when sensemap starts, user has to choose from an existing session for create a new session.
    - user also has the option to end a session, and then choose a different session or start a new one.
-
-Kai
-
-- write down the behaviours of session and saving.
-
-- how to send the email/password to google+ in the test code (with Reday).
