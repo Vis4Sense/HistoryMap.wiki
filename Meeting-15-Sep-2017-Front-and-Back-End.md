@@ -22,6 +22,8 @@ Project timeline update
 
 - saving sensemap session 
 
+- how to send the email/password to google+ in the test code
+
 # Action Points
 
 Shaz
@@ -37,3 +39,5 @@ Shaz
 Kai
 
 - write down the behaviours of session and saving.
+
+- how to send the email/password to google+ in the test code (with Reday).
