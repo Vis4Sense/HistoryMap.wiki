@@ -15,3 +15,4 @@ Present: Humzah, Kai
 # Action Points
 
 - Check if there is any text highlighting/annotation associated with a URL when it is opened.
+  - This also means when highlighting/annotation is updated/removed from one tab, other tabs with the same URL will get updated, too.
