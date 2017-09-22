@@ -27,3 +27,11 @@ Shaz:
 - Test with Heroku.
 
 - Discuss with Reday about the API (functions) for session data
+
+Reday
+
+- Continue the actions from the last meeting
+
+Kai 
+
+- Continue the actions from the last meeting
