@@ -23,3 +23,5 @@ Shaz:
 - CRUD rest access points for the session data.
 
 - Have one test spec each for CRUD.
+
+- Test with Heroku.
