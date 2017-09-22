@@ -19,4 +19,5 @@ Testing: https://github.com/shahzaibkhan/Jasmine-Hello-World-Test
 # Action Points
 
 Shaz: CRUD rest access points for the session data.
+
 Shaz: have one test spec each for CRUD.
