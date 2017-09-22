@@ -13,3 +13,5 @@ Present: Humzah, Kai
 ## Project timeline update
 
 # Action Points
+
+- Check if there is any text highlighting/annotation associated with a URL when it is opened.
