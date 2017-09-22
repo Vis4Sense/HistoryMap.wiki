@@ -25,3 +25,5 @@ Shaz:
 - Have one test spec each for CRUD.
 
 - Test with Heroku.
+
+- Discuss with Reday about the API (functions) for session data
