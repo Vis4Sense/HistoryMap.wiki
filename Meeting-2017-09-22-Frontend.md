@@ -1,0 +1,15 @@
+# Participants
+
+Present: Humzah, Kai
+
+# Agenda (to discuss)
+
+# Discussion Points
+
+## Progress update
+
+- Currently different tab with same URL shown as different nodes in history. This stops the extension from showing the text highlighting and annotation when the same URL is opened.
+
+## Project timeline update
+
+# Action Points
