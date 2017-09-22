@@ -8,13 +8,13 @@ progress update:
 
 # Discussion Points
 
+## Progress update
+
 Heroku landing page: privacy error
 
+Testing: https://github.com/shahzaibkhan/Jasmine-Hello-World-Test
 
-
-Progress update
-
-Project timeline update
+## Project timeline update
 
 # Action Points
 
