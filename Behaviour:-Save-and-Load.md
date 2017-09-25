@@ -1,13 +1,15 @@
-- When a user performs any action that makes the history map changes, such information should be saved automatically with reference to session id. Some examples: open a page (new node added), highlight text in a page (text added to node).
-- User should be able to view all of his sessions. From his homepage?
-- When a user selects a session, the entire session should be reloaded as exactly the last time it opened.
+# Load
 
-1. MongoDB and Rest API: Save current SenseMap session to the MongoDB using its Rest API 
-   - Store complete array (nodes/edge relation) with their information with respect to the session id generated 
+- After user logs in, he/she sees a list of saved sessions, if there is any;
+- User can continue one of saved sessions by selecting it;
+- Or user can start a new session by typing a new session name.
 
-1. MongoDB and Rest API: - Retrieve a previously saved SenseMap session from the MongoDB using its Rest API *
-   - Fetch the complete information as per the Session ID
-   - Display fetch information over the history map 
+# Save
 
-1. Search session
-   - Locate the Keyword inside the database and display the results in a form of list 
+- When a user performs any action that changes the history map, such information is saved automatically
+  - Some examples: open a page (new node added), highlight text in a page (text added to node).
+  - User does not need to do anything, such as selecting save from menu.
+
+# Optional
+- Search session: user can search for a saved session using a search field
+  - This can be useful later when sessions are shared and it is possible to search other user's sessions. 
