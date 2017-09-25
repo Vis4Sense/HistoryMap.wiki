@@ -17,5 +17,6 @@
   - (This is 'implementation' not 'behaviour') Technically, the data ares still saved as usual and the only difference is that they are marked as 'hidden' so don't show up in history map.
 
 # Optional
-- Search session: user can search for a saved session using a search field
+- Search session: user can search for a saved session using a search field:
+  - Only useful for one user when there many sessions, such as 20+;
   - This can be useful later when sessions are shared and it is possible to search other user's sessions. 
