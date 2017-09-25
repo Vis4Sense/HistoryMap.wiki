@@ -12,8 +12,8 @@
 - When a user performs any action that changes the history map, such information is saved automatically
   - Some examples: open a page (new node added), highlight text in a page (text added to node).
   - User does not need to do anything, such as selecting save from menu.
-- There is a 'pause' button to stop recording user action in history map
-  - User can 'un-pause' to continue the session later
+- There is a 'pause' button to stop recording user action in history map:
+  - User can 'un-pause' to continue the session later;
   - (This is 'implementation' not 'behaviour') Technically, the data ares still saved as usual and the only difference is that they are marked as 'hidden' so don't show up in history map.
 
 # Optional
