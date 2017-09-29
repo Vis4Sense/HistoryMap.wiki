@@ -31,3 +31,5 @@ Kai
 - Add the checking of whether a URL has any highlighting in the addNode function in browserProvenance.js.
 
 # Action Points
+
+- give special class name to the annotation button so it will not be over-written by the webpage css.
