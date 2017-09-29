@@ -32,4 +32,5 @@ Kai
 
 # Action Points
 
-- give special class name to the annotation button so it will not be over-written by the webpage css.
+- give special class name to the annotation button so it will not be over-written by the webpage css. 
+  - will need to set the button (box) size, otherwise it will use the formatting css from the page.
