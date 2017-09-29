@@ -32,7 +32,7 @@ Kai
 
 ~Finish image annotation (do it later if it is likely to take more than a day).~
 
-Spend less on testing, and leave it to Kai.
+Spend less time on testing, and leave it to Kai.
 
 # Action Points
 
