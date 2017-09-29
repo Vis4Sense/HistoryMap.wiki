@@ -48,5 +48,6 @@ Reday
 
 Shaz
 - Finish CRUD api
+- Push the changes
 - Document CRUD api
 - Test CRUD api
