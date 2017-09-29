@@ -35,3 +35,10 @@ Kai
 - Project timeline update
 
 # Action Points
+
+Reday
+
+- Show session name in history map
+- user has to login before starting a session
+- when user 'pause', the saved nodes are marked with 'invisible' and send to the database.
+- make 'start' and 'pause' greyed out (instead of disappear) when not applicable.
