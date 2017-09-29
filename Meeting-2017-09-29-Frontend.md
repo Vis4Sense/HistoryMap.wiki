@@ -24,4 +24,7 @@ Kai
 - New weekly meeting time
 - Project timeline update
 
+checking if there is highlighting on a page can only be done after page is fully loaded:
+- idea: let content script send a message to browserProvenance.js after the page is loaded?
+
 # Action Points
