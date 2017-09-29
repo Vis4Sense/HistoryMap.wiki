@@ -30,6 +30,8 @@ Kai
 
 # Discussion Points
 
+- Less emphasis on testing
+
 - New weekly meeting time
 
 - Project timeline update
