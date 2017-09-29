@@ -12,7 +12,7 @@ Humzah
 - Check if there is any text highlighting/annotation associated with a URL when it is opened.
   - This also means when highlighting/annotation is updated/removed from one tab, other tabs with the same URL will get updated, too.
 - create custom css for the buttons and annotation text field.
-- Finish image annotation (do it later if it is likely to take more than a day).
+- ~Finish image annotation (do it later if it is likely to take more than a day).~
 - the 'others' section of browser behaviours.
 - testing browser behaviours.
 
