@@ -48,6 +48,8 @@ Reday
 
 Shaz
 - Finish CRUD api
+  - update a node
+  - no delete api function!
 - Push the changes
 - Document CRUD api
 - Test CRUD api
