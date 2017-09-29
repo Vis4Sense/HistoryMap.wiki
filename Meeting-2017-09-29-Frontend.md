@@ -30,6 +30,8 @@ Kai
   - Idea: let historyMapVis send a message to browserProvenance.js when a node is clicked, so browserProvenance can check it in the onTabCreated function and doesn't create a new duplicated node in history map.
 - Add the checking of whether a URL has any highlighting in the addNode function in browserProvenance.js.
 
+~~Finish image annotation (do it later if it is likely to take more than a day).~~
+
 # Action Points
 
 - give special class name to the annotation button so it will not be over-written by the webpage css. 
