@@ -32,6 +32,8 @@ Kai
 
 ~Finish image annotation (do it later if it is likely to take more than a day).~
 
+Spend less on testing, and leave it to Kai.
+
 # Action Points
 
 - give special class name to the annotation button so it will not be over-written by the webpage css. 
