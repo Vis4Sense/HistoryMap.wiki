@@ -28,5 +28,6 @@ Kai
    - idea: let content script send a message to browserProvenance.js after the page is loaded?
 - A duplicate new node is created in history map when a node, whose tab is closed, is clicked.
   - Idea: let historyMapVis send a message to browserProvenance.js when a node is clicked, so browserProvenance can check it in the onTabCreated function and doesn't create a new duplicated node in history map.
+- Add the checking of whether a URL has any highlighting in the addNode function in browserProvenance.js.
 
 # Action Points
