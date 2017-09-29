@@ -4,9 +4,11 @@ Present:
 
 # Agenda (to discuss)
 
-# Discussion Points
-
 ## Progress update
+
+### Action Points from last meeting
+
+# Discussion Points
 
 ## Project timeline update
 
