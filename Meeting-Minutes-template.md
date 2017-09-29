@@ -10,6 +10,6 @@ Present:
 
 # Discussion Points
 
-## Project timeline update
+- Project timeline update
 
 # Action Points
