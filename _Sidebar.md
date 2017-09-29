@@ -48,9 +48,8 @@
 
 [[Meeting Minutes template]]
 
-[[Meeting 15 Sep 2017 Front and Back End]]
-
 ## Frontend
+[[Meeting 2017 09 15 Front and Back End]]
 
 [[Meeting 2017 08 25 Frontend]]
 
@@ -63,6 +62,8 @@
 [[Meeting 2017 09 29 Backend]]
 
 [[Meeting 2017 09 22 Backend]]
+
+[[Meeting 2017 09 15 Front and Back End]]
 
 [[Meeting 2017 09 08 Backend]]
 
