@@ -20,6 +20,13 @@ Kai
 
 # Discussion Points
 
+We will add a new array to the `node` object to record every time it has been visited only when
+- the first time the URL is visited
+- any following time the URL is visited by clicking its node in history map
+- or by selecting 'reopen closed tab' from the right-click menu
+
+This is different from entering the same URL again, which will create another node in history map
+
 Open-source SenseMap
 
 Moving `core.js` to background/event script.
