@@ -29,3 +29,7 @@ Project timeline update
 Next meeting time
 
 # Action Points
+
+Humzah
+
+- check with Jaab about using SenseMAP as final year project
