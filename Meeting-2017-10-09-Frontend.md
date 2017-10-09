@@ -35,3 +35,4 @@ Humzah
 - check with Jaab about using SenseMAP as final year project
 - give special class name to the annotation button so it will not be over-written by the webpage css. 
   - will need to set the button (box) size, otherwise it will use the formatting css from the page.
+- saving the highlights and annotations using the REST API https://github.com/Vis4Sense/SenseMapAPI/wiki
