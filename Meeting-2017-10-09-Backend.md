@@ -46,6 +46,7 @@ Project timeline update
 Shaz
 
 - API: update a node
+- Generate a secret key for a session once user is logged in/authenticated.
 
 Reday
 
