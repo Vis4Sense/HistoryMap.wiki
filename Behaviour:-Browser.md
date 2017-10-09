@@ -35,5 +35,7 @@
 - When a page is loaded, all the text/image highlighting and annotation should appear.
 
 - Clicking a node in history map will make its tab active or reopened the page if already closed.
+  - If the tab was closed, a new tab will open, but no new node is created in history map
+  - After this, child node is added to the node as usual
 
 - Clicking the text/image highlighting or annotation in a history map node will make that tab active or reopened the page if already closed, and make the highlighting or annotation visible.
