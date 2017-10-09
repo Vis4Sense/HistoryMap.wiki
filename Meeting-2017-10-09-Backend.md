@@ -35,6 +35,8 @@ Reday
 
 Open-source SenseMap
 
+Final year project
+
 Moving `core.js` to background/event script.
 
 Project timeline update
