@@ -4,6 +4,8 @@
 
 ## Frontend
 
+[[Behaviour History Map]]
+
 [[Behaviour: Node and Edge Creation]]
 
 [[Behaviour: Browser]]
