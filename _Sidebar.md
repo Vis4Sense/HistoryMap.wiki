@@ -49,6 +49,8 @@
 [[Meeting Minutes template]]
 
 ## Frontend
+[[Meeting 2017 10 09 Frontend]]
+
 [[Meeting 2017 09 29 Frontend]]
 
 [[Meeting 2017 09 22 Frontend]]
