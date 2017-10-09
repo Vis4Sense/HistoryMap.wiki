@@ -52,3 +52,6 @@ Reday
 
 - Remove 'nodeoff'
 - Move the saving and loading code to a new file.
+
+Kai
+- Move 'nodes' to background page
