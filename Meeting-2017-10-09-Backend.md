@@ -8,8 +8,6 @@ Present:
 
 ### Action Points from last meeting
 
-Open-source SenseMap
-
 Reday
 - Show session name in history map
 - user has to login before starting a session
@@ -35,6 +33,8 @@ Reday
 - I get some random Library issue with D3. https://gyazo.com/44e166ff2c8447a38af0d0136f423ab5
 - Heroku API tends to crash at times? could be due to me testing my code a few times.
 
-- Project timeline update
+Open-source SenseMap
+
+Project timeline update
 
 # Action Points
