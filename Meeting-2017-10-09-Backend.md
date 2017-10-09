@@ -42,3 +42,7 @@ Moving `core.js` to background/event script.
 Project timeline update
 
 # Action Points
+
+Shaz
+
+- API: update a node
