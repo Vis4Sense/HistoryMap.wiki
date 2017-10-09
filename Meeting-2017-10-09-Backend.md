@@ -55,3 +55,4 @@ Reday
 
 Kai
 - Move 'nodes' to background page
+- Make SenseMap open-source by change the global secret key
