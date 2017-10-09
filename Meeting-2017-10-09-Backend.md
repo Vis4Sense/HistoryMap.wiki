@@ -8,6 +8,8 @@ Present:
 
 ### Action Points from last meeting
 
+Open-source SenseMap
+
 Reday
 - Show session name in history map
 - user has to login before starting a session
