@@ -38,3 +38,5 @@ Humzah
 - saving the highlights and annotations using the REST API https://github.com/Vis4Sense/SenseMapAPI/wiki
 - to make the removal of highlighting/annotation apply in other tabs with the same URL.
 - update existing nodes (in the `nodes` array) with the same URL with the newly added highlight/annotation.
+- A duplicate new node is created in history map when a node, whose tab is closed, is clicked.
+  - Idea: let historyMapPage send a message to browserProvenance.js when a node is clicked, so browserProvenance can check it in the onTabCreated function and doesn't create a new duplicated node in history map.
