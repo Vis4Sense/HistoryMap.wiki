@@ -25,6 +25,8 @@ Working on Knowledge map and History map simultaneously
 
 Problems using chrome message passing between historyMapPage.js and BrowserProvenace.js ("storeAnnotation")
 
+CSS code duplicated to increase specificity (using IDs) 
+
 Project timeline update
 
 Next meeting time
