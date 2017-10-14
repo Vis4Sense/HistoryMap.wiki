@@ -1,6 +1,6 @@
 # Participants
 
-Present:
+Present: Humzah, Kai
 
 # Agenda (to discuss)
 
