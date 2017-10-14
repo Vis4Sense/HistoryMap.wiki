@@ -23,7 +23,7 @@ Kai
 
 Working on Knowledge map and History map simultaneously
 
-
+Problems using chrome message passing between historyMapPage.js and BrowserProvenace.js ("storeAnnotation")
 
 Project timeline update
 
