@@ -9,16 +9,18 @@ Present:
 ### Action Points from last meeting
 
 Humzah
+- check with Jaab about using SenseMAP as final year project
 - give special class name to the annotation button so it will not be over-written by the webpage css. 
   - will need to set the button (box) size, otherwise it will use the formatting css from the page.
-- finish the 'others' section of browser behaviours.
-  - Things described in the Discussion Points
-- start the work on the history map features described in [[Missing Features for Online Study]]
+- saving the highlights and annotations using the REST API https://github.com/Vis4Sense/SenseMapAPI/wiki
+- to make the removal of highlighting/annotation apply in other tabs with the same URL.
+- update existing nodes (in the `nodes` array) with the same URL with the newly added highlight/annotation.
+- A duplicate new node is created in history map when a node, whose tab is closed, is clicked.
+  - Idea: let historyMapPage send a message to `browserProvenance.js` when a node is clicked, so browserProvenance can check it in the onTabCreated function and doesn't create a new duplicated node in history map.
+- Move all the code, such as those currently in `browserProvenance.js`, that relates to highlight/annotation to `hightlight.js`.
 
 Kai
-- Create the behaviour description for the history map
-
-
+- Move the data part of the `core.js` to the background page.
 # Discussion Points
 
 Working on Knowledge map and History map simultaneously
