@@ -21,6 +21,10 @@ Kai
 
 # Discussion Points
 
+Working on Knowledge map and History map simultaneously
+
+
+
 Project timeline update
 
 Next meeting time
