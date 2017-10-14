@@ -23,7 +23,7 @@ Kai
 
 Working on Knowledge map and History map simultaneously
 
-Problems using chrome message passing between historyMapPage.js and BrowserProvenace.js ("storeAnnotation")
+Problems using chrome message passing between historyMapPage.js and BrowserProvenace.js ("storeAnnotation" and "ignoreUrl")
 
 CSS code duplicated to increase specificity (using IDs) 
 
