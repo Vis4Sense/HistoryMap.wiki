@@ -27,6 +27,12 @@ Problems using chrome message passing between historyMapPage.js and BrowserProve
 
 CSS code duplicated to increase specificity (using IDs) 
 
+From an [earlier Frontend Meeting Page](https://github.com/Vis4Sense/SenseMapExtension/wiki/Meeting-2017-09-29-Frontend):
+- "checking if there is highlighting on a page can only be done after page is fully loaded:
+   - idea: let content script send a message to browserProvenance.js after the page is loaded?"
+
+**The loadHighlights only runs after a page is fully loaded.**
+
 Project timeline update
 
 Next meeting time
