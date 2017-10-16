@@ -35,6 +35,11 @@ From an [earlier Frontend Meeting Page](https://github.com/Vis4Sense/SenseMapExt
 
 **The loadHighlights only runs after a page is fully loaded.**
 
+Kai
+- Code refactoring 
+  - by 'module' not 'file type'
+  - turn existing code into modules: history map, login, knowledge map, etc.
+
 Project timeline update
 
 Next meeting time
