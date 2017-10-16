@@ -3,7 +3,8 @@
 Present: Shaz, Reday, Kai
 
 # Agenda (to discuss)
- - Progress update
+
+## Progress update
 
 ### Action Points from last meeting
 
@@ -21,6 +22,18 @@ Kai
 
  - Move 'nodes' to background page
  - Make SenseMap open-source by change the global secret key
+
+### Reday
+
+ - Cleaned UP, Code for Loading and Saving are now in Separate Documents.
+ - Removed Node OFF, also removed code from browser provenance to the Saving Document.
+ - Fixed Bugs with saving and pausing.
+ - Even more buttons.... Sorry, One for retrieving User Session Information and one to load the actual selected Session.
+ - Users can now Select their desired session that they want to load in the User Profile Box.
+ - Closed Login ISSUE for now.
+ - Made a new Branch for SaveLoad called rebuild-SaveLoad.
+ - Pushed current state of SaveLoad to rebuild-Login.
+
 
 # Discussion Points
 
