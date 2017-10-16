@@ -50,46 +50,7 @@
 
 [[Meeting Minutes template]]
 
-## Frontend
-[[Meeting 2017 10 16 Frontend]]
-
-[[Meeting 2017 10 09 Frontend]]
-
-[[Meeting 2017 09 29 Frontend]]
-
-[[Meeting 2017 09 22 Frontend]]
-
-[[Meeting 2017 09 15 Front and Back End]]
-
-[[Meeting 2017 08 25 Frontend]]
-
-[[Meeting 2017 08 07 Frontend]]
-
-[[Meeting 2017 07 13]]
-
-## Backend
-
-[[Meeting 2017 10 16 Backend]]
-
-[[Meeting 2017 10 09 Backend]]
-
-[[Meeting 2017 09 29 Backend]]
-
-[[Meeting 2017 09 22 Backend]]
-
-[[Meeting 2017 09 15 Front and Back End]]
-
-[[Meeting 2017 09 08 Backend]]
-
-[[Meeting 2017 09 04 Backend]]
-
-[[Meeting 2017 08 25 Backend]]
-
-[[Meeting 2017 08 17 Backend]]
-
-[[Meeting 2017 08 11 Backend]]
-
-[[Meeting 2017 08 04 Backend]]
+[[Meeting Minutes]]
 
 # Others
 
