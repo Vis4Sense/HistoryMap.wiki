@@ -52,4 +52,5 @@ Kai
 # Action Points
 
 Shaz
-- add the `parentTabId` and `from` to the mongodb node schema
+- add the `parentTabId` and `from` to the mongodb node schema.
+- Generate a secret key for a session once user is logged in/authenticated.
