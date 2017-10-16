@@ -38,10 +38,16 @@ Kai
 # Discussion Points
 
 Reday
-  - Update in regards of Code
- - Question for "nodes" to backend
- - The Bug where nodes do not get added to the new session yet still remains, Can we investigate this please ?
- - Ohh and I would like to push the changes from rebuild-login once everyone is happy with save and load.
+- Update in regards of Code
+- Question for "nodes" to backend
+- The Bug where nodes do not get added to the new session yet still remains, Can we investigate this please ?
+- Ohh and I would like to push the changes from rebuild-login once everyone is happy with save and load.
+
+Kai
+- Code refactoring 
+  - by 'module' not 'file type'
+  - turn existing code into modules: history map, login, knowledge map, etc.
+  - new 'data' component using the REST API and Chrome Storage API (not HTML5 local storage)
 
 
 # Action Points
