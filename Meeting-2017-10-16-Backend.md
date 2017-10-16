@@ -54,6 +54,7 @@ Kai
 Shaz
 - add the `parentTabId` and `from` to the mongodb node schema.
 - Generate a secret key for a session once user is logged in/authenticated.
+- find a way to access the mongodb on mlab remotely.
 
 Reday
 - Create a github issue about 'nodes only added to the first session'.
