@@ -58,6 +58,7 @@ Shaz
 
 Reday
 - Create a github issue about 'nodes only added to the first session'.
+- Remove the save/load code from the 'login' branch and merge the 'login' branch with 'rebuild'
 
 Kai 
 - Code refactoring 
