@@ -58,3 +58,9 @@ Shaz
 
 Reday
 - Create a github issue about 'nodes only added to the first session'.
+
+Kai 
+- Code refactoring 
+  - by 'module' not 'file type'
+  - turn existing code into modules: history map, login, knowledge map, etc.
+  - new 'data' component using the REST API and Chrome Storage API (not HTML5 local storage)
