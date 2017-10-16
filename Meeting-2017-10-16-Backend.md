@@ -54,3 +54,6 @@ Kai
 Shaz
 - add the `parentTabId` and `from` to the mongodb node schema.
 - Generate a secret key for a session once user is logged in/authenticated.
+
+Reday
+- Create a github issue about 'nodes only added to the first session'.
