@@ -25,8 +25,10 @@ Kai
 # Discussion Points
 
 Reday
- - Update in regards of Code
+  - Update in regards of Code
  - Question for "nodes" to backend
+ - The Bug where nodes do not get added to the new session yet still remains, Can we investigate this please ?
+ - Ohh and I would like to push the changes from rebuild-login once everyone is happy with save and load.
 
 
 # Action Points
