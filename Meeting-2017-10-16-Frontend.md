@@ -48,3 +48,4 @@ Next meeting time
 
 Humzah
 - saving the highlights and annotations using the REST API https://github.com/Vis4Sense/SenseMapAPI/wiki
+- to make the removal of highlighting/annotation apply in other tabs with the same URL.
