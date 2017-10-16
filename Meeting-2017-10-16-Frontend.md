@@ -45,3 +45,6 @@ Project timeline update
 Next meeting time
 
 # Action Points
+
+Humzah
+- saving the highlights and annotations using the REST API https://github.com/Vis4Sense/SenseMapAPI/wiki
