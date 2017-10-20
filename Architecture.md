@@ -1,3 +1,16 @@
+# New Architecture 2.0
+
+As everything in life, the SenseMap architecture evolves over time, too. Hopefully for the better :-)
+
+![new architecture 2.0](https://github.com/Vis4Sense/SenseMapExtension/blob/rebuild-mvc/doc/architecture2.jpg)
+
+[source file (editable)](https://docs.google.com/drawings/d/1TkfG31nv7osqHRsitsuQwYL_fUiD1E9pHCkDg2smZs4/edit?usp=sharing)
+
+## Main (architecture) changes
+- Added user login
+- Added database 
+- The model/data is no longer shared between the MVCs.
+
 # New Architecture ('rebuild' branch)
 
 The new architecture tries to follow the model-view-controller pattern
