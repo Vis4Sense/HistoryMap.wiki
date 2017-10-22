@@ -1,0 +1,29 @@
+# Participants
+
+Present: Kai, Shaz and Reday (maybe ((due to sickness)))
+
+# Agenda (to discuss)
+
+## Progress update
+
+### Action Points from last meeting
+
+Shaz
+- add the `parentTabId` and `from` to the mongodb node schema.
+- Generate a secret key for a session once user is logged in/authenticated.
+- find a way to access the mongodb on mlab remotely.
+
+Reday
+- Create a github issue about 'nodes only added to the first session'.
+- Remove the save/load code from the 'login' branch and merge the 'login' branch with 'rebuild'
+
+Kai 
+- Code refactoring 
+  -  reorganise files by by 'module' not 'file type'
+  - turn existing code into modules: history map, login, knowledge map, etc.
+  - new 'data' component using the REST API and Chrome Storage API (not HTML5 local storage)
+
+# Discussion Points
+
+
+# Action Points
