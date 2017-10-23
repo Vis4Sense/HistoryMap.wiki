@@ -29,4 +29,4 @@ Kai
 # Action Points
 
 Shaz:
-create a function for checking dynamic key so it can be used in REST API functions.
+- Create a function for checking dynamic key so it can be used in REST API functions.
