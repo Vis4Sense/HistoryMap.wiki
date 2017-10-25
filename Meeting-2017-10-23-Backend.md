@@ -39,3 +39,5 @@ Reday
 Humzah
 - Ask phong the possibility of making annotation as node attribute instead of new node.
 - Move the code for highlighting/annotation to its own 'view' and 'controller' file.
+- create a 'model' for content script to keep data (in memory)
+- send annotation and highlight data to history map via background page (does phong has any better way previously?)
