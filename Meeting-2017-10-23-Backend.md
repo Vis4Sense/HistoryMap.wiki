@@ -41,3 +41,4 @@ Humzah
 - Move the code for highlighting/annotation to its own 'view' and 'controller' file.
 - create a 'model' for content script to keep data (in memory)
 - send annotation and highlight data from the contentScript MVC to historyMap mvc via ~~background page d3 dispatch~~ `chrome.runtime.onMessage.addListener(function(request, sender, sendResponse)`.
+- move the User Browser code to the latest rebuild-mvc (create a new branch of rebuild-mvc) and make it into a separate MVC.
