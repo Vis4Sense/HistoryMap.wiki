@@ -34,3 +34,4 @@ Shaz:
 Reday
 - Store user name and profile picture locally using local storage, chrome storage api, or cookie.
 - call the code in background.js to create the history map window (using a chrome message `chrome.runtime.sendMessage(message,responseCallback)`?).
+- move to code for save and load to historyMapData.js.
