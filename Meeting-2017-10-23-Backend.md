@@ -38,3 +38,4 @@ Reday
 
 Humzah
 - Ask phong the possibility of making annotation as node attribute instead of new node.
+- Move the code for highlighting/annotation to its own 'view' and 'controller' file.
