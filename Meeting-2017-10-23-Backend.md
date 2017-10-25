@@ -30,3 +30,6 @@ Kai
 
 Shaz:
 - Create a function for checking dynamic key so it can be used in REST API functions.
+
+Reday
+- Store user name and profile picture locally using local storage, chrome storage api, or cookie.
