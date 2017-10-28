@@ -1,6 +1,6 @@
 # Participants
 
-Present: Kai, Shaz and Reday (maybe ((due to sickness)))
+Present: Kai, Shaz, Reday (maybe ((due to sickness))) and Humzah
 
 # Agenda (to discuss)
 
