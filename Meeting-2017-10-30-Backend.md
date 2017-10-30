@@ -31,6 +31,7 @@ Reday
 
 Shaz
 - Update the functions for the nodes and sessions to use the dynamic access key.
+- document updated functions about the changes related to the dynamic key.
 
 
 
