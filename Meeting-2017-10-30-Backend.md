@@ -29,5 +29,8 @@ Reday
 - If user click the sensemap button during a session, the login module will check if it is the same user and only send a new login event to historyMap if it is a different user.
 - Discuss this with Kai when there is some code there.
 
+Shaz
+- Update the functions for the nodes and sessions to use the dynamic access key.
+
 
 
