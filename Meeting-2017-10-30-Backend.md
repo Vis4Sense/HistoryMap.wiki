@@ -32,6 +32,6 @@ Reday
 Shaz
 - Update the functions for the nodes and sessions to use the dynamic access key.
 - document updated functions about the changes related to the dynamic key.
-
+- create a update function for the access key: generate a new key for each new user login session of the same user.
 
 
