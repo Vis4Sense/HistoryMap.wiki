@@ -23,3 +23,9 @@ Reday
 
 # Action Points
 
+Reday
+-Store Profile into local storage, check if local storage has something, if not do authentication, else load stuff.
+-Add buttons back to history map, and store profile and logged in check in localstorage, use that to check if account is logged in, and use that to trigger button functionality.
+
+
+
