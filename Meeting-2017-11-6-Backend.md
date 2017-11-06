@@ -35,4 +35,4 @@ Reday
 
 Shaz
 - Generating the session key from the backend/API, instead of the client end.
-- Research the possibility of using R to automate the statistical analysis, such as Rserve (https://www.rforge.net/Rserve/), or fetch the data from the SenseMap API and do then do the analysis in R.
+- Research the possibility of using R to automate the statistical analysis, such as Rserve (https://www.rforge.net/Rserve/), or fetch the data from the SenseMap API and do then do the analysis in R, such as https://www.programmableweb.com/news/how-to-access-any-restful-api-using-r-language/how-to/2017/07/21.
