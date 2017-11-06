@@ -35,3 +35,4 @@ Reday
 
 Shaz
 - Generating the session key from the backend/API, instead of the client end.
+- Research the possibility of using R to automate the statistical analysis, such as Rserve (https://www.rforge.net/Rserve/).
