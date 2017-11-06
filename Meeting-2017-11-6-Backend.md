@@ -27,3 +27,8 @@ Arrange Meeting with Reday in Regards of Message Passing in chrome
 # Next meeting time
 
 # Action Points
+
+Reday
+- Load the list of saved sessions in history map once user logged in.
+- use a new session key for each new session (after user re-logged in).
+- store the user session using local storage.
