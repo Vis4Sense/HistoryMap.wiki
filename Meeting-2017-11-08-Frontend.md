@@ -24,3 +24,5 @@ Project timeline update
 Next meeting time
 
 # Action Points
+
+- Include the annotation icon in the reduced font awesome library (ask Reday about how to do it).
