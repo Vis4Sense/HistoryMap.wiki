@@ -25,4 +25,10 @@ Next meeting time
 
 # Action Points
 
+Humzah
+
 - Include the annotation icon in the reduced font awesome library using fontello.com. Ask Reday about the list of icons needed for historymap.
+
+Kai
+
+- Ask Phong if he tried any highlighting library as a blackbox without making any change.
