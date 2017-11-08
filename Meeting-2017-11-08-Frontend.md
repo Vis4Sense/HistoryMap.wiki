@@ -25,4 +25,4 @@ Next meeting time
 
 # Action Points
 
-- Include the annotation icon in the reduced font awesome library (ask Reday about how to do it).
+- Include the annotation icon in the reduced font awesome library using fontello.com. Ask Reday about the list of icons needed for historymap.
