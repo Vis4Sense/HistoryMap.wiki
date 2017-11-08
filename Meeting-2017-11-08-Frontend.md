@@ -26,7 +26,8 @@ Next meeting time
 # Action Points
 
 Humzah
-
+- merge with the latest version of rebuild-mvc;
+- merge often with the main branch, and small change each time;
 - Include the annotation icon in the reduced font awesome library using fontello.com. Ask Reday about the list of icons needed for historymap.
 
 Kai
