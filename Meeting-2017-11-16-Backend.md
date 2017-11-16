@@ -28,3 +28,4 @@ Chrome Behavior issues across older operating Systems
 
 Shaz
 - Only need one function to generate a new key for an email address. No need to have previous key when a user logged in again. 
+- Research how to trigger R script remotely, so we don't have to manually run the code every time.
