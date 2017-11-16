@@ -25,3 +25,6 @@ Redays Proposal to scrap Popup and revert back to direct login with save and loa
 Chrome Behavior issues across older operating Systems
 
 # Action Points
+
+Shaz
+- Only need one function to generate a new key for an email address. No need to have previous key when a user logged in again. 
