@@ -20,5 +20,8 @@ Shaz
 # Discussion Points
 
 Redays Proposal to scrap Popup and revert back to direct login with save and load in historyMapPage.html
+(can be achieved today even)
+
+Chrome Behavior issues across older operating Systems
 
 # Action Points
