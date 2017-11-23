@@ -28,3 +28,9 @@ Reday
 - Question in regards of how NODE[] works and how nodes get added so I can finish save and load
 
 # Action Points
+
+Reday
+
+- Move the login code to a separate js file and load it with background.js.
+- Automatically start history map once user logged in.
+- When history map starts, show the option to load a old session or create a new one.
