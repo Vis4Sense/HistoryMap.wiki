@@ -34,3 +34,4 @@ Reday
 - Move the login code to a separate js file and load it with background.js.
 - Automatically start history map once user logged in.
 - When history map starts, show the option to load a old session or create a new one.
+- Get the new node saving working.
