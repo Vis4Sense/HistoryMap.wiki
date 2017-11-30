@@ -34,7 +34,7 @@ Reday
 
 Shaz
 - update the 'add new user' API function so it returns a message if the user already exists in the database. 
-- get t-test running in R.
+- get t-test, anova, and other tests running in R.
 
 Next week
 - Check what information is accessible with API functions that does not require a API key.
