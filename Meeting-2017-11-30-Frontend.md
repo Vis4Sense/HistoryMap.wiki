@@ -25,4 +25,4 @@ Next meeting time
 
 # Action Points
 Humzah
-Separate the context menu code in the background.js into a new js file 'contextMenu.js' and load it in the background.html
+- Separate the context menu code in the background.js into a new js file 'contextMenu.js' and load it in the background.html
