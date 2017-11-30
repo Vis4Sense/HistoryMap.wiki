@@ -30,6 +30,7 @@ Reday
 - change 'create new session' button to a text field, so user can enter the name of a session there. 
 - In the 'create new session' text field, automatically generate a new session name, such as date-time, that is different every time.
 - Make a list of all the saved sessions so user can select one (instead of drop-down list).
+- Stop user from creating a new session with a session name that already exists.
 
 Shaz
 - update the 'add new user' API function so it returns a message if the user already exists in the database. 
