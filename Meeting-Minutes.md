@@ -1,5 +1,6 @@
 | Frontend Meeting  | Backend Meeting |
-| ------------- | ------------- |
+| ------------- | ------------- | 
+| [[]]  | [[Meeting 2017 12 07 Backend]] |
 | [[Meeting 2017 11 30 Frontend]]  | [[Meeting 2017 11 30 Backend]] |
 |  | [[Meeting 2017 11 23 Backend]] |
 | [[Meeting 2017 11 16 Frontend]] | [[Meeting 2017 11 16 Backend]] |
