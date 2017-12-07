@@ -40,3 +40,6 @@ Reday
 
 Kai
 - Improve the radio button for load session.
+
+Shaz
+- Update the mongoDB schema so it matches the attributes in the sensemap 'node' object.
