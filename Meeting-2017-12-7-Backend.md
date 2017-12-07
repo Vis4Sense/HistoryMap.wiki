@@ -36,6 +36,7 @@ Next meeting time
 
 Reday
 - push the code for the radio button to github
+- Create a github issue for the API error when saving a new node after loading a session
 
 Kai
 - Improve the radio button for load session.
