@@ -26,6 +26,6 @@ Next meeting time
 # Action Points
 Humzah
 - Separate the context menu code in the background.js into a new js file 'contextMenu.js' and load it in the background.html
-  - Merge/push the changes.
+  - Merge/push the changes to the 'rebuild-mvc' branch.
 - Add highlight and annotation to history map.
 - The 'others' section of the [[Behaviour: Browser]]
