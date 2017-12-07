@@ -33,3 +33,9 @@ Project timeline update
 Next meeting time
 
 # Action Points
+
+Reday
+- push the code for the radio button to github
+
+Kai
+- Improve the radio button for load session.
