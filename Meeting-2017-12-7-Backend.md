@@ -38,6 +38,9 @@ Reday
 - push the code for the radio button to github
 - Duplicating sessions after loading
 - Display the history map after loading
+- send a message when user logged in instead of using local storage;
+- In the 'create new session' text field, automatically generate a new session name, such as date-time, that is different every time.
+- Stop user from creating a new session with a session name that already exists.
 
 Kai
 - Improve the radio button for load session.
