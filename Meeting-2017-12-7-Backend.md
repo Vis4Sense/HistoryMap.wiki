@@ -37,6 +37,7 @@ Next meeting time
 Reday
 - push the code for the radio button to github
 - Duplicating sessions after loading
+- Display the history map after loading
 
 Kai
 - Improve the radio button for load session.
