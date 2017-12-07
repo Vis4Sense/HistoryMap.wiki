@@ -48,3 +48,4 @@ Kai
 
 Shaz
 - Update the mongoDB schema so it matches the attributes in the sensemap 'node' object.
+- get t-test, anova, and other tests running in R.
