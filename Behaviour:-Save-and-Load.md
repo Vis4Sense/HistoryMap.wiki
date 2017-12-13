@@ -1,7 +1,15 @@
+# Starting
+- SenesMap always starts with an empty historyMap, whether the user is logged in or not.
+- Whether logged or not, user is not prompted to enter a session name until
+  - User is to close the SenesMap/HistoryMap Window, or
+  - User is to start a new session using the 'new' button, or 
+  - Any other scenario that will clear the historyMap.
+
 # Load
 
-- After user logs in, he/she sees a list of saved sessions automatically, if there is any;
-- User can continue one of saved sessions by selecting it;
+- After user logs in, ~~he/she sees a list of saved sessions automatically~~, the 'load' button becomes available, if there is any saved sessions;
+  - Not possible to 'load' if user is not logged in.
+- User can open the list of saved session by clicking the 'load' button and continue one of the saved sessions by selecting it;
 - Or user can start a new session by typing a new session name.
   - This is the only option is there is no saved sessions.
 - There is a 'load' button that stops current session and allow user to continue a previous saved session.
