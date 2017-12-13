@@ -8,12 +8,14 @@
 # Load
 
 - After user logs in, ~~he/she sees a list of saved sessions automatically~~, the 'load' button becomes available, if there is any saved sessions;
+  - User can then continue current session without entering a session name;
   - Not possible to 'load' if user is not logged in.
-- User can open the list of saved session by clicking the 'load' button and continue one of the saved sessions by selecting it;
-- Or user can start a new session by typing a new session name.
+- (**Load** Scenario) User can open the list of saved session by clicking the 'load' button and continue one of the saved sessions by selecting it;
+- (**New** Scenario) Or user can start a new session by typing a new session name.
   - This is the only option is there is no saved sessions.
-- There is a 'load' button that stops current session and allow user to continue a previous saved session.
-  - The UI of the 'load' is the same as that for the session selection after log in.
+- If there is unsaved progress in the current historyMap (for either the 'load' or 'new' scenario), user will be prompted to save it (as a session) before loading a previous session.
+- ~~There is a 'load' button that stops current session and allow user to continue a previous saved session.~~
+  - ~~The UI of the 'load' is the same as that for the session selection after log in.~~
 
 # Save
 
