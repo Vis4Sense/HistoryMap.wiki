@@ -38,7 +38,7 @@
 
 ## Backend
 
-[[API Documentation]]
+[REST API Documentation](https://github.com/Vis4Sense/SenseMapAPI/wiki)
 
 [[REST API and MongoDB Schema]]
 
