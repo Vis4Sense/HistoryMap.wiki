@@ -11,6 +11,32 @@ info: json
 
 The fields needed to identify a record/document will be defined explicitly (key1, key2, ...), everything else goes into ‘info’ json object, which can change over time and be as detailed as we want. 
 
+## Example
+
+### 'user'
+```js
+id: string (or number)
+email: string
+info: json
+```
+‘id’ and ‘email’ can be the two keys (used to identify user), and all the other information from google+ (name, image, etc.) goes into ‘Info’.
+
+### 'session' 
+```js
+id: string (or number)
+... (any other key(s) used to identify a session)
+info: json
+```
+
+### 'action' or 'node'
+```js
+id: string (or number)
+... (any other key(s) used to identify an action or node)
+info: json
+```
+
+### Overall schema 
+
 # Old Schema
 Fields to Record:
 
