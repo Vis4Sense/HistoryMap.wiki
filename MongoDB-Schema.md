@@ -3,8 +3,8 @@
 ## General pattern
 
 ```js
-key1: string (or number)
-key2: string (or number)
+key1: string (or number),
+key2: string (or number),
 ... (other keys)
 info: json (everything else)
 ```
@@ -23,7 +23,7 @@ info: json
 
 ### 'session' 
 ```js
-id: string (or number)
+id: string (or number),
 ... (any other key(s) used to identify a session)
 info: json
 ```
