@@ -70,6 +70,7 @@ sessions: [
 
   ...
 ]
+}
 ```
 
 # Old Schema
