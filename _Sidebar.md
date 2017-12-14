@@ -40,7 +40,7 @@
 
 [REST API Documentation](https://github.com/Vis4Sense/SenseMapAPI/wiki)
 
-[[REST API and MongoDB Schema]]
+[[MongoDB Schema]]
 
 [Video: create REST API for MongoDB using Node.js](https://youtu.be/C2EUfWOBBQk)
 
