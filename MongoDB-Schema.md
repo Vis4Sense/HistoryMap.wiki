@@ -6,7 +6,7 @@
 key1: string (or number)
 key2: string (or number)
 ... (other keys)
-info: json
+info: json (everything else)
 ```
 
 The fields needed to identify a record/document will be defined explicitly (key1, key2, ...), everything else goes into ‘info’ json object, which can change over time and be as detailed as we want. 
