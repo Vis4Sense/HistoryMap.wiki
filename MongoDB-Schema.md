@@ -37,6 +37,41 @@ info: json
 
 ### Overall schema 
 
+```js
+{
+id: string (or number)
+email: string
+info: json // other user information
+
+sessions: [
+  {
+    id: session1
+    info: json // other session information
+    nodes: [
+      {
+        id: node1
+        info: json // other node information
+      }
+      {
+        id: node2
+        info: json
+      }
+      ...
+    ]
+  }
+
+  {
+    id: session2
+    info: json
+    nodes: [
+      ...
+    ]
+  }
+
+  ...
+]
+```
+
 # Old Schema
 Fields to Record:
 
