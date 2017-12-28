@@ -1,0 +1,48 @@
+# Participants
+
+Present: Kai, Reday, Shaz
+
+# Agenda (to discuss)
+
+## Progress update
+
+### Action Points from last meeting
+
+Reday
+- Add API functionality to new overlay
+- Look over API code for saving
+- Maybe delete unused code (?)
+
+Kai
+- Unknown?
+
+Shaz
+- Unknown?
+
+
+# Discussion Points
+
+Reday:
+
+What I want to ask shaz:
+ - Can we make it so when we add nodes, we dont ask for a structure and just add everything it takes?
+ - Can I have it in the API that asks for a SessionID/SessionName and add nodes to that session
+ 
+What I did:
+ - removed Localstorage userprofile code
+ - used Message Passing thanks to kai
+ - Added check for Session to make load button visable
+ - Added Automatic Session Date in Input Box of create Session
+ - Some smaller changes when interacting with api
+ 
+TODO:
+  - Give life to Session Loading (need kais UI code for that)
+  - Make some changes to Session Save
+  - Maybeeee delete some comments that we do not use ?
+
+Project timeline update
+
+Next meeting time
+
+# Action Points
+
