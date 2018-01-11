@@ -46,3 +46,7 @@ Next meeting time
 
 # Action Points
 
+## Reday
+- try put the node information in the 'nodeAdditionalInfo' field and see if that work. If so, Shaz will remove the fields in the current node schema that is not needed for database search.
+
+
