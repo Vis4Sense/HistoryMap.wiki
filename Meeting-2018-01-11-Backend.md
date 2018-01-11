@@ -48,7 +48,7 @@ Next meeting time
 
 ## Reday
 - Try put the node information in the 'nodeAdditionalInfo' field and see if that work. If so, Shaz will remove the fields in the current node schema that is not needed for database search.
-
+- 'Attach' the 'load' and 'save' UI with the API code.
 
 ## Kai
 - Add session loading UI
