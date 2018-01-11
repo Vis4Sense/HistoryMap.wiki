@@ -56,5 +56,5 @@ Next meeting time
 ## Shaz
 - create a new collection in mongoDB to store SenseMap setting data
 - create a API function that returns the setting data
-- SenseMap changes according to the setting data
+- SenseMap changes according to the setting data, or even output the setting data in console log.
 - Add setting information to the saved session data, so it is clear what the setting is when a session is saved.
