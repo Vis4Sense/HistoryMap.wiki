@@ -7,18 +7,15 @@ Present:
 ## Progress update
 
 ### Action Points from last meeting
-
 Humzah
-- Add highlighting and annotation code to the latest rebuild-mvc branch bit by bit and make sure it is working before adding the next bit
+- **Learn touch type** https://www.typingclub.com/
 - Separate the context menu code in the background.js into a new js file 'contextMenu.js' and load it in the background.html
-- Remove uncertain code (not clear what it does from the old sensemap) as much as possible, even it breaks the code temporarily.
-
-Kai 
-
-- Ask Phong if he tried any highlighting library as a blackbox without making any change.
+  - **Merge/push the changes to the 'rebuild-mvc' branch**.
+- Add highlight and annotation to history map.
+- The 'others' section of the [[Behaviour: Browser]]
 
 # Discussion Points
-
+Chrome message 'Do not understand messageUndefined' when communicating between background.js and contentScriptController.js
 Project timeline update
 
 Next meeting time
