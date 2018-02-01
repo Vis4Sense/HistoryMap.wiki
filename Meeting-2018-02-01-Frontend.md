@@ -28,7 +28,7 @@ Next meeting time
 Humzah
 - Create a simple extension to make sure the messaging between contentScript and background page is working, or find a simple chrome extension highlighting example.
 
-- check stackoverflow chrome development forums
+- Ask on stackoverflow / chrome development forums
 
 - From the behaviour browser
    - History map related annotations
