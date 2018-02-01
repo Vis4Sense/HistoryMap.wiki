@@ -15,7 +15,8 @@ Present:
 - The 'others' section of the [[Behaviour: Browser]]
 
 # Discussion Points
-
+- ContentScript model has been moved to background.js
+- Annotations can be added and removed to/from the model
 Project timeline update
 
 Next meeting time
