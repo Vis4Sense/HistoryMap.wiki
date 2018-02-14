@@ -25,6 +25,10 @@ Humzah
 
 # Discussion Points
 
+Is the requirement of splitting the annnotation and highlighting node still required, presumably it was implemented that way to shorten really long segments of highlighted text but to also give context and meaning to the user (instead of using "..."). 
+
+potential issue: A tab with highlights is closed, one of the highlights is clicked on history map, however 2 additional nodes are created, one which represents the 'new tab' tab, the other which contains the url of the highlight I clicked on
+
 Project timeline update
 
 Next meeting time
