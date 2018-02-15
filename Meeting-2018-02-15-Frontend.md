@@ -38,5 +38,6 @@ Next meeting time
 ## Humzah
 
 - Add 'annotation' as an additional 'embedded node' in historyMap, instead of replacing the existing 'highlighting' embedded node.
-
 - Show the entire highlighted text when mouse over a truncated highlight text in a historyMap node.  
+- Bug: 'potential issue' above.
+- HistoryMap node fontella icons.
