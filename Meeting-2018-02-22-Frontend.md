@@ -22,3 +22,4 @@ Project timeline update
 Next meeting time
 
 # Action Points
+- potentially remove the background icon (use text colour to contrast white background)
