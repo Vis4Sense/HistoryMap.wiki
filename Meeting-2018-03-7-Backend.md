@@ -24,4 +24,9 @@ Next meeting time
 
 # Action Points
 
+Reday and Shaz
+- Test sending 'node' as an object to mongodb without stringifying it first.
+
+Kai
+- Find out where to add the node array after loading a session (not using historyMapData.addNode()). 
 
