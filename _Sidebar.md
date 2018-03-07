@@ -1,8 +1,8 @@
 # Meetings
 
-[[Meeting Minutes template]]
-
 [[Meeting Minutes]]
+
+[[Meeting Minutes template]]
 
 # Behaviour
 
