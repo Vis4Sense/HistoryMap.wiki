@@ -1,6 +1,6 @@
 # Participants
 
-Present: Kai, Reday, Shaz (?)
+Present: Kai, Reday, Shaz
 
 # Agenda (to discuss)
 
