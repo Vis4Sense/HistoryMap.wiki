@@ -25,4 +25,4 @@ Next meeting time
 # Action Points
 Humzah: 
 - In historymap 'show all' should be the default behaviour for showing 'highlight' and 'annotation' nodes.
-- Use 
+- Use native HTML and CSS if jquery doesn't work for the tooltip in history map
