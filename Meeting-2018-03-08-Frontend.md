@@ -26,3 +26,4 @@ Next meeting time
 Humzah: 
 - In historymap 'show all' should be the default behaviour for showing 'highlight' and 'annotation' nodes.
 - Use native HTML and CSS if jquery doesn't work for the tooltip in history map
+- Extract the text using inner html (for each highlight node)
