@@ -17,7 +17,7 @@ Present:
 - potentially remove the background icon (use text colour to contrast white background)
 
 # Discussion Points
-
+The current behaviour of the show all button is not very user friendly/intuitive, this should be changed so that all highlight nodes are shown by default.
 Project timeline update
 
 Next meeting time
