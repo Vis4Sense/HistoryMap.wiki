@@ -14,7 +14,6 @@ Reday and Shaz
 Kai
 - Find out where to add the node array after loading a session (not using historyMapData.addNode()). 
 
-## Reday
 
 
 # Discussion Points
