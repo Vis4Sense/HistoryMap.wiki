@@ -36,5 +36,5 @@ Humzah:
 1. Commit: Add 'annotation' as an additional 'embedded node' in historyMap, instead of replacing the existing 'highlighting' embedded node.
 1. Extract the text using inner html (for each highlight node)
 1. Use native HTML and CSS if jquery doesn't work for the tooltip in history map
-1. Bug #101: A tab with highlights is closed, one of the highlights is clicked on history map, however 2 additional nodes are created, one which represents the 'new tab' tab, the other which contains the url of the highlight I clicked on
+1. Bug https://github.com/Vis4Sense/SenseMapExtension/issues/101 : A tab with highlights is closed, one of the highlights is clicked on history map, however 2 additional nodes are created, one which represents the 'new tab' tab, the other which contains the url of the highlight I clicked on
 1. Clean up the code and merge the changes to the 'rebuild-mvc' branch.
