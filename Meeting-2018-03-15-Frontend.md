@@ -20,7 +20,7 @@ Present:
 - Extract the text using inner html (for each highlight node)
 
 # Discussion Points
-The current behaviour of the show all button is not very user friendly/intuitive, this should be changed so that all highlight nodes are shown by default.
+
 Project timeline update
 
 Next meeting time
