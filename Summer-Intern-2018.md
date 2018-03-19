@@ -1,5 +1,5 @@
 # Overview
-There is one intern opportunity on the SenseMap project during the Summer of 2018. 
+There is one intern opportunity on the SenseMap project (https://github.com/Vis4Sense/SenseMapExtension) during the Summer of 2018. 
 
 The goal is to combine the 'knowledge map' in the SenseMap (http://vis4sense.github.io/sensemap/) and that from the Sensemaking Tool (http://vis4sense.github.io/vast2014mc3/), using the latest vue.js framework (https://vuejs.org/). There are links to the video/paper/online demo of these two tools on their page. 
 
@@ -10,7 +10,9 @@ The goal is to combine the 'knowledge map' in the SenseMap (http://vis4sense.git
 ## Apply
 - Application deadline: 6 April 2018
 
-If you are interested, please send Kai Xu (k.xu@mdx.ac.uk) an example or two of your previous work (ideally a github project) that can demonstrate your knowledge and experience that required by the project (please see the details below).
+If you are interested, please send Kai Xu (k.xu@mdx.ac.uk) 
+1. an example or two of your previous work (ideally a github project) that can demonstrate your knowledge and experience that required by the project (please see the details below).
+1. a brief description of which part of the project demonstrates what knowledge/skill.
 
 # Requirement: 
 The project will required the following knowledge and experience:
