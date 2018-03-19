@@ -24,9 +24,11 @@ Humzah:
 # Discussion Points
 Used detached head mode to merge all commits before tooltip/mouse over functionality from branch rebuild-mvc-historymap-highlights,[The following stackoverflow post](https://stackoverflow.com/questions/8223103/merge-up-to-a-specific-commit) was used as a reference.
 
+When attempting to implement "show all" as a default behaviour, it only worked for first node and not the rest. I looked into injecting an addition piece of information in each unique foreignObject->node->children data structure, the plan was to set this value to a default of "true" to show all nodes, but adding a "data-showall" attribute was causing errors. maybe use a class?
+
 
 Project timeline update
 
 Next meeting time
-
+t
 # Action Points
