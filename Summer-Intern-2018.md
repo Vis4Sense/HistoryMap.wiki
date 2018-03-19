@@ -21,11 +21,11 @@ The project will required the following knowledge and experience:
 1. vue.js (the project will be built using vue.js);
    1.  Alternatively, React or Angular and willing to learn vue.js.
 1. Node.js, Express, and MongoDB;
+1. D3.js, mxgraph (https://github.com/jgraph/mxgraph), or other JavaScript charting libraries; 
 1. Git and github.com (all the code and project management will be done on github.com);
-1. Agile development;
 
 ## Desirable
-1. D3.js, mxgraph (https://github.com/jgraph/mxgraph), or other JavaScript charting libraries; 
+1. Agile development;
 1. Advanced features in ES6/7;
 1. TypeScript or other strict-typing JavaScript variant;
 1. Behaviour-Driven Development;
