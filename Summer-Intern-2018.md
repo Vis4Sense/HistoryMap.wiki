@@ -14,7 +14,7 @@ If you are interested, please send Kai Xu (k.xu@mdx.ac.uk)
 1. an example or two of your previous work (ideally a github project) that can demonstrate your knowledge and experience that required by the project (please see the details below).
 1. a brief description of which part of the project demonstrates what knowledge/skill.
 
-# Requirement: 
+# Requirements: 
 The project will required the following knowledge and experience:
 
 ## Essential
