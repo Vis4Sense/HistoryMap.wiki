@@ -7,6 +7,8 @@ The goal is to combine the 'knowledge map' in the SenseMap (http://vis4sense.git
 
 - Mode: full time or part time (remote working possible)
 
+-  Payment: £1,000 upon completion of the agreed work
+
 ## Apply
 - Application deadline: 6 April 2018
 
