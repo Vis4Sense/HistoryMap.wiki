@@ -30,5 +30,8 @@ When attempting to implement "show all" as a default behaviour, it only worked f
 Project timeline update
 
 Next meeting time
-t
+
 # Action Points
+
+Humzah
+1. add the fontello icons to the historyMap nodes (currently the icons are missing).
