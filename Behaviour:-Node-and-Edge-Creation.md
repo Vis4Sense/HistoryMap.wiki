@@ -20,10 +20,15 @@ There are also a few exceptions:
 1. **URL Redirection:** In this case, user didn't perform any action, but rather the website changes the URL automatically. It often does not make much sense to show the intermediate URL (is there any case for showing it?).
    - This currently can't be detected.
 
-## Unclear cases
+## ~~Unclear~~ cases
 There are also cases that are not decided yet:
 1. **Duplicating URLs:** what should happen when two tabs have the exact same url? Examples are the 'duplicate' option from the tab right-click menu and user types in the same url (such as google.com) in different tabs. Should there be one or two nodes?
+
+   - Two nodes, one for each duplicated URL.
+
 2. **Previous Tabs**: what happens to the tabs opened before SenseMap is running? Currently SenseMap only add node for these tabs after they are manually refreshed.
+
+   - Keep it like that.
 
 # Edge
 
