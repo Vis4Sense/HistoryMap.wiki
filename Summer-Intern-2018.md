@@ -8,7 +8,7 @@ Just like contributing to any open-source project: you won’t get paid but you 
 
 This can be valuable when you looking for job later on, as it is an experience working on some real-world project with industry-like complexity. This makes you stand out from the students who only have courseworks. This helped a student who worked with me last year on the project to find his full-time programming job. This can be useful for the study in the third-year, too: it can be your final-year project and/or the project for the open-source module.
 
-## Apply
+# Apply
 
 If you are interested, please send an email to Kai Xu (k.xu@mdx.ac.uk).
 
