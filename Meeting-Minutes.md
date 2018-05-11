@@ -1,3 +1,16 @@
+# 11 May 2018
+
+- Kai, Humzah, and Shaz
+
+## Backend
+
+- Shaz will cover the ajax code from now on.
+- Kai will complete the remaining two backend tasks:
+  - db-related code refactoring
+  - Loading a session when there are already nodes in historyMap
+
+
+
 | Frontend Meeting  | Backend Meeting |
 | ------------- | ------------- | 
 | | [[Meeting 2018 03 28 Backend]] |
