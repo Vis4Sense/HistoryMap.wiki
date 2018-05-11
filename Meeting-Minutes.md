@@ -9,7 +9,17 @@
   - db-related code refactoring
   - Loading a session when there are already nodes in historyMap
 
+## Frontend
 
+- Humzah to finish the 3 in-progress front-end issue by the end of next week. 
+- Kai: to add new logo and update logo behaviour #108
+- Kai: to add session name in the historyMap window title #109
+
+## Other updates
+
+- The extension will be renamed to 'HistoryMap', which no longer has the 'knowledge map' part.
+- A new SenseMap (independent) web app will be built (based on the 'Sensemaking tool' here http://vis4sense.github.io/vast2014mc3/index.html) to replace it.
+- New meeting time: 11am on Monday (UK time) from 21 May 2018.
 
 | Frontend Meeting  | Backend Meeting |
 | ------------- | ------------- | 
