@@ -1,3 +1,5 @@
+# (Out-dated now)
+
 There are two branches: **master** and **rebuild**. 
 
 The **'master'** is the old version of SenseMap. It is available from the [Chrome app shop](https://chrome.google.com/webstore/detail/sensemap/agljnpanahlilmpipaeflmnjkiiecfjb). We are not working on it anymore, as we decided to rebuild it. 
