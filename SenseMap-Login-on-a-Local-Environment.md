@@ -22,8 +22,8 @@ For a Video Demonstration and Tutorial please follow this Link: [Video](https://
 12. For Authorised JavaScript origins we do NOT have to fill that out so please ignore
 13. Authorised redirect URIs is what we need. For that we need to reference our local background.html (history map page of SenseMap). Since were loading the application locally, Our Path to that page is unique per machine. This will not be the case when the Application is hosted on the Chrome Web Store.
 14. To Find your Application ID for SenseMap running locally, go to chrome://extensions and click on SenseMap. On there you will see a field called ID. It will look like this [ID Example](https://gyazo.com/c9656d949c708a409d70f1ffd4ff1fe7).
-15. Copy this ID and combine it with this link https://**ID GOES IN HERE**/src/html/historyMapPage.html.
-16. It should look like this https://lajblbdkejaddpihfeeihnicfkmiojem/src/html/historyMapPage.html. (Please note the ID for you would be different)
+15. Run chrome.identity.getRedirectURL("src/background/backgroud.html") in Chrome console
+16. It should look like this https://lajblbdkejaddpihfeeihnicfkmiojem/src/background/backgroud.html. (Please note the ID for you would be different)
 17. Add this new URL to your Authorised redirect URI's list.
 18. Copy the Client ID on the top of the PAGE and click on save.
 
