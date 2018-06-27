@@ -1,4 +1,4 @@
-# New Architecture 2.0
+# New Architecture 2.0 ('rebuild-mvc' branch)
 
 As everything in life, the SenseMap architecture evolves over time, too. Hopefully for the better :-)
 
