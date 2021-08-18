@@ -1,6 +1,6 @@
 The information below will help you get started on the development:
 
-1. If you haven't done any Chrome extension development before, have a look of [Google's tutorial on Chrome extension development](https://developer.chrome.com/extensions);
+1. If you haven't done any Chrome extension development before, have a look of [Google's tutorial on Chrome extension development](https://developer.chrome.com/docs/extensions/) (historymap is developed using manifest v2);
 
 1. We use Git a lot (this is GitHub anyway :-). If you are not familiar with it, there are many good tutorials, I would recommend the free [Pro Git book](https://git-scm.com/book/en/v2). The first 3 chapters should be enough to get you started. The most important part is the 'collaborating', as you will be working in a team. Github has [a lot of information on this](https://help.github.com/categories/collaborating-with-issues-and-pull-requests/). 
 
