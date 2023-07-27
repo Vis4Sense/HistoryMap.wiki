@@ -2,6 +2,8 @@ To provide an overview of HistoryMap's behaviour(?)
 
 Template: As 'who' 'when' 'where', I want 'what' because 'why'
 
+( ~ means repeated text)
+
 1. As a user when doing online shopping on my computer, I want to see all the webpages I have visited to have an idea of what has been done.
 1. ~, I want to quickly go back to a webpage opened before, so I don't need to go through all the opened tabs and browser history to find the webpage
 1. ~, I want to save the current session/progress, so I can come back and continue later
