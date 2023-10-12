@@ -1,3 +1,9 @@
+# Newer architecture for manifestv3 version 0.1 (Oct 2023) - 'mv3' branch
+
+This is the bare minimal historymap (v0.1). All the other parts, such as content script and data storage, will be added later.
+
+![Architecture for mv3 branch v0.1](https://github.com/Vis4Sense/HistoryMap/blob/rebuild-mvc/doc/HistoryMap-architecture-2023.png)
+
 # New Architecture 2.0 ('rebuild-mvc' branch)
 
 As everything in life, the SenseMap architecture evolves over time, too. Hopefully for the better :-)
