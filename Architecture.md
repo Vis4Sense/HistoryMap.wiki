@@ -1,4 +1,4 @@
-# Newer architecture for manifestv3 version 0.1 (Oct 2023) - 'mv3' branch
+# Newer architecture for manifest v3 version 0.1 (Oct 2023) - 'mv3' branch
 
 This is the bare minimal historymap (v0.1). All the other parts, such as content script and data storage, will be added later.
 
